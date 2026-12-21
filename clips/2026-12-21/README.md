@@ -42,9 +42,9 @@ Source: https://builtformatch.com, the live app's English text, read 21 Dec 2026
 - "Form pods for shared travel and training."
 - the sign-in line "find your hitting partner. Your doubles partner. A coach, a physio, someone to share the coach with. — one map, your city, your tournament, your dates."
 
-The clip says: wherever the tour takes you; find your hitting partner; your doubles partner; a coach, a physio; someone to share the coach with; one map, your city, your tournament, your dates; form pods for shared travel and training; builtformatch.com.
+The clip says: wherever the tour takes you; find your hitting partner; your doubles partner; a coach, a physio; someone to share the coach with; one map, your city, your tournament, your dates; free, for players and coaches on tour; builtformatch.com.
 
-**Not said: "free".** The live site does not say anywhere that BuiltForMatch is free, so under the brief's fact rule the clip does not claim it. The file name keeps the requested name. If the site adds a "free" line, the clip can be re-rendered with it.
+**Changed 21 Dec 2026, 14:45 (Bangkok), by the chat.** The first render had a screen "FORM PODS for shared travel and training". Pods were removed from the product (ADR 0007); that line was an old string still in the app's text. The clip was rendered again from `render.py` with that screen replaced by "FREE, for players and coaches on tour". The live home page now reads "BuiltForMatch is a free tool for competitive tennis players, coaches and service providers who travel to tournaments" (read 21 Dec 2026 11:10, Bangkok), so "free" is now a fact from the site. Everything else is unchanged.
 
 ## How they were made
 

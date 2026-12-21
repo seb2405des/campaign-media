@@ -546,7 +546,7 @@ def clip_bfm():
         Scene(9, 11, [Item(L("SOMEONE TO SHARE", size=150), 700), Item(L("THE COACH WITH", size=150), 860, 0.12, -1)]),
         Scene(11, 14, [Item(L("ONE MAP", size=230, fill="grad"), 660),
                        Item(L("your city · your tournament · your dates", "accent", 80, 980), 860, 0.18, -1)]),
-        Scene(14, 17, [Item(L("FORM PODS", size=220), 660), Item(L("for shared travel and training", "accent", 90, 980), 860, 0.15, -1)]),
+        Scene(14, 17, [Item(L("FREE", size=260, fill="grad"), 660), Item(L("for players and coaches on tour", "accent", 90, 980), 860, 0.15, -1)]),
         Scene(17, 24, [Item(L("Tennis people, wherever the tour takes you", "accent", 70, 980), 620),
                        Item(L("builtformatch.com", "url", 200, 1000, fill="grad"), 800, 0.1, -1)]),
     ]
