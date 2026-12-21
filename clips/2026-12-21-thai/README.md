@@ -23,3 +23,12 @@ with fontTools; licence in `fonts/`). `python3 make_boxing_th.py stills` draws s
 
 On TikTok it sits as a **draft** with the TikTok sound "Future" (Official Sound Studio, from the "Unlimited"
 tab of TikTok's web editor) and the clip's own music muted.
+
+## Version 2, 21 Dec 2026 15:35 (Bangkok)
+
+Seb: "why do the video talk so much about Monomax? sound a bit like a monomax marketing video when its
+supposed to be a eventglobe marketing video". Changed: the big "ถ่ายทอดสดทาง Monomax" screen and the blue
+Monomax tag are gone. The answer screen now says "เช็กได้ที่ EventGlobe — โปรแกรม + ช่องถ่ายทอดสด ในหน้าเดียว",
+the tag under the list says "เวลาประเทศไทย · eventglobe.app", the end card says "กีฬาและอีเวนต์ทั่วโลก".
+The broadcaster's name now appears only where the real page shows it (the small tag beside the page title).
+**Rule for every clip: the hero is our site. A broadcaster or any other brand is a small fact, never the headline.**

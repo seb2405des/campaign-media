@@ -179,14 +179,14 @@ class Clip:
             "h1": T("บ็อกซิ่งเดย์นี้", 800, 158, WHITE, glow=(40, 90, 200)),
             "h2": T("ดูบอลช่องไหน?", 800, 158, SKY, glow=(30, 110, 200)),
             "sub": T("7 คู่ · เวลาประเทศไทย", 500, 62, GREY),
-            "ans1": T("ถ่ายทอดสดทาง", 700, 84, WHITE),
-            "ans2": T("Monomax", 800, 190, SKY, glow=(30, 110, 200)),
-            "ans3": T("ผู้ถือลิขสิทธิ์ในประเทศไทย", 500, 50, GREY),
+            "ans1": T("เช็กได้ที่", 700, 84, WHITE),
+            "ans2": T("EventGlobe", 800, 168, SKY, glow=(30, 110, 200)),
+            "ans3": T("โปรแกรม + ช่องถ่ายทอดสด ในหน้าเดียว", 500, 50, GREY),
             "bar1": T("บ็อกซิ่งเดย์ · 7 คู่", 800, 80, WHITE),
-            "bar2": pill_img("ถ่ายทอดสดทาง Monomax", 700, 50, NAVY, SKY),
+            "bar2": pill_img("เวลาประเทศไทย · eventglobe.app", 700, 50, NAVY, SKY),
             "bar3": T("เวลาประเทศไทย", 500, 44, GREY),
             "end1": T("โปรแกรม + ช่องถ่ายทอดสด", 700, 76, WHITE),
-            "end2": T("เวลาประเทศไทย", 500, 60, SKY),
+            "end2": T("กีฬาและอีเวนต์ทั่วโลก", 500, 60, SKY),
             "url": T("eventglobe.app", 800, 138, WHITE, glow=(40, 110, 220), pad=60),
             "note": T("ช่องของแต่ละนัดอาจแตกต่างกัน", 500, 40, GREY),
         }
@@ -232,7 +232,7 @@ class Clip:
         # the real page header, pushing in towards the channel pill
         z = 1.0 + 0.10 * ease(t / 3.0)
         hw, hh = self.header.size
-        fx, fy = 0.45, 0.72  # where the Monomax pill sits in the crop
+        fx, fy = 0.30, 0.50  # centre of the page title
         cw, ch = hw / z, hh / z
         x0 = min(max(fx * hw - cw / 2, 0), hw - cw)
         y0 = min(max(fy * hh - ch / 2, 0), hh - ch)
