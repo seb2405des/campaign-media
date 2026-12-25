@@ -1,0 +1,61 @@
+{
+  "duration": 36,
+  "dit": "acestep-v15-turbo (2B)",
+  "lm": "acestep-5Hz-lm-0.6B",
+  "steps": 8,
+  "load_seconds": 28.3,
+  "tracks": [
+    {
+      "name": "clip2_music_36s",
+      "seed": 101,
+      "prompt": "Instrumental, no vocals. dark cinematic adventure, slow heavy low drums like rope and muscle, deep strings, a hard hit at 1 second, a full stop at 18 seconds with one lonely bell, then a quiet warm ending",
+      "seconds": 36.5,
+      "ok": true,
+      "file": "clip2_music_36s_seed101.wav",
+      "first_hit_s": 20.5,
+      "beat_start_s": 0.5,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -16.6,
+      "peak_dbfs": -2.6
+    },
+    {
+      "name": "clip2_music_36s",
+      "seed": 202,
+      "prompt": "Instrumental, no vocals. dark cinematic adventure, slow heavy low drums like rope and muscle, deep strings, a hard hit at 1 second, a full stop at 18 seconds with one lonely bell, then a quiet warm ending",
+      "seconds": 33.5,
+      "ok": true,
+      "file": "clip2_music_36s_seed202.wav",
+      "first_hit_s": 25.3,
+      "beat_start_s": 0.0,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -18.3,
+      "peak_dbfs": -1.0
+    },
+    {
+      "name": "clip2_music_36s",
+      "seed": 303,
+      "prompt": "Instrumental, no vocals. dark cinematic adventure, slow heavy low drums like rope and muscle, deep strings, a hard hit at 1 second, a full stop at 18 seconds with one lonely bell, then a quiet warm ending",
+      "seconds": 31.5,
+      "ok": true,
+      "file": "clip2_music_36s_seed303.wav",
+      "first_hit_s": 3.2,
+      "beat_start_s": 0.0,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -20.2,
+      "peak_dbfs": -1.3
+    },
+    {
+      "name": "clip2_music_36s",
+      "seed": 404,
+      "prompt": "Instrumental, no vocals. dark cinematic adventure, slow heavy low drums like rope and muscle, deep strings, a hard hit at 1 second, a full stop at 18 seconds with one lonely bell, then a quiet warm ending",
+      "seconds": 32.5,
+      "ok": true,
+      "file": "clip2_music_36s_seed404.wav",
+      "first_hit_s": 3.2,
+      "beat_start_s": 2.9,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -19.9,
+      "peak_dbfs": -2.6
+    }
+  ]
+}

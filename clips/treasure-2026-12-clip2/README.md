@@ -16,3 +16,14 @@ Prompts are word for word from the order. Takes that fail the check are left out
 | F | "Low close view over dry cracked river mud with a few green rice plants at sunset, warm light, long shadows…" | `video/5b_t2_F_dry_cracked_mud_sunset_704x1280_49f_seed4242.mp4` | 9.7 min | Good: deep cracked golden mud in front, a band of green rice and far hills behind, warm sunset light, nobody, nothing modern. Catch: the rice is a field behind rather than a few plants in the mud, and the push is very slight |
 | D | "An old wooden river boat with one big square sail on a very wide calm brown river, morning mist, flat green banks far away…" | `video/5b_t2_D_river_boat_square_sail_704x1280_49f_seed4242.mp4` | 8.7 min | On brief: a small old wooden boat with one pale square sail moves across a huge calm brown river, thin green bank far off, white mist above; nobody on deck (checked close up, the red shape is a cabin). Catch: the top half is plain white sky |
 | E (retry) | "Seen from very high above, a very wide brown river curves through flat wild green marsh and fields, right beside it a pale dry curved old river bed…" (simpler retry) | `video/5b_t2_E2_aerial_river_wild_704x1280_49f_seed2468.mp4` | 9.4 min | Right this time: from high above, a brown river winds through wild green land with a long pale dry sandy channel right beside it, soft mist, no roads or buildings. Catch: the river is narrow rather than very wide, and the dry bed runs alongside instead of a separate horseshoe |
+
+**Music:** ACE-Step 1.5 (MIT), turbo + 0.6B LM, 8 steps, 36 s, 4 seeds, prompt from the order: "Instrumental, no vocals. dark cinematic
+adventure, slow heavy low drums like rope and muscle, deep strings, a hard hit at 1 second, a full stop at 18 seconds with one lonely
+bell, then a quiet warm ending". Notes from the loudness of each second, not judged by ear.
+
+| File | Honest line |
+|---|---|
+| `music/clip2_music_36s_seed101.wav` ★ | The only one with a real drop near the asked stop: about 20 dB down at 19 s for one second, then back. Loud and even otherwise, fades from 27 s, silent from 30 s |
+| `music/clip2_music_36s_seed303.wav` | Strongest hit at the very start (0 s), pulsing peaks about every 6 s, hard stop at 27 s |
+| `music/clip2_music_36s_seed404.wav` | Softer first 3 s, dip at 13 s, long fade from 25 s, silent from 31 s |
+| `music/clip2_music_36s_seed202.wav` | Even all through, no hit and no stop, fades from 23 s, silent from 31 s |
