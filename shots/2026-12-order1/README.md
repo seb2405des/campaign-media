@@ -50,3 +50,4 @@ Shots and results are added below as they finish.
 | `video/5b_o1_7_clinic_reception_morning_704x1280_49f_seed4242.mp4` | 8.4 min | Good: bright empty lobby, tall windows, plants, shiny floor; reads as a modern clinic or office, nothing readable |
 | `video/5b_o1_7_clinic_reception_morning_704x1280_49f_seed1111.mp4` | 8.4 min | Good: clean empty corridor with sunlit windows and a city behind, calm and clinical, no people, no text |
 | `video/5b_o1_2_tennis_ball_line_night_704x1280_49f_seed4242.mp4` | 8.3 min | Good: yellow ball resting on the white line of a blue hard court under night lights, net blurred behind, no text |
+| `video/5b_o1_2_tennis_ball_line_night_704x1280_49f_seed1111.mp4` | 9.0 min | Good: ball on the baseline, net and floodlight glow behind, wider view than seed 4242, no text |
