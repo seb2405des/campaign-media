@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:"NST";src:url(/__font.woff2);font-weight:100 900;unicode-range:U+0E00-0E7F}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#05070f;color:#fff;font-family:NST,Inter,system-ui,sans-serif}
+.abs{position:absolute;left:0;top:0}
+#cam{width:390px;height:1400px;border:0;transform-origin:0 0}
+.band{left:0;width:1080px;pointer-events:none;background:rgba(5,7,15,.95);backdrop-filter:blur(14px)}
+#bt{top:0;-webkit-mask:linear-gradient(#000 90%,transparent)}
+#bb{-webkit-mask:linear-gradient(transparent,#000 4%)}
+.cap{position:absolute;left:0;width:1080px;text-align:center;font-weight:800;text-shadow:0 2px 24px #05070fcc}
+#c1{top:86px;font-size:92px;line-height:118px}
+#c1 small{display:block;font-size:44px;line-height:60px;font-weight:600;color:#7dd3fc;margin-top:6px}
+#c2{font-size:50px;line-height:68px;font-weight:700;color:#d5dcea}
+#c2 b{color:#fff}
+#pg{position:absolute;left:0;top:1840px;width:1080px;text-align:center;font-size:30px;font-weight:600;color:#ffffff88;letter-spacing:.02em}
+#full{width:1080px;height:1920px;display:none}
+#glow{position:absolute;inset:-200px;background:radial-gradient(58% 34% at 50% 47%,#4c0c15 0,#2c0912 34%,#12080f 68%,#05070f 100%)}
+#full div.t{position:absolute;left:0;width:1080px;text-align:center}
+#h0{top:520px;font-size:54px;font-weight:600;color:#7dd3fc}
+#h1{top:640px;font-size:150px;line-height:190px;font-weight:800}
+#h2{top:1090px;font-size:50px;font-weight:600;color:#d5dcea}
+#h3{top:1700px;font-size:40px;font-weight:600;color:#ffffff99}
+#e1{top:600px;font-size:84px;font-weight:800}#e2{top:740px;font-size:112px;line-height:150px;font-weight:800;letter-spacing:-.045em}
+#e3{top:960px;font-size:52px;line-height:76px;font-weight:600;color:#d5dcea}#e4{top:1180px;font-size:46px;font-weight:700;color:#7dd3fc}
+</style><body><iframe id="cam" class="abs"></iframe><div id="bt" class="abs band"></div><div id="bb" class="abs band"></div>
+<div id="c1" class="cap"></div><div id="c2" class="cap"></div>
+<div id="full" class="abs"><div id="glow"></div><div class="t" id="h0"></div><div class="t" id="h1"></div><div class="t" id="h2"></div><div class="t" id="h3"></div>
+<div class="t" id="e1"></div><div class="t" id="e2"></div><div class="t" id="e3"></div><div class="t" id="e4"></div></div><div id="pg"></div>
+<script>
+const $=q=>document.querySelector(q),K=1080/390;
+// y0,y1: the part of the real page to show (page pixels); z: extra zoom; top: where it starts on the slide
+const S={
+ 2:{y0:2398,y1:2508,z:1,top:780,c1:"คืนวันอาทิตย์<small>27 ธ.ค. · เวลาไทย</small>",c2:"<b>สามทุ่มตรง</b> · Monomax"},
+ 3:{y0:2503,y1:2632,z:1,top:780,c1:"คืนวันอาทิตย์<small>27 ธ.ค. · เวลาไทย</small>",c2:"<b>ห้าทุ่มครึ่ง</b> · Monomax"},
+ 4:{y0:2398,y1:2632,z:1,top:640,c1:"ดูบอลช่องไหน?<small>อาทิตย์ 27 ธ.ค. · เวลาไทย</small>",c2:"ถ่ายทอดสดทาง <b>Monomax</b> ทุกนัด"}};
+window.init=async n=>{
+ 
+ if(n==1||n==5){$("#full").style.display="block";$("#cam").style.display=$("#bt").style.display=$("#bb").style.display="none";
+  if(n==1){$("#h0").textContent="เสาร์ 26 ธ.ค.";$("#h1").innerHTML="บ็อกซิ่งเดย์<br>ดูบอลช่องไหน?";$("#h2").textContent="พรีเมียร์ลีก 7 คู่ · ไทยลีก 4 คู่";$("#h3").textContent="ปัดดูเวลาและช่อง →"}
+  else{$("#e1").textContent="ทุกนัดของทีมคุณ";$("#e2").textContent="eventglobe.app";$("#e3").innerHTML="เพิ่มลงปฏิทินมือถือ<br>แค่แตะเดียว";$("#e4").textContent="ฟรี · ไม่ต้องโหลดแอป"}}
+ else{const x=S[n],f=$("#cam");await new Promise(r=>{f.onload=r;f.src="/watch/in/th/th"});const D=f.contentDocument;
+  const st=D.createElement("style");st.textContent="::-webkit-scrollbar{display:none}";D.head.append(st);
+  const s=K*x.z,h=(x.y1-x.y0)*s;f.style.transform=`translate(${540-195*s}px,${x.top-x.y0*s}px) scale(${s})`;f.style.height=(x.y1+400)+"px";
+  $("#bt").style.height=x.top+"px";$("#bb").style.top=(x.top+h)+"px";$("#bb").style.height=(1920-x.top-h)+"px";
+  $("#c1").innerHTML=x.c1;$("#c2").innerHTML=x.c2;$("#c2").style.top=(x.top+h+90)+"px"}
+ await document.fonts.load('800 80px NST',"ไ");await document.fonts.ready;return 1};
+</script>
