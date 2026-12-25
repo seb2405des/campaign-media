@@ -58,3 +58,5 @@ Prompts:
 | File | Time | How it looks |
 |---|---|---|
 | `video/5b_sunA_hands_phone_sofa_704x1280_49f_seed4242.mp4` | 8.7 min | Good: two adult hands, blue-glowing phone, blue TV blurred behind, no face, no logo |
+| `video/5b_sunB_back_sofa_tv_704x1280_49f_seed4242.mp4` | 8.9 min | Good: silhouette of head and shoulders from behind, TV a soft green blur, very dark |
+| `video/5b_sunC_thumb_tap_704x1280_49f_seed4242.mp4` | 9.5 min | Good: adult thumb moving over a plain white-glowing screen, dark room, nothing readable |
