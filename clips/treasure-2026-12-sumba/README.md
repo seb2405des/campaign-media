@@ -1,0 +1,13 @@
+# TREASURE parts, Sumba (shared memory note #1610)
+
+Shots and music only. Made on the laptop (RTX 4070 8 GB) with the free pipeline (`seb2405des/free-video-tools`).
+**Nothing posted**; the finished film is assembled privately and Seb approves it first.
+
+**Shots:** Wan 2.2 TI2V-5B (Apache 2.0), 704×1280, 49 frames (2 s at 24 fps), 30 steps, CFG 5, uni_pc / simple, shift 8,
+ComfyUI `--lowvram`. Every prompt ends with "No people, no faces, no readable text, no logo, no modern objects,
+photorealistic, natural light, calm slow camera movement." Negative prompt: the usual one plus "person, diver, plastic,
+engine, modern objects".
+
+| File | Time | Honest line |
+|---|---|---|
+| `video/5b_tr_A_wooden_block_rope_underwater_704x1280_49f_seed4242.mp4` | 8.8 min | Strong: weathered wooden block on a thick hemp rope hangs in clear blue water, bright rippling surface above, nothing modern; it sits fairly close under the surface rather than "well below" |
