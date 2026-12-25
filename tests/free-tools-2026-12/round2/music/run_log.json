@@ -1,0 +1,61 @@
+{
+  "prompt": "Instrumental, no vocals. Dark cinematic sports trailer, 100 BPM, minor key. Starts on one low sustained tension note, a single deep impact at 2 seconds, then a clean heavy beat with sub bass and tight drums. Confident, modern, minimal. Clear ending.",
+  "dit": "acestep-v15-turbo (2B)",
+  "lm": "acestep-5Hz-lm-0.6B",
+  "backend": "pt",
+  "runs": [
+    {
+      "seed": 404,
+      "seconds": 38.6,
+      "ok": true,
+      "torch_peak_alloc_MiB": 7817,
+      "files": [
+        "/home/lab/free-tools-test/results2/music/seed404/65fd9ecf-7bf7-6c0e-4f94-e31823b626ad.wav"
+      ],
+      "key": [
+        "65fd9ecf-7bf7-6c0e-4f94-e31823b626ad"
+      ],
+      "error": null
+    },
+    {
+      "seed": 505,
+      "seconds": 30.7,
+      "ok": true,
+      "torch_peak_alloc_MiB": 7816,
+      "files": [
+        "/home/lab/free-tools-test/results2/music/seed505/a73e6d46-a520-34fe-c2af-979416c5c00d.wav"
+      ],
+      "key": [
+        "a73e6d46-a520-34fe-c2af-979416c5c00d"
+      ],
+      "error": null
+    },
+    {
+      "seed": 606,
+      "seconds": 32.8,
+      "ok": true,
+      "torch_peak_alloc_MiB": 7817,
+      "files": [
+        "/home/lab/free-tools-test/results2/music/seed606/fd00e992-d92d-7a75-a45a-7debd4f297a1.wav"
+      ],
+      "key": [
+        "fd00e992-d92d-7a75-a45a-7debd4f297a1"
+      ],
+      "error": null
+    },
+    {
+      "seed": 707,
+      "seconds": 31.7,
+      "ok": true,
+      "torch_peak_alloc_MiB": 7816,
+      "files": [
+        "/home/lab/free-tools-test/results2/music/seed707/28290f07-b7ad-57c7-8f27-b6fac2725498.wav"
+      ],
+      "key": [
+        "28290f07-b7ad-57c7-8f27-b6fac2725498"
+      ],
+      "error": null
+    }
+  ],
+  "load_seconds": 54.5
+}

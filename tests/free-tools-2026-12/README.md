@@ -1,5 +1,7 @@
 # Free open-source tools test, 25 Dec 2026
 
+> **Round 2 (same day):** fixes, the official Wan 2.2 5B model and the first full free test clip are in `round2/README.md`.
+
 **Test only. Nothing here has been posted. No social account was touched.**
 Brief: shared memory note #1591 / `claude/CLI-BRIEF-TEST-FREE-VIDEO-TOOLS-2026-12-25.md`.
 
