@@ -1,0 +1,40 @@
+# CLI ORDER 1 (shared memory note #1606): Thai voice + film shots
+
+Made on the laptop (RTX 4070 8 GB) with the free pipeline of `seb2405des/free-video-tools` (note #1602).
+**Nothing was posted.** Status: voice ✅ · shots arriving one by one in `video/`, in the note's order of importance
+(1, 3, 5, 7, then 2, 4, 6, 8; two seeds each). This README is updated when all are in.
+
+## Part A: Thai voice, VoxCPM2 (Apache 2.0), `voice/`
+
+Voice: the same invented warm young woman as the approved test clip. Description "(A warm young woman, friendly bright
+voice, Thai speaker)", plus the approved take `A_url_as_written__warm_young_woman__seed55.wav` as the reference so every
+line keeps one voice. That take is our own invented voice, not a real person, and not Tonce. cfg 2.0, 10 steps.
+5 takes per line (seed 55 first), 15 extra takes for line 8. Silence trimmed at the start and end. Best take kept by
+Whisper large-v3-turbo read-back.
+
+| File | Line | Max | Length | Seed | Whisper read-back | Note |
+|---|---|---|---|---|---|---|
+| `voice/line01.wav` | บิ๊กแมตช์ ดูช่องไหน | 2.0 s | 1.80 s | 55 | บิกแมท ดูช่องไหน | Sounds right; Whisper only drops the tone mark in the spelling |
+| `voice/line02.wav` | แล้วแต่ว่าคุณอยู่ประเทศไหน | 2.0 s | 1.88 s | 55 | แล้วแต่ว่าคุณอยู่ประเทศไหน | Word-perfect |
+| `voice/line03.wav` | เลือกประเทศ | 1.1 s | 0.98 s | 55 | เลือกประเทศ | Word-perfect |
+| `voice/line04.wav` | ไทย | 1.0 s | 0.63 s | 33 | ทัย | Same sound as ไทย (spelling only) |
+| `voice/line05.wav` | อินเดีย | 1.0 s | 0.86 s | 11 | INDIA | Right word (Whisper writes it in English) |
+| `voice/line06.wav` | อเมริกา | 1.0 s | 0.78 s | 22 | อเมริกา | Word-perfect |
+| `voice/line07.wav` | ออสเตรเลีย | 1.0 s | 0.85 s | 11 | Australia | Right word (Whisper writes it in English) |
+| `voice/line08.wav` | แมตช์เดียวกัน เวลาของคุณ ช่องของคุณ | 1.9 s | **2.35 s** | 76 | แมทเดียวกัน เวลาของคุณ ช่องของคุณ | **Too long for 1.9 s.** No take out of 20 fits naturally. Also use `voice/line08_fit_1.9s.wav` (the same take sped up 24% to 1.90 s) |
+| `voice/line09.wav` | ดูได้ที่ eventglobe.app ฟรี | 2.3 s | 2.07 s | 22 | ดูได้ที่ Eventglobe.app ฟรี | Word-perfect |
+
+Thai notes (facts not changed):
+- **Line 8** has ten syllables in 1.9 s, faster than natural speech. Several first takes were heard as "แม่เดียวกัน" ("same mother"). Suggestion: give it **2.4 s**, or shorten it to "แมตช์เดียวกัน เวลาคุณ ช่องคุณ".
+- **Line 9:** "ดูฟรีที่ eventglobe.app" sounds a little more natural than putting ฟรี at the end. Optional.
+- Lines 4–7 are single country names. Whisper is unreliable on one-word clips (it switched script for อินเดีย / ออสเตรเลีย), so a Thai ear should check them quickly.
+- Every take with its read-back: `voice/takes_scored.json` and `voice/takes_scored_line08_extra.json`; the files are in `voice/all_takes/`.
+
+## Part B: film shots, Wan 2.2 TI2V-5B (Apache 2.0), `video/`
+
+704×1280, 49 frames (2 s at 24 fps), 30 steps, CFG 5, uni_pc / simple, shift 8, ComfyUI `--lowvram`, about 9–10 min each,
+seeds 4242 and 1111. Every prompt ends with: "No face, nobody recognisable, no logo, no brand, no readable text,
+photorealistic, cinematic light, calm slow camera movement." Negative prompt: "text, letters, readable writing, logo,
+watermark, brand, face, child, distorted hands, extra fingers, extra hands, low quality".
+
+Shots and results are added below as they finish.
