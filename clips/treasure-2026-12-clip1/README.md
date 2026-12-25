@@ -1,0 +1,10 @@
+# TREASURE clip 1: parts (request #1639)
+
+Shots: Wan 2.2 TI2V-5B (Apache-2.0) in ComfyUI on the laptop card, 704x1280, 49 frames (about 2 s at 24 fps), 30 steps, CFG 5,
+uni_pc / simple, shift 8. Every prompt ends with "No people, no face, no logo, no readable text, nothing modern."
+Negative prompt adds: modern ship, engine, plastic, diver, coin with a face, cartoon, painting.
+Prompts are word for word from the order. Takes that fail the check (round coins, anything modern, a person) are left out and listed here.
+
+| Shot | Prompt (start) | File | Render | Honest line |
+|---|---|---|---|---|
+| A | "Seen from above, a small brown cloth bag tied with cord drops into dark green sea water in the narrow gap between two old wooden ship hulls, big splash…" | `video/5b_t1_A_bag_splash_between_hulls_704x1280_49f_seed4242.mp4` | 11.6 min | Strong: top-down, the bag on its cord hits the dark green water between old wooden hulls, big white splash and flying drops, hard side light. Catch: four hulls, not two, and the bag hangs on the cord rather than falling free |
