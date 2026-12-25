@@ -1,0 +1,61 @@
+{
+  "duration": 30,
+  "dit": "acestep-v15-turbo (2B)",
+  "lm": "acestep-5Hz-lm-0.6B",
+  "steps": 8,
+  "load_seconds": 27.5,
+  "tracks": [
+    {
+      "name": "treasure_underwater_mystery",
+      "seed": 101,
+      "prompt": "Instrumental, no vocals. Slow dark cinematic underwater mystery, low strings, soft deep pulse, one lonely bell like note, quiet tension, no drums at the start, gentle rise at 12 seconds.",
+      "seconds": 33.2,
+      "ok": true,
+      "file": "treasure_underwater_mystery_seed101.wav",
+      "first_hit_s": 7.4,
+      "beat_start_s": 2.0,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -18.2,
+      "peak_dbfs": -1.2
+    },
+    {
+      "name": "treasure_underwater_mystery",
+      "seed": 202,
+      "prompt": "Instrumental, no vocals. Slow dark cinematic underwater mystery, low strings, soft deep pulse, one lonely bell like note, quiet tension, no drums at the start, gentle rise at 12 seconds.",
+      "seconds": 27.5,
+      "ok": true,
+      "file": "treasure_underwater_mystery_seed202.wav",
+      "first_hit_s": 1.2,
+      "beat_start_s": 4.7,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -25.8,
+      "peak_dbfs": -1.0
+    },
+    {
+      "name": "treasure_underwater_mystery",
+      "seed": 303,
+      "prompt": "Instrumental, no vocals. Slow dark cinematic underwater mystery, low strings, soft deep pulse, one lonely bell like note, quiet tension, no drums at the start, gentle rise at 12 seconds.",
+      "seconds": 31.5,
+      "ok": true,
+      "file": "treasure_underwater_mystery_seed303.wav",
+      "first_hit_s": 4.8,
+      "beat_start_s": 11.1,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -17.8,
+      "peak_dbfs": -2.6
+    },
+    {
+      "name": "treasure_underwater_mystery",
+      "seed": 404,
+      "prompt": "Instrumental, no vocals. Slow dark cinematic underwater mystery, low strings, soft deep pulse, one lonely bell like note, quiet tension, no drums at the start, gentle rise at 12 seconds.",
+      "seconds": 33.0,
+      "ok": true,
+      "file": "treasure_underwater_mystery_seed404.wav",
+      "first_hit_s": 14.5,
+      "beat_start_s": 9.5,
+      "ends_by_itself": true,
+      "loud_median_dbfs": -18.4,
+      "peak_dbfs": -2.2
+    }
+  ]
+}

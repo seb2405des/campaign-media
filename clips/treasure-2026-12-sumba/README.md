@@ -17,3 +17,14 @@ engine, modern objects".
 | `video/5b_tr_C_iron_chest_sea_floor_704x1280_49f_seed4242.mp4` | 9.5 min | Good: old dark chest with iron bands and a rounded lid on rippled sand in deep blue light, a rope rises out of frame, nothing modern. Catches: the rope lies beside the chest rather than being tied to it, and near the end it swings sideways instead of straight up |
 | `video/5b_tr_D_sailing_boat_squall_704x1280_49f_seed4242.mp4` | 9.4 min | Usable and dramatic: old wooden boat heeled far over in a grey squall, misty hills, white water, nobody visible (checked close up). Not as asked: two bare masts instead of one with a sail, hills green not dry, and the hull looks broken, so it reads as a boat going down |
 | `video/5b_tr_E_tropical_coast_sunrise_704x1280_49f_seed4242.mp4` | 9.3 min | Good and calm: bare dry brown hills, a low flat green island, still golden water, soft hazy light, nothing modern. Catch: it reads more desert than tropical, and no river mouth is visible |
+
+**Music:** ACE-Step 1.5 (MIT), turbo + 0.6B LM, 8 steps, 30 s, 4 seeds, prompt "Instrumental, no vocals. Slow dark cinematic
+underwater mystery, low strings, soft deep pulse, one lonely bell like note, quiet tension, no drums at the start,
+gentle rise at 12 seconds." Notes from the loudness of each second, not judged by ear.
+
+| File | Honest line |
+|---|---|
+| `music/treasure_underwater_mystery_seed404.wav` ★ | **Longest calm start**: very quiet for 9 s, rises from 10 s, fuller from 14 s, hard stop at 28 s. Used in the film |
+| `music/treasure_underwater_mystery_seed101.wav` | swells at 3 s, dips at 5 s and 20 to 23 s, fades out at 28 s |
+| `music/treasure_underwater_mystery_seed202.wav` | loud hit at 4 s and 14 s, fades from 21 s, silent from 25 s |
+| `music/treasure_underwater_mystery_seed303.wav` | even level from the start, no calm opening, hard stop at 27 s |
