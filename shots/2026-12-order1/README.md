@@ -51,3 +51,4 @@ Shots and results are added below as they finish.
 | `video/5b_o1_7_clinic_reception_morning_704x1280_49f_seed1111.mp4` | 8.4 min | Good: clean empty corridor with sunlit windows and a city behind, calm and clinical, no people, no text |
 | `video/5b_o1_2_tennis_ball_line_night_704x1280_49f_seed4242.mp4` | 8.3 min | Good: yellow ball resting on the white line of a blue hard court under night lights, net blurred behind, no text |
 | `video/5b_o1_2_tennis_ball_line_night_704x1280_49f_seed1111.mp4` | 9.0 min | Good: ball on the baseline, net and floodlight glow behind, wider view than seed 4242, no text |
+| ~~seed 4242 of shot 4~~ (left out) | 8.5 min | **Not delivered:** invented logo marks and small lettering on the bag, an emblem and brand-style stripe on the shoes. Replacement seed 2468 queued with a stricter prompt (solid matte black bag, no shoes) and a stronger negative prompt |
