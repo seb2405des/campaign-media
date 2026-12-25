@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><title>wait</title><link rel="stylesheet" href="fonts.css"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0b2419;color:#fff;font-family:AR}
+canvas,.full{position:absolute;inset:0;width:1080px;height:1920px}
+#shade{background:linear-gradient(180deg,#0000 42%,#04120ccc 76%,#04120ce6)}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:IS;letter-spacing:-.015em;line-height:.92;text-shadow:0 4px 40px #0009}
+.ln{display:block;overflow:hidden;padding:.04em 0 .24em;margin-bottom:-.2em}.ln>span{display:block}
+.big em{font-style:normal;color:#ddf24a}
+#hook{top:1190px;font-size:206px}#head{top:172px;font-size:146px;z-index:3}
+#map{position:absolute;left:54px;top:512px;width:972px;height:800px;border-radius:40px;overflow:hidden;box-shadow:0 0 0 3px #ffffff30,0 50px 130px #000a;background:#f7f4ef}
+#map canvas{left:0;top:0;width:972px;height:800px}
+#credit{position:absolute;right:18px;top:16px;font:500 22px AR;color:#33413a;background:#ffffffd9;border-radius:99px;padding:5px 16px}
+#panel{position:absolute;left:96px;top:1000px;width:888px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 40px 110px #000b,0 0 0 2px #0002}#panel img{display:block;width:888px}
+#ai{position:absolute;left:54px;top:226px;font:600 28px AR;color:#ffffffb8;text-shadow:0 1px 8px #000}
+#endt{top:300px;font-size:190px}#url{position:absolute;left:0;right:0;top:712px;text-align:center;font:750 100px/1 AR;letter-spacing:-.035em;color:#ddf24a;text-shadow:0 3px 30px #0009}
+#free{position:absolute;left:0;right:0;top:846px;text-align:center;font:600 46px AR;text-shadow:0 2px 20px #000}
+</style><canvas id="bg" width="1080" height="1920"></canvas><div id="shade" class="full"></div>
+<div id="hook" class="big"></div><div id="head" class="big"></div>
+<div id="map"><canvas id="mc" width="972" height="800"></canvas><div id="credit">© OpenFreeMap © OpenMapTiles, data OpenStreetMap</div></div><div id="panel"><img src="../clip2/panel.png"></div>
+<div id="endt" class="big"></div><div id="url">sgtennishub.com</div><div id="free">Free. For adults, 18 and over.</div><div id="ai">AI-generated</div>
+<script>
+const $=i=>document.getElementById(i),W=1080,H=1920,TOTAL=15.6,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUT=[0,1.95,4.3,12.25],Z=[5.0,8.85],PAN=8.95;
+const F={},M=[],MF=[];let mk;const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+const x=$('bg').getContext('2d'),m=$('mc').getContext('2d');x.imageSmoothingQuality=m.imageSmoothingQuality='high';
+function frame(k,sec,z,dx=0,dy=0){const n=F[k].length,f=cl(sec*24,0,n-1.001),i=Math.floor(f),q=f-i,s=Math.max(W/704,H/1280)*z,w=704*s,h=1280*s,L=(W-w)/2+dx,T=(H-h)/2+dy;x.globalAlpha=1;x.drawImage(F[k][i],L,T,w,h);if(q>.02){x.globalAlpha=q;x.drawImage(F[k][i+1],L,T,w,h);x.globalAlpha=1}}
+function lines(el,L,t,t0,step=.09,t1=99){const h=L.map(s=>`<span class="ln"><span>${s}</span></span>`).join('');if(el.dataset.h!==h){el.innerHTML=h;el.dataset.h=h}[...el.querySelectorAll('.ln>span')].forEach((s,i)=>{const a=out((t-t0-i*step)/.38);s.style.transform=`translateY(${(1-a)*108}%)`});el.style.opacity=t<t0?0:1-cl((t-t1)/.14)}
+// real map pictures, each step twice as close, all centred on the same court
+const S0=972/1120,CX=486,CY=358;
+function put(im,s,a){const w=1120*S0*s,h=1066*S0*s;m.globalAlpha=a;m.drawImage(im,CX-w*560/1120,CY-h*534/1066,w,h);m.globalAlpha=1}
+function map(z){z=cl(z,0,5);const k=Math.min(4,Math.floor(z)),f=z-k;m.fillStyle='#9ebcff';m.fillRect(0,0,972,800);put(M[k],Math.pow(2,f),1);const a=k===4&&f>=1?1:io((f-.3)/.5);if(a>0)put(f>=.999?M[k+1]:MF[k+1],Math.pow(2,f-1),a);if(f>=.999)put(M[k+1],1,1);
+ const r=mk.width*S0;m.drawImage(mk,CX-r/2,CY-r/2,r,r)}
+function seek(t){
+ x.filter='none';
+ if(t<CUT[1])frame('a',t*.95,1.1+.05*t/2,0,-88);
+ else if(t<CUT[2]){const u=t-CUT[1];x.filter='brightness(1.08)';frame('b',u*.84,1.09-.05*u/2.35)}
+ else if(t<CUT[3]){const u=(t-CUT[2])%3.8,v=u<1.9?u:3.8-u;x.filter='blur(30px) brightness(.5) saturate(1.1)';frame('b',v,1.2);x.filter='none';x.fillStyle='#0d3322a8';x.fillRect(0,0,W,H)}
+ else{const u=t-CUT[3];x.filter='brightness(.8)';frame('c',u*.58,1.24+.03*u,0,205)}
+ x.filter='none';
+ const hit=(t0,d=.22)=>t>=t0&&t<t0+d?1-(t-t0)/d:0,fl=hit(CUT[1],.14)*.22+hit(CUT[3],.3)*.5;if(fl>0){x.fillStyle=`rgba(235,255,190,${fl})`;x.fillRect(0,0,W,H)}
+ $('shade').style.opacity=t<CUT[2]?1:0;
+ if(t<CUT[1])lines($('hook'),['Court','booked.'],t,-.7,.1,CUT[1]-.02);else lines($('hook'),['Nobody to','play with.'],t,CUT[1]+.08,.12,CUT[2]-.1);
+ $('hook').style.display=t<CUT[2]?'':'none';
+ const on=t>=CUT[2]&&t<CUT[3]+.15;$('map').style.display=$('head').style.display=on?'':'none';$('panel').style.display=on&&t>PAN?'':'none';
+ if(on){const inn=out((t-CUT[2])/.55),o=1-cl((t-CUT[3])/.12),q=cl((t-Z[0])/(Z[1]-Z[0]));map(5*(q<.5?Math.pow(2*q,1.7)/2:1-Math.pow(2-2*q,1.7)/2));
+  $('map').style.transform=`translateY(${(1-inn)*1400}px) scale(${1+.012*(t-CUT[2])/8})`;$('map').style.opacity=o;
+  const p=back((t-PAN)/.5);$('panel').style.transform=`translateY(${(1-p)*900}px)`;$('panel').style.opacity=o;
+  if(t<8.75)lines($('head'),['<em>679</em> places','to play.'],t,CUT[2]+.25,.1,8.62);
+  else if(t<10.0)lines($('head'),['Pick','a court.'],t,8.95,.1,9.88);
+  else if(t<11.0)lines($('head'),['Say when','you’ll be there.'],t,10.02,.1,10.9);
+  else lines($('head'),['See <em>who else</em>','will be.'],t,11.04,.1,CUT[3]-.04)}
+ const e=t-CUT[3];$('url').style.display=$('free').style.display=$('endt').style.display=e>=0?'':'none';
+ if(e>=0){lines($('endt'),['Find people','to play with.'],t,CUT[3]+.1,.12);const a=back((e-.5)/.4);$('url').style.transform=`scale(${.84+.16*a})`;$('url').style.opacity=cl((e-.5)/.2);$('free').style.opacity=cl((e-1.1)/.3)}
+ $('ai').style.display=t>=CUT[2]&&t<CUT[3]?'none':'';
+ document.body.style.opacity=t>TOTAL-.35?1-cl((t-(TOTAL-.35))/.35):1;
+}
+(async()=>{for(const k of 'abc')F[k]=await Promise.all([...Array(49)].map((_,i)=>load(`../clip2/${k}_${String(i+1).padStart(2,'0')}.jpg`)));for(let i=0;i<6;i++)M.push(await load(`../clip2/m${i}.png`));
+ M.forEach((im,i)=>{const c=document.createElement('canvas');c.width=1120;c.height=1066;const g=c.getContext('2d');g.drawImage(im,0,0);g.globalCompositeOperation='destination-in';for(const [a,b,X,Y] of [[0,0,1,0],[0,0,0,1]]){const q=X?g.createLinearGradient(0,0,1120,0):g.createLinearGradient(0,0,0,1066);q.addColorStop(0,'#0000');q.addColorStop(.16,'#000');q.addColorStop(.84,'#000');q.addColorStop(1,'#0000');g.fillStyle=q;g.fillRect(0,0,1120,1066)}MF[i]=c});
+ mk=document.createElement('canvas');mk.width=mk.height=96;const g=mk.getContext('2d');g.beginPath();g.arc(48,48,47,0,7);g.clip();g.drawImage(M[5],512,486,96,96,0,0,96,96);
+ await $('panel').firstChild.decode();await Promise.all(['400 90px IS','750 90px AR','600 40px AR'].map(f=>document.fonts.load(f)));seek(0);document.title='ready'})();
+</script>

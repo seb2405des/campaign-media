@@ -1,0 +1,64 @@
+<!doctype html><meta charset="utf-8"><title>wait</title><link rel="stylesheet" href="fonts.css"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#1a0f09;color:#fff6ea;font-family:AR}
+canvas,.full{position:absolute;inset:0;width:1080px;height:1920px}
+#shade{background:linear-gradient(180deg,#0000 44%,#0d0603cc 76%,#0d0603ec)}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:SS;font-weight:740;letter-spacing:-.035em;line-height:.98;text-shadow:0 4px 40px #000a}
+.ln{display:block;overflow:hidden;padding:.02em 0 .24em;margin-bottom:-.2em}.ln>span{display:block}
+.big em{font-style:normal;color:#ff9a5c}
+#hook{top:1215px;font-size:150px}#head{top:176px;font-size:128px;z-index:3}
+#card{position:absolute;left:54px;top:500px;width:972px;height:1000px;border-radius:40px;overflow:hidden;background:#faf6ef;box-shadow:0 0 0 3px #ffffff22,0 50px 130px #000c}
+#card canvas{left:0;top:0;width:972px;height:1000px}
+#note{position:absolute;left:0;right:0;top:1528px;text-align:center;font:500 27px AR;color:#f4e3d3c4}
+#ai{position:absolute;left:54px;top:226px;font:600 28px AR;color:#ffffffb8;text-shadow:0 1px 8px #000}
+#endt{top:300px;font-size:176px}#url{position:absolute;left:0;right:0;top:708px;text-align:center;font:750 104px/1 AR;letter-spacing:-.035em;color:#ffb07c;text-shadow:0 3px 30px #000c}
+#free{position:absolute;left:0;right:0;top:846px;text-align:center;font:600 42px/1.3 AR;text-shadow:0 2px 20px #000}
+</style><canvas id="bg" width="1080" height="1920"></canvas><div id="shade" class="full"></div>
+<div id="hook" class="big"></div><div id="head" class="big"></div>
+<div id="card"><canvas id="mc" width="972" height="1000"></canvas></div><div id="note">Order: Google rating and number of reviews. Checked 12 Oct 2026</div>
+<div id="endt" class="big"></div><div id="url">dinehub101.com</div><div id="free">101 Bangkok restaurants.<br>Nobody paid to be on the list.</div><div id="ai">AI-generated</div>
+<script>
+const $=i=>document.getElementById(i),W=1080,H=1920,TOTAL=15.8,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUT=[0,2.05,4.6,12.45],DN=[5.75,7.3],UP=[9.05,10.05];
+const F={},P={};const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+const x=$('bg').getContext('2d'),m=$('mc').getContext('2d');x.imageSmoothingQuality=m.imageSmoothingQuality='high';
+function frame(k,sec,z,dx=0,dy=0){const n=F[k].length,f=cl(sec*24,0,n-1.001),i=Math.floor(f),q=f-i,s=Math.max(W/704,H/1280)*z,w=704*s,h=1280*s,L=(W-w)/2+dx,T=(H-h)/2+dy;x.globalAlpha=1;x.drawImage(F[k][i],L,T,w,h);if(q>.02){x.globalAlpha=q;x.drawImage(F[k][i+1],L,T,w,h);x.globalAlpha=1}}
+function lines(el,L,t,t0,step=.09,t1=99){const h=L.map(s=>`<span class="ln"><span>${s}</span></span>`).join('');if(el.dataset.h!==h){el.innerHTML=h;el.dataset.h=h}[...el.querySelectorAll('.ln>span')].forEach((s,i)=>{const a=out((t-t0-i*step)/.38);s.style.transform=`translateY(${(1-a)*108}%)`});el.style.opacity=t<t0?0:1-cl((t-t1)/.14)}
+// the real list, in page pixels: rows 1 to 7 start at 1000, rows 59 to 66 at 8069, each picture is 436 tall
+const K=972/412,PX=1064/412,HD=113,VH=1000/K,ROW=115;
+function piece(im,y0,y1,at){m.drawImage(im,0,y0*PX,1064,(y1-y0)*PX,0,at*K,972,(y1-y0)*K+.6)}
+function list(sc){let y=sc+HD-14,end=sc+VH;while(y<end){let im,o,lim;
+  if(y<1000){y=1000;continue}
+  let v=y;if(y>=1872&&y<8069){v=1121+((y-1872)%727);lim=Math.min(end,8069)}else lim=end;
+  if(v<1872){im=v<1436?P.A0:P.A1;o=v<1436?1000:1436}else{im=v<8505?P.B0:P.B1;o=v<8505?8069:8505}
+  const a=v-o,n=Math.min(436-a,lim-y,(y>=1872&&y<8069)?727-((y-1872)%727):1e9);piece(im,a,a+n,y-sc);y+=n}}
+const S1=891,S64=8444,e5=q=>{q=cl(q);return q*q*q*(q*(q*6-15)+10)};
+const pos=t=>t<UP[0]?S1+(S64-S1)*e5((t-DN[0])/(DN[1]-DN[0])):S64+(S1-S64)*e5((t-UP[0])/(UP[1]-UP[0]));
+function pop(y,h,sc){if(h<=0)return;const Y=(y-sc)*K,HH=ROW*K;m.fillStyle=`rgba(250,246,239,${.74*h})`;m.fillRect(0,0,972,1000);const s=1+.035*h;m.save();m.translate(486,Y+HH/2);m.scale(s,s);m.shadowColor=`rgba(80,30,5,${.38*h})`;m.shadowBlur=46;m.shadowOffsetY=16;m.fillStyle='#fffdf9';m.beginPath();m.roundRect(-452,-HH/2+6,904,HH-10,26);m.fill();m.shadowColor='#0000';m.lineWidth=5;m.strokeStyle=`rgba(176,71,29,${h})`;m.stroke();m.clip();
+ const im=y<2000?P.A0:P.B1,o=y<2000?1000:8505;m.drawImage(im,0,(y-o+3)*PX,1064,(ROW-6)*PX,-486,-HH/2+3*K,972,(ROW-6)*K);m.restore()}
+function card(t){const N=9,a=pos(t),b=pos(t+1/42);m.globalAlpha=1;m.fillStyle='#faf6ef';m.fillRect(0,0,972,1000);const n=Math.abs(b-a)<.6?1:N;for(let i=0;i<n;i++){m.globalAlpha=1/(i+1);if(i){m.fillStyle='#faf6ef';m.fillRect(0,0,972,1000)}list(a+(b-a)*i/n)}m.globalAlpha=1;
+ pop(8655,io((t-DN[1]-.02)/.3)*(1-io((t-UP[0]+.2)/.2)),a);if(t>UP[1])pop(1012,io((t-UP[1]-.02)/.3),a);
+ m.fillStyle='#faf6ef';m.fillRect(0,0,972,HD*K-6);m.drawImage(P.head,0,0,1064,291,0,0,972,291*972/1064)}
+function seek(t){
+ x.filter='none';
+ if(t<CUT[1])frame('a',t*.96,1.04+.05*t/2,0,-40);
+ else if(t<CUT[2]){const u=t-CUT[1];x.filter='brightness(1.18)';frame('b',u*.78,1.14-.05*u/2.5,0,-210)}
+ else if(t<CUT[3]){const u=(t-CUT[2])%3.8,v=u<1.9?u:3.8-u;x.filter='blur(34px) brightness(.5) saturate(1.1)';frame('a',v,1.25);x.filter='none';x.fillStyle='#2b140ab8';x.fillRect(0,0,W,H)}
+ else{const u=t-CUT[3];x.filter='brightness(.82)';frame('c',u*.57,1.16+.03*u,0,150)}
+ x.filter='none';
+ const hit=(t0,d=.22)=>t>=t0&&t<t0+d?1-(t-t0)/d:0,fl=hit(CUT[1],.14)*.2+hit(CUT[3],.3)*.5;if(fl>0){x.fillStyle=`rgba(255,214,170,${fl})`;x.fillRect(0,0,W,H)}
+ $('shade').style.opacity=t<CUT[2]?1:0;if(t>=CUT[3]){const g=x.createLinearGradient(0,150,0,1180);g.addColorStop(0,'#0d060399');g.addColorStop(.7,'#0d060399');g.addColorStop(1,'#0d060300');x.fillStyle=g;x.fillRect(0,0,W,1180)}
+ if(t<CUT[1])lines($('hook'),['Bangkok’s best','restaurant?'],t,-.7,.1,CUT[1]-.02);else lines($('hook'),['<em>8 guides</em> name','the same one.'],t,CUT[1]+.08,.12,CUT[2]-.1);
+ $('hook').style.display=t<CUT[2]?'':'none';
+ const on=t>=CUT[2]&&t<CUT[3]+.15;$('card').style.display=$('head').style.display=$('note').style.display=on?'':'none';
+ if(on){const inn=out((t-CUT[2])/.55),o=1-cl((t-CUT[3])/.12);card(t);$('card').style.transform=`translateY(${(1-inn)*1400}px) scale(${1+.012*(t-CUT[2])/8})`;$('card').style.opacity=o;$('note').style.opacity=cl((t-5.2)/.3)*o;
+  if(t<7.2)lines($('head'),['What do','diners say?'],t,CUT[2]+.2,.1,7.05);
+  else if(t<9.15)lines($('head'),['Diners put it','<em>64th.</em>'],t,7.28,.1,9.0);
+  else lines($('head'),['And their','<em>No. 1?</em>'],t,9.3,.1,CUT[3]-.04)}
+ const e=t-CUT[3];$('url').style.display=$('free').style.display=$('endt').style.display=e>=0?'':'none';
+ if(e>=0){lines($('endt'),['Guides,','or diners?'],t,CUT[3]+.1,.12);const a=back((e-.6)/.4);$('url').style.transform=`scale(${.84+.16*a})`;$('url').style.opacity=cl((e-.6)/.2);$('free').style.opacity=cl((e-1.2)/.3)}
+ $('ai').style.display=t>=CUT[2]&&t<CUT[3]?'none':'';
+ document.body.style.opacity=t>TOTAL-.35?1-cl((t-(TOTAL-.35))/.35):1;
+}
+(async()=>{for(const k of 'abc')F[k]=await Promise.all([...Array(49)].map((_,i)=>load(`../clip3/${k}_${String(i+1).padStart(2,'0')}.jpg`)));for(const k of ['head','A0','A1','B0','B1'])P[k]=await load(`../clip3/${k}.png`);
+ await Promise.all(['740 90px SS','750 90px AR','600 40px AR'].map(f=>document.fonts.load(f)));seek(0);document.title='ready'})();
+</script>
