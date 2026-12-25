@@ -8,3 +8,4 @@ Prompts are word for word from the order. Takes that fail the check (round coins
 | Shot | Prompt (start) | File | Render | Honest line |
 |---|---|---|---|---|
 | A | "Seen from above, a small brown cloth bag tied with cord drops into dark green sea water in the narrow gap between two old wooden ship hulls, big splash…" | `video/5b_t1_A_bag_splash_between_hulls_704x1280_49f_seed4242.mp4` | 11.6 min | Strong: top-down, the bag on its cord hits the dark green water between old wooden hulls, big white splash and flying drops, hard side light. Catch: four hulls, not two, and the bag hangs on the cord rather than falling free |
+| A | (same) | `video/5b_t1_A_bag_splash_between_hulls_704x1280_49f_seed1111.mp4` | 9.6 min | Very close to the order: exactly two big old hulls with a narrow strip of dark green water, the bag swings down on its cord and splashes. Catch: low side angle, not from above, and the cord stays tied to the bag (it is lowered, not dropped) |
