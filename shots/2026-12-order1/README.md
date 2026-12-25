@@ -46,3 +46,6 @@ Shots and results are added below as they finish.
 | ~~seed 4242 of shot 3~~ (left out) | 8.7 min | **Not delivered:** an invented brand mark appeared on the bag and red airline-style lettering on the plane, against "no logo, no readable text". A replacement, seed 2468, is queued |
 | `video/5b_o1_3_racket_bag_airport_sunrise_704x1280_49f_seed1111.mp4` | 8.9 min | Good: racket bag silhouette against an airport window at sunrise, plane blurred behind, nothing readable |
 | `video/5b_o1_5_flaming_wok_street_kitchen_704x1280_49f_seed4242.mp4` | 8.5 min | Good: wok with big flames on a blue gas burner, dark kitchen; only a hand edge at the handle, no face |
+| `video/5b_o1_5_flaming_wok_street_kitchen_704x1280_49f_seed1111.mp4` | 8.6 min | Good: flaming wok in an outdoor street kitchen at night, blurred wall behind; a forearm and hand on the handle, no face |
+| `video/5b_o1_7_clinic_reception_morning_704x1280_49f_seed4242.mp4` | 8.4 min | Good: bright empty lobby, tall windows, plants, shiny floor; reads as a modern clinic or office, nothing readable |
+| `video/5b_o1_7_clinic_reception_morning_704x1280_49f_seed1111.mp4` | 8.4 min | Good: clean empty corridor with sunlit windows and a city behind, calm and clinical, no people, no text |
