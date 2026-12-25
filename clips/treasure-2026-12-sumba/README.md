@@ -11,3 +11,4 @@ engine, modern objects".
 | File | Time | Honest line |
 |---|---|---|
 | `video/5b_tr_A_wooden_block_rope_underwater_704x1280_49f_seed4242.mp4` | 8.8 min | Strong: weathered wooden block on a thick hemp rope hangs in clear blue water, bright rippling surface above, nothing modern; it sits fairly close under the surface rather than "well below" |
+| `video/5b_tr_A_wooden_block_rope_underwater_704x1280_49f_seed1111.mp4` | 9.7 min | Good: dark weathered block hanging dead still on a thin rope, strong rippling surface above. Catch: a sandy floor with light patterns shows at the bottom, so the water looks shallow (weaker for "the sea is deeper than the rope"); seed 4242 has no floor |
