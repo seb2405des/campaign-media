@@ -1,0 +1,33 @@
+{
+  "text": "หก ศึกชิงแชมป์โลก ชกวันไหน ดูช่องไหน ดูได้ที่ eventglobe.app",
+  "load_seconds": 66.7,
+  "seed": 2512,
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "runs": [
+    {
+      "voice": "confident_young_man",
+      "prompt": "(A confident young man, clear steady voice, Thai speaker)หก ศึกชิงแชมป์โลก ชกวันไหน ดูช่องไหน ดูได้ที่ eventglobe.app",
+      "seconds": 11.2,
+      "audio_seconds": 10.08,
+      "torch_peak_alloc_MiB": 5547,
+      "file": "/home/lab/free-tools-test/results/voice/extra_number_as_word/confident_young_man.wav"
+    },
+    {
+      "voice": "warm_young_woman",
+      "prompt": "(A warm young woman, friendly bright voice, Thai speaker)หก ศึกชิงแชมป์โลก ชกวันไหน ดูช่องไหน ดูได้ที่ eventglobe.app",
+      "seconds": 3.8,
+      "audio_seconds": 3.52,
+      "torch_peak_alloc_MiB": 5378,
+      "file": "/home/lab/free-tools-test/results/voice/extra_number_as_word/warm_young_woman.wav"
+    },
+    {
+      "voice": "energetic_sports_presenter",
+      "prompt": "(An energetic sports presenter, excited fast-paced announcer voice, Thai speaker)หก ศึกชิงแชมป์โลก ชกวันไหน ดูช่องไหน ดูได้ที่ eventglobe.app",
+      "seconds": 5.0,
+      "audio_seconds": 4.64,
+      "torch_peak_alloc_MiB": 5386,
+      "file": "/home/lab/free-tools-test/results/voice/extra_number_as_word/energetic_sports_presenter.wav"
+    }
+  ]
+}
