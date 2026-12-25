@@ -38,3 +38,7 @@ photorealistic, cinematic light, calm slow camera movement." Negative prompt: "t
 watermark, brand, face, child, distorted hands, extra fingers, extra hands, low quality".
 
 Shots and results are added below as they finish.
+
+| File | Time | Honest line |
+|---|---|---|
+| `video/5b_o1_1_tennis_court_rain_dusk_704x1280_49f_seed4242.mp4` | 9.5 min | Good: empty wet green tennis court at dusk, net, palms and tall buildings behind, no people, no readable text |

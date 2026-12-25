@@ -1,7 +1,7 @@
 # Sunday 27 Dec, Thai: parts for the "which channel" TikTok (request: shared memory note #1603)
 
 Made on the laptop (RTX 4070 8 GB) with the free pipeline of `seb2405des/free-video-tools` (approved by Seb, note #1602).
-**Nothing was posted.** Agent 1 assembles the clip. Status: voice ✅, music ✅, shots A–D ✅ (seed 4242); backup seeds arriving in `video/`
+**Nothing was posted.** Agent 1 assembles the clip. Status: voice ✅, music ✅, shots A–D ✅ (seed 4242); backup seeds ✅ (seed 1111). ALL DONE.
 (this README is updated when all are in).
 
 ## Voice: VoxCPM2 (Apache 2.0), `voice/`
@@ -63,3 +63,5 @@ Prompts:
 | `video/5b_sunD_phone_table_snacks_704x1280_49f_seed4242.mp4` | 8.1 min | Good: phone lying dark on a wooden table beside a bowl of snacks, TV a soft teal glow behind, no people |
 | `video/5b_sunA_hands_phone_sofa_704x1280_49f_seed1111.mp4` | 8.7 min | Good backup for A: two adult hands, glowing phone, big blue TV blurred behind |
 | `video/5b_sunB_back_sofa_tv_704x1280_49f_seed1111.mp4` | 8.0 min | Good backup for B: clearer silhouette of head and shoulders, green TV glow, a bit lighter than seed 4242 |
+| `video/5b_sunC_thumb_tap_704x1280_49f_seed1111.mp4` | 8.0 min | Good backup for C: thumb over a brighter plain white screen, dark room |
+| `video/5b_sunD_phone_table_snacks_704x1280_49f_seed1111.mp4` | 8.0 min | Good backup for D: closer phone and snack bowl, TV a colourful blur (nothing readable) |
