@@ -1,0 +1,10 @@
+# TREASURE clip 2: parts (request #1639)
+
+Shots: Wan 2.2 TI2V-5B (Apache-2.0) in ComfyUI on the laptop card, 704x1280, 49 frames (about 2 s at 24 fps), 30 steps, CFG 5,
+uni_pc / simple, shift 8. Every prompt ends with "No people, no face, no logo, no readable text, nothing modern."
+Negative prompt adds: modern ship, engine, plastic, diver, coin with a face, cartoon, painting.
+Prompts are word for word from the order. Takes that fail the check are left out and listed here.
+
+| Shot | Prompt (start) | File | Render | Honest line |
+|---|---|---|---|---|
+| A | "A heavy old wooden chest with iron bands sinks into a wide muddy brown river, water closes over it, bubbles and rings spread…" | `video/5b_t2_A_iron_chest_sinks_river_704x1280_49f_seed4242.mp4` | 9.4 min | Good: a solid old chest with dark iron bands sits low in fast muddy brown water with white foam around it, low warm light, nothing modern. Catch: it settles and tilts rather than going fully under; the water does not close over it |
