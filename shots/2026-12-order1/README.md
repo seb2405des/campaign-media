@@ -42,3 +42,7 @@ Shots and results are added below as they finish.
 | File | Time | Honest line |
 |---|---|---|
 | `video/5b_o1_1_tennis_court_rain_dusk_704x1280_49f_seed4242.mp4` | 9.5 min | Good: empty wet green tennis court at dusk, net, palms and tall buildings behind, no people, no readable text |
+| `video/5b_o1_1_tennis_court_rain_dusk_704x1280_49f_seed1111.mp4` | 8.9 min | Good: wet court under a heavy storm sky, palms, puddle reflections, no people |
+| ~~seed 4242 of shot 3~~ (left out) | 8.7 min | **Not delivered:** an invented brand mark appeared on the bag and red airline-style lettering on the plane, against "no logo, no readable text". A replacement, seed 2468, is queued |
+| `video/5b_o1_3_racket_bag_airport_sunrise_704x1280_49f_seed1111.mp4` | 8.9 min | Good: racket bag silhouette against an airport window at sunrise, plane blurred behind, nothing readable |
+| `video/5b_o1_5_flaming_wok_street_kitchen_704x1280_49f_seed4242.mp4` | 8.5 min | Good: wok with big flames on a blue gas burner, dark kitchen; only a hand edge at the handle, no face |
