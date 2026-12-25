@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><title>wait</title><link rel="stylesheet" href="fonts.css"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#06302b;color:#fff;font-family:IN}
+canvas,.full{position:absolute;inset:0;width:1080px;height:1920px}
+#shade{background:linear-gradient(180deg,#0000 36%,#04302bc4 68%,#04302bf0)}
+.big{position:absolute;left:0;right:0;text-align:center;font-weight:770;letter-spacing:-.045em;line-height:1;text-shadow:0 4px 40px #02201c88}
+.ln{display:block;overflow:hidden;padding:.02em 0 .22em;margin-bottom:-.2em}.ln>span{display:block}
+.big em{font-style:normal;color:#8df0dd}
+#hook{top:1205px;font-size:150px}#head{top:190px;font-size:114px;z-index:3}
+#card{position:absolute;left:54px;top:500px;width:972px;height:1000px;border-radius:40px;overflow:hidden;background:#eef1f0;box-shadow:0 0 0 3px #ffffff22,0 50px 130px #001a16b0}
+#card canvas{left:0;top:0;width:972px;height:1000px}
+#ai{position:absolute;left:54px;top:222px;font:600 28px AR;color:#fff;background:#000000a8;border-radius:99px;padding:8px 22px 9px}
+#endt{top:1090px;font-size:142px}#url{position:absolute;left:0;right:0;top:1424px;text-align:center;font:760 100px/1 IN;letter-spacing:-.045em;color:#8df0dd}
+#free{position:absolute;left:0;right:0;top:1556px;text-align:center;font:600 38px/1.35 IN;letter-spacing:-.01em}
+</style><canvas id="bg" width="1080" height="1920"></canvas><div id="shade" class="full"></div>
+<div id="hook" class="big"></div><div id="head" class="big"></div>
+<div id="card"><canvas id="mc" width="972" height="1000"></canvas></div>
+<div id="endt" class="big"></div><div id="url">medihub101.com</div><div id="free">Prices from the providers’ own websites,<br>with the date we checked.</div><div id="ai">AI-generated</div>
+<script>
+
+const $=i=>document.getElementById(i),W=1080,H=1920,TOTAL=15.8,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUT=[0,2.45,4.7,12.2],SC=[5.5,7.75],TAP=8.35,PUSH=8.5;
+const F={},P={};const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+const x=$('bg').getContext('2d'),m=$('mc').getContext('2d');x.imageSmoothingQuality=m.imageSmoothingQuality='high';
+function frame(k,sec,z,dx=0,dy=0){const n=F[k].length,f=cl(sec*24,0,n-1.001),i=Math.floor(f),q=f-i,s=Math.max(W/704,H/1280)*z,w=704*s,h=1280*s,L=(W-w)/2+dx,T=(H-h)/2+dy;x.globalAlpha=1;x.drawImage(F[k][i],L,T,w,h);if(q>.02){x.globalAlpha=q;x.drawImage(F[k][i+1],L,T,w,h);x.globalAlpha=1}}
+function lines(el,L,t,t0,step=.09,t1=99){const h=L.map(s=>`<span class="ln"><span>${s}</span></span>`).join('');if(el.dataset.h!==h){el.innerHTML=h;el.dataset.h=h}[...el.querySelectorAll('.ln>span')].forEach((s,i)=>{const a=out((t-t0-i*step)/.38);s.style.transform=`translateY(${(1-a)*108}%)`});el.style.opacity=t<t0?0:1-cl((t-t1)/.14)}
+
+const K=972/412,PX=1054/411.875,HD=133,O=[0,436.25,871.875];
+function piece(im,y0,y1,at){m.drawImage(im,0,y0*PX,1054,(y1-y0)*PX,0,at*K,972,(y1-y0)*K+.7)}
+function list(sc){for(let i=0;i<3;i++){const a=i?0:HD,b=Math.min(435.7,1117/PX);piece(P['p'+i],a,b,O[i]+a-sc)}}
+const pos=t=>{const q=cl((t-SC[0])/(SC[1]-SC[0]));return 880*q*q*q*(q*(q*6-15)+10)};
+function card(t){m.setTransform(1,0,0,1,0,0);const p=out((t-PUSH)/.42);m.save();m.translate(-300*p,0);m.fillStyle='#eef1f0';m.fillRect(0,0,972,1000);
+ const a=pos(t),b=pos(t+1/42),n=Math.abs(b-a)<.6?1:7;for(let i=0;i<n;i++){m.globalAlpha=1/(i+1);list(a+(b-a)*i/n)}m.globalAlpha=1;
+ const h=io((t-SC[1]-.02)/.25);if(h>0){const Y=(1181-a)*K,HH=40*K;m.fillStyle=`rgba(238,241,240,${.7*h})`;m.fillRect(0,0,972,1000);m.save();m.translate(486,Y+HH/2);m.scale(1+.04*h,1+.04*h);m.shadowColor=`rgba(0,60,50,${.32*h})`;m.shadowBlur=40;m.shadowOffsetY=14;m.fillStyle='#fff';m.beginPath();m.roundRect(-458,-HH/2-10,916,HH+20,28);m.fill();m.shadowColor='#0000';m.lineWidth=5;m.strokeStyle=`rgba(15,127,113,${h})`;m.stroke();m.clip();m.globalCompositeOperation='multiply';m.drawImage(P.p2,0,(1181-O[2]+1.5)*PX,1054,37*PX,-486,-HH/2+1.5*K,972,37*K);m.restore()}
+ m.drawImage(P.p0,0,0,1054,HD*PX,0,0,972,HD*K);
+ const q=(t-TAP+.22)/.6;if(q>0&&q<1){const r=q<.36?70-32*q/.36:38+80*(q-.36)/.64;m.globalAlpha=q<.36?q/.36*.5:.5*(1-(q-.36)/.64);m.fillStyle='#0f7f71';m.beginPath();m.arc(620,(1201-a)*K,r,0,7);m.fill();m.globalAlpha=1}
+ m.restore();
+ if(p>0){m.save();m.translate(972*(1-p),0);m.shadowColor='#0005';m.shadowBlur=50;m.fillStyle='#eef1f0';m.fillRect(0,0,972,1000);m.shadowColor='#0000';const s=972/1054;m.drawImage(P.cu,0,0,1054,1084,0,0,972,1000);
+  const mk=(X,Y,w,q)=>{if(q<=0)return;m.globalCompositeOperation='multiply';m.fillStyle='#9ff0df';m.beginPath();m.roundRect(X*s,Y*s,w*s*io(q),50*s,8);m.fill();m.globalCompositeOperation='source-over'};mk(352,683,524,(t-9.35)/.45);mk(46,741,640,(t-9.75)/.5);m.restore()}}
+function seek(t){
+ x.filter='none';
+ if(t<CUT[1])frame('a',t*.8,1.04+.05*t/2.4,0,0);
+ else if(t<CUT[2]){const u=t-CUT[1];frame('b',u*.85,1.27-.05*u/2.2,0,-190)}
+ else if(t<CUT[3]){const u=(t-CUT[2])%3.8,v=u<1.9?u:3.8-u;x.filter='blur(34px) brightness(.5) saturate(1.2)';frame('a',v,1.25);x.filter='none';x.fillStyle='#06413ac0';x.fillRect(0,0,W,H)}
+ else{const u=t-CUT[3];frame('c',u*.54,1.03+.03*u,0,-40)}
+ x.filter='none';
+ const hit=(t0,d=.22)=>t>=t0&&t<t0+d?1-(t-t0)/d:0,fl=hit(CUT[1],.14)*.2+hit(CUT[3],.3)*.5;if(fl>0){x.fillStyle=`rgba(220,255,248,${fl})`;x.fillRect(0,0,W,H)}
+ const pg=t>=CUT[2]&&t<CUT[3];$('shade').style.opacity=pg?0:1;
+ if(t<CUT[1])lines($('hook'),['How much is','a check-up?'],t,-.7,.1,CUT[1]-.02);else lines($('hook'),['Call <em>every</em>','hospital?'],t,CUT[1]+.08,.12,CUT[2]-.1);
+ $('hook').style.display=t<CUT[2]?'':'none';
+ const on=t>=CUT[2]&&t<CUT[3]+.12;$('card').style.display=$('head').style.display=on?'':'none';
+ if(on){const inn=out((t-CUT[2])/.5),o=1-cl((t-CUT[3])/.1);card(t);$('card').style.transform=`translateY(${(1-inn)*1400}px) scale(${1+.012*(t-CUT[2])/8})`;$('card').style.opacity=o;
+  if(t<8.6)lines($('head'),['30 treatments.','<em>Published prices.</em>'],t,CUT[2]+.2,.1,8.45);else lines($('head'),['<em>31 hospitals</em>','publish theirs.'],t,8.68,.1,CUT[3]-.06)}
+ const e=t-CUT[3];$('url').style.display=$('free').style.display=$('endt').style.display=e>=0?'':'none';
+ if(e>=0){lines($('endt'),['See it before','you book.'],t,CUT[3]+.1,.12);const a=back((e-.7)/.4);$('url').style.transform=`scale(${.84+.16*a})`;$('url').style.opacity=cl((e-.7)/.2);$('free').style.opacity=cl((e-1.3)/.3)}
+ $('ai').style.display=pg?'none':'';
+ document.body.style.opacity=t>TOTAL-.35?1-cl((t-(TOTAL-.35))/.35):1;
+}
+(async()=>{for(const k of 'abc')F[k]=await Promise.all([...Array(49)].map((_,i)=>load(`../clip5/${k}_${String(i+1).padStart(2,'0')}.jpg`)));for(const k of ['p0','p1','p2','cu'])P[k]=await load(`../clip5/${k}.png`);
+ await Promise.all(['770 90px IN','760 90px IN','600 40px IN'].map(f=>document.fonts.load(f)));seek(0);document.title='ready'})();
+</script>
