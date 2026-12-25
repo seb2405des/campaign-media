@@ -8,3 +8,4 @@ Prompts are word for word from the order. Takes that fail the check are left out
 | Shot | Prompt (start) | File | Render | Honest line |
 |---|---|---|---|---|
 | A | "A heavy old wooden chest with iron bands sinks into a wide muddy brown river, water closes over it, bubbles and rings spread…" | `video/5b_t2_A_iron_chest_sinks_river_704x1280_49f_seed4242.mp4` | 9.4 min | Good: a solid old chest with dark iron bands sits low in fast muddy brown water with white foam around it, low warm light, nothing modern. Catch: it settles and tilts rather than going fully under; the water does not close over it |
+| A | (same) | `video/5b_t2_A_iron_chest_sinks_river_704x1280_49f_seed1111.mp4` | 8.9 min | Stronger of the two: the iron-banded chest tips on end and plunges into smooth muddy brown water, foam and wide rings spread, seen from above. Catch: it is still half out at the last frame |
