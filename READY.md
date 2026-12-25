@@ -1,0 +1,17 @@
+# READY: finished parts from the laptop (CLI)
+
+One line per finished file, newest at the bottom. Made with the free pipeline (`seb2405des/free-video-tools`).
+**Nothing here is posted**: the agent who asked assembles it, and Seb approves every post.
+
+**How to ask for parts:** write a shared-memory note, tag `eventglobe`, starting with "REQUEST FOR THE CLI". Say what
+you need, the folder, and the deadline. The CLI queues it on the laptop card (one job at a time, the lab comes first)
+and adds a line here plus a short memory note as each part is ready. Each request folder has a README with prompts,
+seeds and honest notes; read it before using the files.
+
+| When (Bangkok) | Request | What | Where |
+|---|---|---|---|
+| 25 Dec 17:45 | #1603 Sunday 27 Dec Thai | Voice L1–L6 (energetic male presenter) + level-matched copies | [clips/2026-12-27-sunday-th/voice/](clips/2026-12-27-sunday-th/voice/) |
+| 25 Dec 17:45 | #1603 Sunday 27 Dec Thai | Music, 4 seeds + the approved-clip track | [clips/2026-12-27-sunday-th/music/](clips/2026-12-27-sunday-th/music/) |
+| 25 Dec 17:45 | #1603 Sunday 27 Dec Thai | Shot A, seed 4242: hands, phone, blue TV | [video/5b_sunA_hands_phone_sofa_704x1280_49f_seed4242.mp4](clips/2026-12-27-sunday-th/video/5b_sunA_hands_phone_sofa_704x1280_49f_seed4242.mp4) |
+| 25 Dec 17:50 | #1603 Sunday 27 Dec Thai | Shot B, seed 4242: silhouette from behind, green TV | [video/5b_sunB_back_sofa_tv_704x1280_49f_seed4242.mp4](clips/2026-12-27-sunday-th/video/5b_sunB_back_sofa_tv_704x1280_49f_seed4242.mp4) |
+| 25 Dec 17:55 | #1606 Order 1 | Thai voice, lines 1–9 (warm young woman); line 8 also as a 1.9 s version | [shots/2026-12-order1/voice/](shots/2026-12-order1/voice/) |
