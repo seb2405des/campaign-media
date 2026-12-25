@@ -1,0 +1,45 @@
+{
+ "length": 21.1,
+ "lines": [
+  {
+   "at": 0.1,
+   "max": 2.35,
+   "say": "Six title fights. Two months."
+  },
+  {
+   "at": 2.5,
+   "max": 2.5,
+   "say": "January ninth: Serrano, Falzon."
+  },
+  {
+   "at": 5.1,
+   "max": 2.5,
+   "say": "January eleventh: Eewahta, Santiago."
+  },
+  {
+   "at": 7.7,
+   "max": 2.5,
+   "say": "January thirtieth: Doobwah, Parker."
+  },
+  {
+   "at": 10.3,
+   "max": 2.5,
+   "say": "February sixth: Garcia, Lopez."
+  },
+  {
+   "at": 12.9,
+   "max": 2.5,
+   "say": "February twenty-seventh: Ennis, Kelly."
+  },
+  {
+   "at": 15.5,
+   "max": 2.0,
+   "say": "March ninth: Eenoway, Carrington."
+  },
+  {
+   "at": 17.6,
+   "max": 3.35,
+   "say": "Find the fight, and your channel. Event globe dot app."
+  }
+ ]
+}
