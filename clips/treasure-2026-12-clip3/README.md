@@ -8,3 +8,4 @@ Prompts are word for word from the order. Takes that fail the check are left out
 | Shot | Prompt (start) | File | Render | Honest line |
 |---|---|---|---|---|
 | A | "Under clear shallow sea water, an old open wooden chest full of small round silver coins stands between dark rocks, light rays dance over the coins…" | seed 4242, LEFT OUT | 9.6 min | Left out: the chest is a shiny new varnished box with a brass clasp, like a toy or gift box, and it sits on a rock above the water line instead of under water |
+| A | (same) | seed 1111, LEFT OUT | 9.7 min | Left out for the same reason: a new varnished box full of coins sitting on a dry rock, water behind it, not under it. Retried once with a simpler prompt (fully under water, old rotted chest with algae, coins spilling onto rocks), seed 2468 |
