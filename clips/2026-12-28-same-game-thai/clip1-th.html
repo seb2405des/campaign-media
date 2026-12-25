@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><title>wait</title><link rel="stylesheet" href="fonts.css"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#04060d;color:#fff;font-family:IN}
+canvas,.full{position:absolute;inset:0;width:1080px;height:1920px}
+#shade{background:linear-gradient(180deg,#0000 45%,#02040bcc 78%,#02040be6)}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:KN;font-weight:800;line-height:1.24;letter-spacing:0;text-shadow:0 4px 40px #000c}
+.ln{display:block;overflow:hidden;padding:.04em 0 .1em;margin-bottom:-.1em}.ln>span{display:block}
+#card{position:absolute;left:54px;top:640px;width:972px;transform-origin:50% 40%;border-radius:44px;overflow:hidden;background:#05070f;box-shadow:0 0 0 2px #7dd3fc3d,0 50px 140px #000d}
+#card img{position:absolute;left:0;top:0;width:972px;display:block}
+#ring{position:absolute;width:120px;height:120px;margin:-60px;border-radius:50%;background:#ffffff66;border:4px solid #fffc}
+#where{top:385px;font-size:158px}
+#ai{position:absolute;left:54px;top:236px;font:600 28px IN;color:#ffffffb8;text-shadow:0 1px 8px #000}
+#url{position:absolute;left:0;right:0;top:618px;text-align:center;font:800 124px/1 IN;letter-spacing:-.035em;color:#7dd3fc}
+#free{position:absolute;left:0;right:0;top:760px;text-align:center;font:600 46px KN;color:#fff}
+#endt{top:290px;font-size:122px}
+</style><canvas id="bg" width="1080" height="1920"></canvas><div id="shade" class="full"></div>
+<div id="hook" class="big" style="top:1180px;font-size:136px"></div><div id="where" class="big"></div><div id="card"></div><div id="ring"></div>
+<div id="endt" class="big"></div><div id="url">eventglobe.app</div><div id="free">เช็กเวลาและช่องฟรี ไม่ต้องลงแอป</div><div id="ai">AI-generated</div>
+<script>
+const $=i=>document.getElementById(i),W=1080,H=1920,TOTAL=15.2,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUT=[0,2.2,4.5,12.0],PG=[['none',4.5,''],['th',5.7,'ไทย'],['in',6.9,'อินเดีย'],['us',8.25,'อเมริกา'],['au',9.45,'ออสเตรเลีย']];
+const F={},P={},load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+const x=$('bg').getContext('2d');x.imageSmoothingQuality='high';
+function frame(k,sec,z,dx=0,dy=0){const n=F[k].length,f=cl(sec*24,0,n-1.001),i=Math.floor(f),q=f-i,s=Math.max(W/704,H/1280)*z,w=704*s,h=1280*s,L=(W-w)/2+dx,T=(H-h)/2+dy;x.globalAlpha=1;x.drawImage(F[k][i],L,T,w,h);if(q>.02){x.globalAlpha=q;x.drawImage(F[k][i+1],L,T,w,h);x.globalAlpha=1}}
+function lines(el,L,t,t0,step=.09,t1=99){const h=L.map(s=>`<span class="ln"><span>${s}</span></span>`).join('');if(el.dataset.h!==h){el.innerHTML=h;el.dataset.h=h}[...el.querySelectorAll('.ln>span')].forEach((s,i)=>{const a=out((t-t0-i*step)/.38);s.style.transform=`translateY(${(1-a)*108}%)`});el.style.opacity=t<t0?0:1-cl((t-t1)/.14)}
+function seek(t){
+ x.filter='none';
+ if(t<CUT[1]){x.filter='brightness(1.12) contrast(1.04)';frame('a',t*.9,1.03+.05*t/2.2)}
+ else if(t<CUT[2]){const u=t-CUT[1];x.filter='brightness(1.14) contrast(1.04)';frame('b',u*.86,1.10-.05*u/2.3)}
+ else if(t<CUT[3]){const u=(t-CUT[2])%3.8,v=u<1.9?u:3.8-u;x.filter='blur(26px) brightness(.42) saturate(1.25)';frame('b',v,1.2+.02*Math.sin(t))}
+ else{const u=t-CUT[3];x.filter='brightness(.78)';frame('c',u*.62,1.02+.03*u)}
+ x.filter='none';
+ const hit=(t0,d=.22)=>t>=t0&&t<t0+d?1-(t-t0)/d:0;
+ const fl=hit(CUT[1],.16)*.35+hit(CUT[3],.3)*.55; if(fl>0){x.fillStyle=`rgba(190,230,255,${fl})`;x.fillRect(0,0,W,H)}
+ $('shade').style.opacity=t<CUT[2]?1:(t<CUT[3]?.35:0);
+ if(t<CUT[1])lines($('hook'),['บิ๊กแมตช์','ดูช่องไหน?'],t,-.7,.1,CUT[1]-.02);else lines($('hook'),['แล้วแต่ว่าคุณ','อยู่ประเทศไหน'],t,CUT[1]+.05,.12,CUT[2]-.1);
+ $('hook').style.display=t<CUT[2]?'':'none';
+ const pg=t>=CUT[2]&&t<CUT[3]+.2; $('card').style.display=pg?'':'none';
+ let k=0;for(let i=0;i<PG.length;i++)if(t>=PG[i][1])k=i;
+ if(pg){const c=PG[k],prev=PG[Math.max(0,k-1)],u=t-c[1],m=1,hh=p=>P[p].height*972/P[p].width;
+  if(!$('card').children.length)for(const q of PG)$('card').appendChild(P[q[0]]);
+  for(const q of PG)P[q[0]].style.opacity=q===c?m:(q===prev&&k?1:0),P[q[0]].style.zIndex=q===c?2:1;
+  $('card').style.height=(hh(prev[0])+(hh(c[0])-hh(prev[0]))*(k?out(u/.3):1))+'px';
+  const inn=out((t-CUT[2])/.5),z=1+(k?.035*hit(c[1],.3)*Math.sin(Math.PI*cl(u/.3)):0)+.012*(t-CUT[2])/7.5,o=1-cl((t-CUT[3])/.12);
+  $('card').style.transform=`translateY(${(1-inn)*1300}px) scale(${z})`;$('card').style.opacity=o;}
+ const wl=$('where');wl.style.display=(k>0&&t<CUT[3])?'':'none';if(k>0&&t<10.55)lines(wl,[PG[k][2]],t,PG[k][1]-.06);
+ if(t>=CUT[2]&&t<PG[1][1]){lines(wl,['เลือกประเทศ'],t,CUT[2]+.12,.08,PG[1][1]-.1);wl.style.display='';wl.style.top='395px';wl.style.fontSize='150px'}else if(t>=10.55&&t<11.2){lines(wl,['แมตช์เดียวกัน'],t,10.5,.1,11.06);wl.style.top='385px';wl.style.fontSize='158px'}else if(t>=11.2){lines(wl,['เวลาของคุณ','ช่องของคุณ'],t,11.2,.36);wl.style.top='285px';wl.style.fontSize='134px'}else{wl.style.top='385px';wl.style.fontSize='158px'}
+ const tp=5.28,r=$('ring'),ru=(t-tp)/.42;r.style.display=ru>0&&ru<1?'':'none';r.style.left=(54+972*321/412)+'px';r.style.top=(640+972*96/412)+'px';r.style.transform=`scale(${.5+.7*out(ru)})`;r.style.opacity=(1-cl((ru-.55)/.45));
+ const e=t-CUT[3];$('url').style.display=$('free').style.display=$('endt').style.display=e>=0?'':'none';
+ if(e>=0){lines($('endt'),['ทุกแมตช์','ทุกประเทศ'],t,CUT[3]+.12,.12);const a=back((e-.55)/.4);$('url').style.transform=`scale(${.8+.2*a})`;$('url').style.opacity=cl((e-.55)/.2);$('free').style.opacity=cl((e-1.15)/.3)}
+ const f0=t>TOTAL-.35?cl((t-(TOTAL-.35))/.35):0;document.body.style.opacity=1-f0;
+}
+(async()=>{for(const k of 'abc'){F[k]=await Promise.all([...Array(49)].map((_,i)=>load(`../clip1/${k}_${String(i+1).padStart(2,'0')}.jpg`)))}for(const q of PG)P[q[0]]=await load(`../clip1/pt_${q[0]}.png`);await Promise.all(['800 90px BC','800 90px IN','600 40px IN','800 90px KN','600 46px KN'].map(f=>document.fonts.load(f,'กA')));seek(0);document.title='ready'})();
+</script>
