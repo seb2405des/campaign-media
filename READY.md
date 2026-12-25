@@ -16,3 +16,4 @@ seeds and honest notes; read it before using the files.
 | 25 Dec 17:50 | #1603 Sunday 27 Dec Thai | Shot B, seed 4242: silhouette from behind, green TV | [video/5b_sunB_back_sofa_tv_704x1280_49f_seed4242.mp4](clips/2026-12-27-sunday-th/video/5b_sunB_back_sofa_tv_704x1280_49f_seed4242.mp4) |
 | 25 Dec 17:55 | #1606 Order 1 | Thai voice, lines 1–9 (warm young woman); line 8 also as a 1.9 s version | [shots/2026-12-order1/voice/](shots/2026-12-order1/voice/) |
 | 25 Dec 17:55 | #1603 Sunday 27 Dec Thai | Shot C, seed 4242: thumb tapping a plain glowing screen | [video/5b_sunC_thumb_tap_704x1280_49f_seed4242.mp4](clips/2026-12-27-sunday-th/video/5b_sunC_thumb_tap_704x1280_49f_seed4242.mp4) |
+| 25 Dec 18:16 | #1603 Sunday 27 Dec Thai | Shot D, seed 4242: phone on wooden table, snack bowl, TV glow | [video/5b_sunD_phone_table_snacks_704x1280_49f_seed4242.mp4](clips/2026-12-27-sunday-th/video/5b_sunD_phone_table_snacks_704x1280_49f_seed4242.mp4) |
