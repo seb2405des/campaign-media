@@ -57,3 +57,4 @@ Shots and results are added below as they finish.
 | `video/5b_o1_6_elegant_dish_candlelight_704x1280_49f_seed1111.mp4` | 8.9 min | OK: steam and candle look good, warm brown tones; the food is only a small pile of greens, so it looks less "elegant dish" than seed 4242 |
 | `video/5b_o1_8_hands_phone_waiting_room_704x1280_49f_seed4242.mp4` | 8.1 min | Good: two adult hands holding a dark phone (screen edge-on, nothing readable), bright clean waiting area blurred behind, blue seats |
 | `video/5b_o1_8_hands_phone_waiting_room_704x1280_49f_seed1111.mp4` | 8.6 min | Good: adult hand on a dark phone beside a metal armrest, soft beige waiting room blurred behind, nothing readable; calmer than seed 4242 |
+| `video/5b_o1_3_racket_bag_airport_sunrise_704x1280_49f_seed2468.mp4` | 8.8 min | Good replacement for seed 4242: dark plain bag in silhouette on a seat, golden sunrise, planes far and blurred, no markings, no lettering |
