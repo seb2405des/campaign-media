@@ -17,3 +17,15 @@ Prompts are word for word from the order. Takes that fail the check (round coins
 | D | "Two old wooden sailing ships with furled sails lie side by side at a wooden pier in a calm tropical bay, green hills behind…" | `video/5b_t1_D_two_ships_at_pier_704x1280_49f_seed4242.mp4` | 9.8 min | Pretty and calm: two old wooden ships side by side, low wooden pier with a roofed end, green hills, golden light, mirror water, nobody visible. Catch: the sails are set, not furled, and the camera barely moves |
 | E (retry) | "Close-up at the dark sea floor, three small thin oval gold pieces lie half buried in soft dark grey mud, only their edges show, one glints as a faint light ray passes…" (simpler retry) | `video/5b_t1_E2_oval_gold_half_buried_704x1280_49f_seed2468.mp4` | 8.7 min | Right this time: three small oval gold pieces sunk into a dark sea floor, a soft beam of light slides across them, very moody. Catch: the gold is small in the frame and the top third is near-black, so it needs a crop or a slow push in the edit |
 | C (retry) | "Under water, one limp, empty, flat brown cloth bag, still tied with cord at the neck, with a ragged tear along its bottom, drifts slowly upward…" (simpler retry) | `video/5b_t1_C2_limp_empty_bag_704x1280_49f_seed2468.mp4` | 9.8 min | Says "empty" clearly: a flat cloth bag, cord knotted at the top, frayed open bottom, nothing inside. Catch: it looks graphic rather than deep, lying flat on plain green with almost no motion, more like a cloth on a table than drifting up through water; best used short |
+
+**Music:** ACE-Step 1.5 (MIT), turbo + 0.6B LM, 8 steps, 36 s, 4 seeds, prompt from the order: "Instrumental, no vocals. slow dark
+cinematic mystery with a playful edge, plucked low strings, soft ticking pulse, one deep hit at 1 second, near silence at 12 seconds,
+then a warm low rise and a clean ending". Notes from the loudness of each second, not judged by ear. None of them made the near
+silence at 12 s, so the stop of all sound has to be cut in the edit.
+
+| File | Honest line |
+|---|---|
+| `music/clip1_music_36s_seed404.wav` ★ | Quiet ticking for 10 s, then a hit about every 5 s (10, 15, 20, 25 s), fades out at 31 s, silent from 32 s. Most room for the voice and the cut |
+| `music/clip1_music_36s_seed202.wav` | Quiet 5 s, big entry at 6 s, loud peaks at 14 and 21 s, fades from 27 s, silent from 29 s |
+| `music/clip1_music_36s_seed101.wav` | Full from the start, even all through, fades from 29 s, ends at 34 s |
+| `music/clip1_music_36s_seed303.wav` | Even level, lifts a little at 9 and 16 s, fades from 30 s, ends at 33 s |
