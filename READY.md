@@ -142,3 +142,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 21:10 | #1774 FOUR film B shot b11 (Turbo 5 s) | [video/hd/5bt_fb_b11_mantel_golden_egg_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5bt_fb_b11_mantel_golden_egg_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 21:20 | #1774 TREASURE | FOUR FILM B FINISHED: "Lost treasures next door?", 60.2 s, 1080x1920, -14 LUFS; small copy 3.68 MB; new phone, no cartoons | [final/](clips/treasure-2026-12-four/final/) |
 | 26 Dec 21:18 | #1751 Thai F3 shot 3A (Turbo 5 s) | [video/hd/5bt_th_3A_bw_aerial_1950s_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f3/video/hd/5bt_th_3A_bw_aerial_1950s_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 26 Dec 21:24 | #1751 Thai F3 shot 3B (Turbo 5 s) | [video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f3/video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4) |

@@ -29,3 +29,4 @@ Honest note: The 1 s stop at 18 s is NOT in any seed: cut it in at 18 s in the e
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
 | 3A | 22 | 4242 Turbo 5 s | video/hd/5bt_th_3A_bw_aerial_1950s_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: black-and-white 1950s-style aerial over flat rice fields and winding rivers and canals, a steady forward flight for 5 s; small white farm buildings appear late (fine, no writing) |
+| 3B | 11 | 4242 Turbo 5 s | video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: close, two weathered adult hands part tall wet green grass in warm backlight, slow real motion; no face |
