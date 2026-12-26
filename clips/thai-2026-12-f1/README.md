@@ -32,3 +32,8 @@ Five new takes each, same voice and reference; the file was replaced only when t
 |---|---|---|---|---|
 | 01 | 99 | 5.81 / 4.0 s | longer than asked (OK per #1760) | 0.99 |
 | 05 | 99 | 4.5 / 4.0 s | longer than asked (OK per #1760) | 0.84 |
+
+## Shots (UPGRADED: SDXL still -> Wan 2.2 TI2V-5B picture-first, 49 frames -> RIFE x2 + RealESRGAN x2, 1080x1920; _hd = 48 fps, _hd_slow = 24 fps slow motion)
+
+| shot | still seed | video seed | file | note |
+|---|---|---|---|---|
