@@ -148,3 +148,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 21:59 | #1751 Thai F4 shot 4A (Turbo 5 s) | [video/hd/5bt_th_4A_earth_bank_forest_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4A_earth_bank_forest_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 22:06 | #1751 Thai F4 shot 4C (Turbo, cut 2.7 s) | [video/hd/5bt_th_4C_rain_basin_forest_704x1280_121f_seed4242_i2v_cut_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4C_rain_basin_forest_704x1280_121f_seed4242_i2v_cut_hd.mp4) |
 | 26 Dec 22:13 | #1751 Thai F4 shot 4B (Turbo 5 s) | [video/hd/5bt_th_4B_forest_light_scan_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4B_forest_light_scan_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 26 Dec 22:20 | #1751 Thai F4 shot 4D (Turbo 5 s) | [video/hd/5bt_th_4D_stream_stony_path_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4D_stream_stony_path_704x1280_121f_seed4242_i2v_hd.mp4) |
