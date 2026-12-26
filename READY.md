@@ -130,3 +130,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 19:10 | #1771 TREASURE | FOUR FILM A FINISHED: "Lost in the dumbest way", 60.2 s, 1080x1920, -14 LUFS; small copy 3.66 MB | [final/](clips/treasure-2026-12-four/final/) |
 | 26 Dec 19:12 | #1774 FOUR film B shot b01 (UPGRADED HD) | [video/hd/5b_fb_b01_window_glow_street_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b01_window_glow_street_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 19:24 | #1774 FOUR film B shot b03 (UPGRADED HD) | [video/hd/5b_fb_b03_stamp_album_attic_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b03_stamp_album_attic_704x1280_49f_seed4242_i2v_hd.mp4) |
+| 26 Dec 19:35 | #1774 FOUR film B shot b02 (UPGRADED HD) | [video/hd/5b_fb_b02_broken_showcase_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b02_broken_showcase_704x1280_49f_seed4242_i2v_hd.mp4) |
