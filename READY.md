@@ -154,3 +154,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 22:48 | #1810 film C shot c5 (Turbo 5 s) | [video/hd/5bt_fc_c5_mekong_temple_ruin_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-c/video/hd/5bt_fc_c5_mekong_temple_ruin_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 22:55 | #1810 film C shot c4 (Turbo 5 s) | [video/hd/5bt_fc_c4_coins_sea_floor_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-c/video/hd/5bt_fc_c4_coins_sea_floor_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 23:06 | #1810 film C shot c3 (Turbo 5 s) | [video/hd/5bt_fc_c3_boat_heels_river_704x1280_121f_seed4242_i2v_new_hd.mp4](clips/treasure-2026-12-four-c/video/hd/5bt_fc_c3_boat_heels_river_704x1280_121f_seed4242_i2v_new_hd.mp4) |
+| 27 Dec 01:53 | #1803 THAI FILM 1 FINISHED (elephant trap), 40.7 s, -14 LUFS, small 2.67 MB | [final/](clips/thai-2026-12-f1/final/) |

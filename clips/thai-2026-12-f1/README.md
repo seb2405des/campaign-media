@@ -42,3 +42,9 @@ Five new takes each, same voice and reference; the file was replaced only when t
 | 1C | 77 | 4242 | video/hd/5b_th_1C_elephant_behind_logs_704x1280_49f_seed4242_i2v_hd.mp4 | very close wrinkled elephant head and trunk in warm forest light, a calm second elephant behind; small movement only. NOT as ordered: no upright posts in frame (the posts stills came out as a grey desert with a modern tower). Watch the right edge: extra tusk tips, crop slightly |
 | 1D | 77 | 4242 | video/hd/5b_th_1D_elephant_foot_red_earth_704x1280_49f_seed4242_i2v_hd.mp4 | close-up of a wrinkled elephant foot resting in red earth, sharp skin detail; NOT as ordered: nearly static, the foot is already down and no dust rises (use as a short hold or add a slow push) |
 | 1E | 11 | 4242 | video/hd/5b_th_1E_empty_log_square_dusk_704x1280_49f_seed4242_i2v_hd.mp4 | dusk, mist among old wooden posts with cross rails, one bird flies across and out of frame (it flies down and sideways, not up); clean |
+
+## Finished film (#1803)
+
+`final/f1.mp4` 40.7 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.2 dB); `final/f1-cover.jpg`; `final/f1-small.mp4` 720x1280, 2.67 MB. Voice lines 1-9 in order (line 8 = the #1752 correction), music M1 seed 202 (strongest opening; looped with a crossfade to cover 40.7 s), 1 s of music cut at line 7 with a deep thud as the gate falls. Thai key words exactly as written in #1751/#1752, font Kanit (SIL OFL). Bottom line: ภาพจำลองจาก AI on made shots; maker and year on the old pictures (Thomson 1865 on line 4, Mouhot engraving 1864 on lines 5-6, Norbury 1908 on line 5, signature cropped out). Last line holds 1.5 s. Shot 1C (odd tusk near the ear) was left out.
+
+Whisper read-back (large-v3-turbo, Thai): all nine lines in order; misheard words fall on the voice lines already marked LISTEN FIRST (line 2 เพนียด, end of line 3, line 5 บาทหลวง and ลพบุรี).
