@@ -37,3 +37,4 @@ Five new takes each, same voice and reference; the file was replaced only when t
 
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
+| 1B | 33 | 4242 | video/hd/5b_th_1B_wild_herd_golden_mist_704x1280_49f_seed4242_i2v_hd.mp4 | herd in golden mist, steady, no warping seen |
