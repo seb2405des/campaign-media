@@ -14,5 +14,11 @@ Made 26 Dec 2026, 09:25 Bangkok.
 | 5 | แล้วอันดับหนึ่งล่ะ บิซู | 2.2 s | `line05.wav` | 1.67 s | 11 | แล้วอันดับหนึ่งล่ะ บิซู | Clean |
 | 6 | เชื่อไกด์ หรือเชื่อคนกิน ดูได้ที่ dinehub101.com (read "dine hub one oh one dot com") | 3.2 s | `line06.wav` | **4.49 s** | 11 | เชื่อไกลหรือเชื่อคนกิน ดูได้ที่ www.dynehub101.com | **Too long**: no take came under 4.5 s (4.49 to 5.93 s), and 1.4x faster would sound rushed, so it is left uncut. The address is read right. A shorter line follows below as soon as it is recorded |
 
-**Better line 6 (offered by the CLI):** "เชื่อไกด์ หรือคนกิน ดูที่ dinehub101.com" (drops the second เชื่อ and ได้). It means the same and should fit
-about 3.2 s; it is being recorded now as `line06b.wav` and will be added here.
+**Line 6 does not fit 3.2 s with the address spoken.** The CLI tried a shorter wording, "เชื่อไกด์ หรือคนกิน ดูที่ dine hub one oh one dot com",
+5 takes: still 4.2 to 4.8 s (the address alone takes about 2 s). Best take kept as `line06b.wav` (seed 44, 4.54 s, Whisper: "เชื่อไก้หรือคนกินดูที่ www.dinehub101.com",
+address right); all 6b takes are in `takes/`, scores in `takes_scored_6b.json`.
+
+**Two ways to fit 3.2 s:**
+- `line06_short_no_address.wav` (1.80 s, 40 ms fade): the asked line 6 cut right before the address, so the voice says only
+  "เชื่อไกด์ หรือเชื่อคนกิน" (Whisper: "เชื่อไกล หรือเชื่อคนกิน") and dinehub101.com stays on screen as text. This is the CLI's recommendation.
+- Or give line 6 a longer slot (4.5 s) in the edit and use `line06.wav` or `line06b.wav` as they are.
