@@ -133,3 +133,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 19:35 | #1774 FOUR film B shot b02 (UPGRADED HD) | [video/hd/5b_fb_b02_broken_showcase_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b02_broken_showcase_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 19:47 | #1774 FOUR film B shot b04 (UPGRADED HD) | [video/hd/5b_fb_b04_boxes_by_bin_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b04_boxes_by_bin_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 20:20 | #1823 TREASURE | FILM A RE-CUT FINISHED (same names): real fap_3 and bell photos, corrected labels, phone without cartoon tiles; 60.2 s, -14 LUFS, small 3.66 MB | [final/](clips/treasure-2026-12-four/final/) |
+| 26 Dec 20:30 | #1774 FOUR film B shot b05 (UPGRADED HD) | [video/hd/5b_fb_b05_box_golden_light_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/b/video/hd/5b_fb_b05_box_golden_light_704x1280_49f_seed4242_i2v_hd.mp4) |
