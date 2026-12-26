@@ -7,3 +7,4 @@ Each shot is checked frame by frame for faces, logos and text before it goes in.
 | Shot | Seed | File | Honest note |
 |---|---|---|---|
 | 1 EventGlobe: phone on bedside table lights the room blue | 4242 | [video](video/5b_o4_1_phone_bedside_lights_up_704x1280_49f_seed4242.mp4) | Strong cold-blue mood, pillow and wall lit, no text or logo. But the phone stands upright instead of lying face up, and the screen is lit from the first frame (no "suddenly lights up" moment). The notch reads a bit like a known phone brand. |
+| 1 EventGlobe: phone lights up in dark bedroom | 1111 | [video](video/5b_o4_1_phone_bedside_lights_up_704x1280_49f_seed1111.mp4) | BETTER TAKE: the screen brightens from deep blue to bright during the shot, so it reads as "lights up"; blue glow on pillow and sheet. Phone stands upright and seems to rest on the bed, not a bedside table. No text, no logo. |
