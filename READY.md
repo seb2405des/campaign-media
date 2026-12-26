@@ -92,3 +92,7 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 12:52 | #1704 Order 4 (Agent 2) | Shot 6 SGTennisHub court from balcony, UPGRADED HD take | [video/hd/5b_o4_6_empty_court_sunrise_balcony_704x1280_49f_seed4242_i2v_hd.mp4](shots/2026-12-order4/video/hd/5b_o4_6_empty_court_sunrise_balcony_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 13:03 | #1704 Order 4 (Agent 2) | Shot 4 DineHub wet alley, UPGRADED HD take, no signs | [video/hd/5b_o4_4_wet_alley_night_restaurants_704x1280_49f_seed4242_i2v_hd.mp4](shots/2026-12-order4/video/hd/5b_o4_4_wet_alley_night_restaurants_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 13:14 | #1704 Order 4 (Agent 2) | Shot 2 EventGlobe silhouette, UPGRADED HD take | [video/hd/5b_o4_2_silhouette_sofa_green_tv_704x1280_49f_seed4242_i2v_hd.mp4](shots/2026-12-order4/video/hd/5b_o4_2_silhouette_sofa_green_tv_704x1280_49f_seed4242_i2v_hd.mp4) |
+| 26 Dec 13:40 | #1751 TREASURE THAI | Thai storyteller voice, film 1, all lines | [voice/](clips/thai-2026-12-f1/voice/) |
+| 26 Dec 13:40 | #1751 TREASURE THAI | Thai storyteller voice, film 2, all lines | [voice/](clips/thai-2026-12-f2/voice/) |
+| 26 Dec 13:40 | #1751 TREASURE THAI | Thai storyteller voice, film 3, all lines | [voice/](clips/thai-2026-12-f3/voice/) |
+| 26 Dec 13:40 | #1751 TREASURE THAI | Thai storyteller voice, film 4, all lines | [voice/](clips/thai-2026-12-f4/voice/) |

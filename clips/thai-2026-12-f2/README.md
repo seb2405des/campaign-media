@@ -1,0 +1,19 @@
+# Thai film parts (TREASURE THAI)
+
+Shots, music and voice made on the laptop with free tools. Nothing here is posted.
+
+## Voice
+
+VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, warm, deep), designed from words only, never a real person; reference = own design take seed 27. Five takes a line, best by Whisper read-back, leading and trailing silence trimmed, speed-up at most 12%. Line text and the full read-back are in the private order folder.
+
+| line | seed | length / max | note | read-back score |
+|---|---|---|---|---|
+| 01 | 22 | 3.24 / 3.4 s | fits LISTEN FIRST: low read-back | 0.61 |
+| 02 | 11 | 3.64 / 3.8 s | fits | 0.82 |
+| 03 | 33 | 2.2 / 2.2 s | fits LISTEN FIRST: low read-back | 0.78 |
+| 04 | 55 | 1.42 / 1.6 s | fits | 1.00 |
+| 05 | 55 | 4.2 / 4.2 s | fits LISTEN FIRST: low read-back | 0.76 |
+| 06 | 22 | 3.93 / 2.8 s | TOO LONG at a natural pace: needs 3.93 s (kept untrimmed, not sped up past 12%) | 0.97 |
+| 07 | 11 | 8.0 / 5.8 s | TOO LONG at a natural pace: needs 8.0 s (kept untrimmed, not sped up past 12%) | 0.85 |
+| 08 | 22 | 3.6 / 3.6 s | fits LISTEN FIRST: low read-back | 0.78 |
+| 09 | 22 | 1.97 / 2.4 s | fits LISTEN FIRST: low read-back | 0.75 |
