@@ -145,3 +145,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 21:24 | #1751 Thai F3 shot 3B (Turbo 5 s) | [video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f3/video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 21:31 | #1751 Thai F3 shot 3C (Turbo 5 s) | [video/hd/5bt_th_3C_red_earth_road_cut_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f3/video/hd/5bt_th_3C_red_earth_road_cut_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 21:39 | #1751 Thai F3 shot 3D (Turbo 5 s) | [video/hd/5bt_th_3D_valley_sea_of_mist_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f3/video/hd/5bt_th_3D_valley_sea_of_mist_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 26 Dec 21:59 | #1751 Thai F4 shot 4A (Turbo 5 s) | [video/hd/5bt_th_4A_earth_bank_forest_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4A_earth_bank_forest_704x1280_121f_seed4242_i2v_hd.mp4) |
