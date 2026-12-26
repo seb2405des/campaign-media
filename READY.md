@@ -113,3 +113,5 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 15:36 | #1749 TREASURE THAI film 2 shot 2C (UPGRADED HD) | [video/hd/5b_th_2C_elephant_caravan_teak_704x1280_49f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f2/video/hd/5b_th_2C_elephant_caravan_teak_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 15:48 | #1749 TREASURE THAI film 2 shot 2D (UPGRADED HD) | [video/hd/5b_th_2D_bricks_in_roots_704x1280_49f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f2/video/hd/5b_th_2D_bricks_in_roots_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 15:55 | #1765 TREASURE THAI | Voice retakes F2 01 (fallback text) and 08, same file names | [f2 voice/](clips/thai-2026-12-f2/voice/) |
+| 26 Dec 17:00 | #1771 TREASURE | FOUR PICTURES READY: real pictures for films A and B (19 files; london none) | [old/](clips/treasure-2026-12-four/old/) |
+| 26 Dec 17:00 | #1786 TREASURE | Real pictures for the Singapore film (13 files; base none) | [old/](clips/treasure-2026-12-singapore/old/) |
