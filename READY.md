@@ -74,3 +74,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 09:22 | #1639 TREASURE clip 3 | TREASURE clip 3 music, 4 seeds (WAV + MP3); seed 202 has the hardest opening hit | [clips/treasure-2026-12-clip3/music/](clips/treasure-2026-12-clip3/music/) |
 | 26 Dec 09:26 | #1649 ORDER 3 | Thai voice lines 1-6 (same invented warm young woman); line 6 runs 4.5 s, a shorter 6b follows | [shots/2026-12-order3/voice/](shots/2026-12-order3/voice/) |
 | 26 Dec 09:36 | #1672 TREASURE Sumba extra | TREASURE Sumba extra shot F, seed 4242: wooden block just under the surface, rope running straight down into deep blue | [video/5b_tr_F_block_floats_rope_down_704x1280_49f_seed4242.mp4](clips/treasure-2026-12-sumba/video/5b_tr_F_block_floats_rope_down_704x1280_49f_seed4242.mp4) |
+| 26 Dec 09:39 | #1649 ORDER 3 | Line 6 options: short 1.8 s without the address (recommended, address on screen) and 6b 4.5 s | [shots/2026-12-order3/voice/](shots/2026-12-order3/voice/) |
