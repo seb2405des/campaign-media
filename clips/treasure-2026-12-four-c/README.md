@@ -4,3 +4,4 @@ Shots made on the laptop with free tools: SDXL still (picked by eye) -> Wan 2.2 
 
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
+| c1 | 33 | 4242 Turbo 5 s | video/hd/5bt_fc_c1_coins_black_water_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: night, old wooden boxes of silver coins on black water, one box tips and coins pour out from about 2 s; a hand (hand only, no face) at the right edge from about 3 s. First frame already moving (water). Honest: the pouring coins look a little bright and flat |
