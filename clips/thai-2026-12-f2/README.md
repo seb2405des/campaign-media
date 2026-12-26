@@ -43,3 +43,10 @@ Five new takes each, same voice and reference; the file was replaced only when t
 | 2B | 22 | 4242 | video/hd/5b_th_2B_lotus_ditch_glide_704x1280_49f_seed4242_i2v_hd.mp4 | still ditch with lotus leaves and one pink flower, mossy bank, tall trees in misty first light, mirror reflections; beautiful but nearly static (no glide), add a slow push in the edit |
 | 2C | 33 | 4242 | video/hd/5b_th_2C_elephant_caravan_teak_704x1280_49f_seed4242_i2v_hd.mp4 | an elephant and a younger one with baskets walk away down a forest path in light beams and mist, real walking motion; one tiny figure far away, only from behind |
 | 2D | 55 (retry) | 4242 | video/hd/5b_th_2D_bricks_in_roots_704x1280_49f_seed4242_i2v_hd.mp4 | WEAK: an old mossy brick wall and brick floor in a bare forest, low angle; nearly static, no tree roots, and it looks more like a European wall than an old Thai earth bank. The first stills had roots but no bricks. Use briefly or replace with an old picture |
+
+### Voice retakes (#1765), same file names, replace the earlier files
+
+| line | seed | length / max | note | read-back score |
+|---|---|---|---|---|
+| 01 | 131 | 4.42 / 3.4 s | the FALLBACK text from #1765 (the road name was still misheard when spelled) | 0.93 |
+| 08 | 121 | 4.36 / 3.6 s | help spelling from #1765 | 0.92 |
