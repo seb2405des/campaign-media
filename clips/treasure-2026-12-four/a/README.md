@@ -4,3 +4,4 @@ SDXL still -> Wan 2.2 TI2V-5B picture-first, 49 frames -> RIFE x2 + RealESRGAN x
 
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
+| a01 | 44 | 4242 | video/hd/5b_fa_a01_observatory_fire_704x1280_49f_seed4242_i2v_hd_slow.mp4 | stone observatory, flames and thick smoke rolling out of the metal dome, real fire motion; light is dusk/overcast, not full night |
