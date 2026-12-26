@@ -21,7 +21,7 @@ V=$M/voice/levelled
 ffmpeg -loglevel error -y -i out/picture.mp4 -i $V/L1.wav -i $V/L2.wav -i $V/L3.wav -i $V/L5.wav -i $V/L6.wav -i $M/music/music_30s_seed404.wav -filter_complex \
 "[1:a]adelay=150:all=1[a1];[2:a]adelay=2950:all=1[a2];[3:a]adelay=5620:all=1[a3];[4:a]adelay=8750:all=1[a4];[5:a]adelay=11100:all=1[a5];\
 [a1][a2][a3][a4][a5]amix=inputs=5:normalize=0,volume=1.6[vo];\
-[6:a]atrim=0:16.4,afade=t=in:d=0.2,afade=t=out:st=15.2:d=1.2,volume=0.28[mu];\
+[6:a]atrim=0:16.4,afade=t=in:d=0.2,afade=t=out:st=15.75:d=0.65,volume=0.24[mu];\
 [vo][mu]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" \
--map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t 16.4 -movflags +faststart out/eventglobe-sunday-th-v1.mp4
-ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/eventglobe-sunday-th-v1.mp4
+-map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t 16.4 -movflags +faststart out/eventglobe-sunday-th-v2.mp4
+ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/eventglobe-sunday-th-v2.mp4
