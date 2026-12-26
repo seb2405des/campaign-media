@@ -16,3 +16,15 @@ Prompts are word for word from the order. Takes that fail the check are left out
 | D | "A small old wooden barrel used as a float, tied to a new pale rope, rises and falls on rough grey sea in heavy rain, close to the water surface…" | `video/5b_t3_D_barrel_float_rough_sea_704x1280_49f_seed4242.mp4` | 9.5 min | On brief: a small banded wooden barrel on a pale knotted rope tilts and bobs in grey choppy water, misty sky, close to the surface, nothing modern. Catch: no visible rain, and the sea is choppy rather than rough |
 | G | "A dark wooden desk lit by one candle, a white feather pen beside an ink pot and a blank sheet of old paper, warm light flickers, no hands, no people, nothing written…" | `video/5b_t3_G_candle_desk_blank_paper_704x1280_49f_seed4242.mp4` | 9.9 min | Good and on brief: one candle, a white quill standing in a small ink pot, a blank sheet of old paper on a dark polished desk, black background; the paper is blank (checked), no hands. Catch: the candle looks modern (smooth pillar candle) and the flame barely flickers |
 | A (retry) | "Fully under water, seen from the side near the sea floor: an old rotted dark wooden chest, weathered and covered in green algae, lid broken open, small silver coins spill out onto dark rocks…" (simpler retry) | `video/5b_t3_A2_rotted_chest_underwater_704x1280_49f_seed2468.mp4` | 10.5 min | Right this time and a real hero shot: an old dark chest thick with green algae sits open on rocky sea floor, small silver coins inside, strong sun rays from the surface, blue water. Catch: the coins stay in the chest rather than spilling onto the rocks, and they are small in frame |
+
+**Music:** ACE-Step 1.5 (MIT), turbo + 0.6B LM, 8 steps, 36 s, 4 seeds, prompt from the order: "Instrumental, no vocals. stormy dark
+cinematic opening with low drums and strings, a hard hit at 1 second, the storm falls away at 15 seconds to one soft held note like a
+candle lit room, then a slow warm rise and a clean ending". Notes from the loudness of each second, not judged by ear. None of the four
+falls away at 15 s, so the quiet "candle" moment has to be cut in the edit (duck or stop the music there).
+
+| File | Honest line |
+|---|---|
+| `music/clip3_music_36s_seed202.wav` ★ | Loudest hit at the very start (0 s), restless up and down all through, fades from 29 s, silent from 32 s |
+| `music/clip3_music_36s_seed303.wav` | Strong from the start, short dips at 5 and 10 s, steady after, fades from 31 s, ends at 33 s |
+| `music/clip3_music_36s_seed101.wav` | Hit at 0 s, dip at 1 and 3 s, steady loud middle, softer from 28 s, ends at 33 s |
+| `music/clip3_music_36s_seed404.wav` | Quiet first 5 s, big entry at 5 s, loud and even after, hard stop at 31 s |
