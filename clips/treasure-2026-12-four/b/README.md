@@ -5,3 +5,4 @@ SDXL still -> Wan 2.2 TI2V-5B picture-first, 49 frames -> RIFE x2 + RealESRGAN x
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
 | b01 | 44 | 4242 | video/hd/5b_fb_b01_window_glow_street_704x1280_49f_seed4242_i2v_hd_slow.mp4 | narrow cobbled old-town street at dusk, one warm-lit doorway at the end, lamps glowing; static (film_b adds the push-in); real-looking |
+| b03 | 22 | 4242 | video/hd/5b_fb_b03_stamp_album_attic_704x1280_49f_seed4242_i2v_hd_slow.mp4 | sepia attic table, an old album, loose stamps, tweezers lifting a page while a second hand pulls out a stamp; real motion, no face. Odd: a third hand seems to appear and the page has fake (unreadable) script; best used short, about 1.5 s |
