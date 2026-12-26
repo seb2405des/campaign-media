@@ -28,3 +28,4 @@ Honest note: The small stop at 13 s is NOT in any seed: cut it in at 13 s in the
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
 | 4A | 22 | 4242 Turbo 5 s | video/hd/5bt_th_4A_earth_bank_forest_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: from above in low evening sun, two old square earth banks overgrown with grass in a thin forest, long shadows show the shape; slow drift; nobody. Honest: two squares, not one |
+| 4C | 33 | 4242 Turbo, CUT to 2.7 s (64 frames) | video/hd/5bt_th_4C_rain_basin_forest_704x1280_121f_seed4242_i2v_cut_hd.mp4 | a still forest pool with mossy stones, rings on the water, soft misty light; cut before a hand reaches in at 2.9 s. Honest: lush wet forest and a stream pool, not a dry forest or a man-made earth basin |
