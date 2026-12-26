@@ -17,3 +17,9 @@ VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, w
 | 07 | 33 | 2.78 / 3.4 s | fits | 1.00 |
 | 08 | 55 | 3.07 / 3.2 s | fits | 1.00 |
 | 09 | 22 | 3.27 / 3.4 s | fits | 0.96 |
+
+## Music
+
+ACE-Step 1.5 (MIT; turbo 2B + 0.6B LM, 8 steps), 34 s, instrumental, 3 seeds (101, 202, 303), WAV + MP3 192k. Prompt: "Instrumental, no vocals. old film mood, soft ticking pulse, lonely bamboo flute, low strings, slightly tense, stops for one second at 18 seconds, then one soft gong"
+
+Honest note: The 1 s stop at 18 s is NOT in any seed: cut it in at 18 s in the edit, then lay the gong hit there. All three seeds fade out and end by themselves.

@@ -17,3 +17,9 @@ VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, w
 | 07 | 55 | 1.59 / 2.2 s | fits | 0.94 |
 | 08 | 11 | 5.14 / 4.0 s | TOO LONG at a natural pace: needs 5.14 s (kept untrimmed, not sped up past 12%) | 0.91 |
 | 09 | 44 | 2.58 / 2.8 s | fits | 0.98 |
+
+## Music
+
+ACE-Step 1.5 (MIT; turbo 2B + 0.6B LM, 8 steps), 34 s, instrumental, 3 seeds (101, 202, 303), WAV + MP3 192k. Prompt: "Instrumental, no vocals. deep slow drums like heavy steps, low bronze gongs, wooden xylophone, a rising warm string line, big and royal, one second of full silence at 14 seconds, then stronger"
+
+Honest note: The 1 s silence at 14 s is NOT in any seed (the model does not follow timed cues): cut 1 s of silence in at 14 s in the edit. All three seeds fade out and end by themselves.

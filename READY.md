@@ -98,3 +98,7 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 13:40 | #1751 TREASURE THAI | Thai storyteller voice, film 4, all lines | [voice/](clips/thai-2026-12-f4/voice/) |
 | 26 Dec 14:00 | #1757 TREASURE THAI | Old public-domain pictures, film 1 (3 files) | [old/](clips/thai-2026-12-f1/old/) |
 | 26 Dec 14:00 | #1757 TREASURE THAI | Old public-domain pictures, film 2 (4 files) | [old/](clips/thai-2026-12-f2/old/) |
+| 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M1, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f1/music/) |
+| 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M2, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f2/music/) |
+| 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M3, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f3/music/) |
+| 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M4, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f4/music/) |

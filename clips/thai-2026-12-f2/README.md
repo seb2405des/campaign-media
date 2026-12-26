@@ -17,3 +17,9 @@ VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, w
 | 07 | 11 | 8.0 / 5.8 s | TOO LONG at a natural pace: needs 8.0 s (kept untrimmed, not sped up past 12%) | 0.85 |
 | 08 | 22 | 3.6 / 3.6 s | fits LISTEN FIRST: low read-back | 0.78 |
 | 09 | 22 | 1.97 / 2.4 s | fits LISTEN FIRST: low read-back | 0.75 |
+
+## Music
+
+ACE-Step 1.5 (MIT; turbo 2B + 0.6B LM, 8 steps), 34 s, instrumental, 3 seeds (101, 202, 303), WAV + MP3 192k. Prompt: "Instrumental, no vocals. quiet mystery, plucked hammered dulcimer, soft bamboo flute far away, warm low drone, light wooden clicks, slowly opens up from 10 seconds"
+
+Honest note: Opens gently; seed 202 has a short dip at 5.4 s. All three seeds fade out and end by themselves.

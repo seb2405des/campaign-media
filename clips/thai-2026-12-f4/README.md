@@ -16,3 +16,9 @@ VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, w
 | 06 | 33 | 4.86 / 3.8 s | TOO LONG at a natural pace: needs 4.86 s (kept untrimmed, not sped up past 12%) | 0.89 |
 | 07 | 33 | 3.38 / 3.4 s | fits | 0.98 |
 | 08 | 22 | 1.26 / 1.4 s | fits | 1.00 |
+
+## Music
+
+ACE-Step 1.5 (MIT; turbo 2B + 0.6B LM, 8 steps), 32 s, instrumental, 3 seeds (101, 202, 303), WAV + MP3 192k. Prompt: "Instrumental, no vocals. curious light electronic pulse with soft Thai style hammered dulcimer, warm bass, clean and modern, a small stop at 13 seconds, then a surprise lift"
+
+Honest note: The small stop at 13 s is NOT in any seed: cut it in at 13 s in the edit. Seed 101's level jumps up at 13.4 s, which is the closest to the 'lift'. All three seeds fade out and end by themselves.
