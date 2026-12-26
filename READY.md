@@ -150,3 +150,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 22:13 | #1751 Thai F4 shot 4B (Turbo 5 s) | [video/hd/5bt_th_4B_forest_light_scan_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4B_forest_light_scan_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 22:20 | #1751 Thai F4 shot 4D (Turbo 5 s) | [video/hd/5bt_th_4D_stream_stony_path_704x1280_121f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f4/video/hd/5bt_th_4D_stream_stony_path_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 26 Dec 22:26 | #1810 film C shot c1 (Turbo 5 s) | [video/hd/5bt_fc_c1_coins_black_water_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-c/video/hd/5bt_fc_c1_coins_black_water_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 26 Dec 22:41 | #1810 film C shot c2 (Turbo, cut 3.5 s) | [video/hd/5bt_fc_c2_box_under_stone_704x1280_121f_seed4242_i2v_cut_hd.mp4](clips/treasure-2026-12-four-c/video/hd/5bt_fc_c2_box_under_stone_704x1280_121f_seed4242_i2v_cut_hd.mp4) |
