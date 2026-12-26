@@ -102,3 +102,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M2, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f2/music/) |
 | 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M3, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f3/music/) |
 | 26 Dec 14:10 | #1749/#1751 TREASURE THAI | Music M4, 3 seeds (timed stop must be cut in the edit, see README) | [music/](clips/thai-2026-12-f4/music/) |
+| 26 Dec 13:50 | #1760 TREASURE THAI | Voice retakes F1 01, 05; F2 01, 05, 08, 09 (same file names) | [f1 voice/](clips/thai-2026-12-f1/voice/), [f2 voice/](clips/thai-2026-12-f2/voice/) |

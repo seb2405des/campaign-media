@@ -23,3 +23,14 @@ VoxCPM2 (Apache 2.0), one invented Thai storyteller (adult man about 45, calm, w
 ACE-Step 1.5 (MIT; turbo 2B + 0.6B LM, 8 steps), 34 s, instrumental, 3 seeds (101, 202, 303), WAV + MP3 192k. Prompt: "Instrumental, no vocals. quiet mystery, plucked hammered dulcimer, soft bamboo flute far away, warm low drone, light wooden clicks, slowly opens up from 10 seconds"
 
 Honest note: Opens gently; seed 202 has a short dip at 5.4 s. All three seeds fade out and end by themselves.
+
+### Voice retakes (#1760), same file names, replace the earlier files
+
+Five new takes each, same voice and reference; the file was replaced only when the new take read back better.
+
+| line | seed | length / max | note | read-back score |
+|---|---|---|---|---|
+| 01 | 88 | 3.4 / 3.4 s | fits | 0.72 |
+| 05 | 88 | 4.2 / 4.2 s | fits | 0.81 |
+| 08 | 99 | 3.6 / 3.6 s | fits | 0.91 |
+| 09 | 77 | 2.24 / 2.4 s | fits | 0.93 |
