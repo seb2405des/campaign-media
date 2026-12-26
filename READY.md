@@ -117,3 +117,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 17:00 | #1786 TREASURE | Real pictures for the Singapore film (13 files; base none) | [old/](clips/treasure-2026-12-singapore/old/) |
 | 26 Dec 16:43 | #1771 FOUR film A shot a01 (UPGRADED HD) | [video/hd/5b_fa_a01_observatory_fire_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a01_observatory_fire_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 16:55 | #1771 FOUR film A shot a02 (UPGRADED HD) | [video/hd/5b_fa_a02_dump_gulls_truck_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a02_dump_gulls_truck_704x1280_49f_seed4242_i2v_hd.mp4) |
+| 26 Dec 17:07 | #1771 FOUR film A shot a03 (UPGRADED HD) | [video/hd/5b_fa_a03_crumbs_glass_ball_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a03_crumbs_glass_ball_704x1280_49f_seed4242_i2v_hd.mp4) |
