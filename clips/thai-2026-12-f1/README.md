@@ -39,3 +39,4 @@ Five new takes each, same voice and reference; the file was replaced only when t
 |---|---|---|---|---|
 | 1B | 33 | 4242 | video/hd/5b_th_1B_wild_herd_golden_mist_704x1280_49f_seed4242_i2v_hd.mp4 | herd in golden mist, steady, no warping seen |
 | 1A | 55 | 4242 | video/hd/5b_th_1A_log_yard_funnel_above_704x1280_49f_seed4242_i2v_hd.mp4 | two long rows of upright posts forming a funnel over a misty grass plain from above; clean, but the camera barely moves (add a slow push in the edit); no square yard visible |
+| 1C | 77 | 4242 | video/hd/5b_th_1C_elephant_behind_logs_704x1280_49f_seed4242_i2v_hd.mp4 | very close wrinkled elephant head and trunk in warm forest light, a calm second elephant behind; small movement only. NOT as ordered: no upright posts in frame (the posts stills came out as a grey desert with a modern tower). Watch the right edge: extra tusk tips, crop slightly |

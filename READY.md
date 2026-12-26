@@ -105,3 +105,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 13:50 | #1760 TREASURE THAI | Voice retakes F1 01, 05; F2 01, 05, 08, 09 (same file names) | [f1 voice/](clips/thai-2026-12-f1/voice/), [f2 voice/](clips/thai-2026-12-f2/voice/) |
 | 26 Dec 14:05 | #1751 TREASURE THAI film 1 shot 1B (UPGRADED HD) | [video/hd/5b_th_1B_wild_herd_golden_mist_704x1280_49f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f1/video/hd/5b_th_1B_wild_herd_golden_mist_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 14:17 | #1749 TREASURE THAI film 1 shot 1A (UPGRADED HD) | [video/hd/5b_th_1A_log_yard_funnel_above_704x1280_49f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f1/video/hd/5b_th_1A_log_yard_funnel_above_704x1280_49f_seed4242_i2v_hd.mp4) |
+| 26 Dec 14:29 | #1749 TREASURE THAI film 1 shot 1C (UPGRADED HD) | [video/hd/5b_th_1C_elephant_behind_logs_704x1280_49f_seed4242_i2v_hd.mp4](clips/thai-2026-12-f1/video/hd/5b_th_1C_elephant_behind_logs_704x1280_49f_seed4242_i2v_hd.mp4) |
