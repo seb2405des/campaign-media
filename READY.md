@@ -127,3 +127,4 @@ seeds and honest notes; read it before using the files.
 | 26 Dec 18:34 | #1771 FOUR film A shot a11 (UPGRADED HD) | [video/hd/5b_fa_a11_bell_falls_river_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a11_bell_falls_river_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 18:46 | #1771 FOUR film A shot a09 (UPGRADED HD) | [video/hd/5b_fa_a09_giant_bell_pagoda_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a09_giant_bell_pagoda_704x1280_49f_seed4242_i2v_hd.mp4) |
 | 26 Dec 18:58 | #1771 FOUR film A shot a12 (UPGRADED HD) | [video/hd/5b_fa_a12_diver_bell_rim_704x1280_49f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four/a/video/hd/5b_fa_a12_diver_bell_rim_704x1280_49f_seed4242_i2v_hd.mp4) |
+| 26 Dec 19:10 | #1771 TREASURE | FOUR FILM A FINISHED: "Lost in the dumbest way", 60.2 s, 1080x1920, -14 LUFS; small copy 3.66 MB | [final/](clips/treasure-2026-12-four/final/) |
