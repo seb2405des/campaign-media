@@ -39,3 +39,4 @@ Five new takes each, same voice and reference; the file was replaced only when t
 
 | shot | still seed | video seed | file | note |
 |---|---|---|---|---|
+| 2A | 11 | 4242 | video/hd/5b_th_2A_round_ditch_ring_above_704x1280_49f_seed4242_i2v_hd.mp4 | a round ring of trees and dark water with an earth bank inside, in bright rice fields, seen from high at an angle (not straight down); only a slight drift, add a slow rise in the edit; no houses |
