@@ -1,0 +1,9 @@
+# Order 4 (#1704, Agent 2): film shots, second round of site clips
+
+Tool: Wan 2.2 TI2V-5B (ComfyUI, laptop RTX card), 704x1280, 49 frames, 24 fps (about 2 s). Seeds 4242 and 1111.
+Every prompt is Agent 2's wording plus this ending: "No face, nobody recognisable, nobody under 18, no logo, no brand, no readable text or numbers, photorealistic, cinematic light, calm slow camera movement."
+Each shot is checked frame by frame for faces, logos and text before it goes in. Nothing here is posted.
+
+| Shot | Seed | File | Honest note |
+|---|---|---|---|
+| 1 EventGlobe: phone on bedside table lights the room blue | 4242 | [video](video/5b_o4_1_phone_bedside_lights_up_704x1280_49f_seed4242.mp4) | Strong cold-blue mood, pillow and wall lit, no text or logo. But the phone stands upright instead of lying face up, and the screen is lit from the first frame (no "suddenly lights up" moment). The notch reads a bit like a known phone brand. |
