@@ -28,3 +28,4 @@ gentle rise at 12 seconds." Notes from the loudness of each second, not judged b
 | `music/treasure_underwater_mystery_seed101.wav` | swells at 3 s, dips at 5 s and 20 to 23 s, fades out at 28 s |
 | `music/treasure_underwater_mystery_seed202.wav` | loud hit at 4 s and 14 s, fades from 21 s, silent from 25 s |
 | `music/treasure_underwater_mystery_seed303.wav` | even level from the start, no calm opening, hard stop at 27 s |
+| `video/5b_tr_F_block_floats_rope_down_704x1280_49f_seed4242.mp4` (extra, #1672) | 10.8 min | Rope goes DOWN, as asked: a rough wooden block sits just under the bright rippling surface and a thin rope runs straight down into dark deep blue. Catches: a second thin rope also runs UP from the block to the surface (crop from just above the block, or it looks tied to something above), the rope is thin rather than thick, and the surface line is very sharp, like a split view |
