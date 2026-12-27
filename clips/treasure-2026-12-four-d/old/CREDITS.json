@@ -1,0 +1,98 @@
+[
+  {
+    "name": "harbour",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:New_York_waterfront_LCCN2004676647.jpg",
+    "title": "New York waterfront (LoC LCCN 2004676647)",
+    "maker": "Irving Underhill",
+    "year": "1905 (negative caption: copyright 1906)",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "width": 3000,
+    "height": 1404,
+    "what_it_shows": "Lower Manhattan skyline across the harbour; a smoking tug tows two barges, plus tugs, ferries and a three-masted ship (cropped: scan border and photographer's negative caption removed)"
+  },
+  {
+    "name": "harbour_map",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Outline_map_of_New_York_Harbor_and_vicinity_-_showing_main_tidal_flow,_sewer_outlets,_shellfish_beds_and_analysis_points._NYPL1691411.tiff",
+    "title": "Outline map of New York Harbor and vicinity, showing main tidal flow, sewer outlets, shellfish beds and analysis points",
+    "maker": "New York Bay Pollution Commission (NYPL scan)",
+    "year": "1905",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "width": 2182,
+    "height": 3000,
+    "what_it_shows": "Printed map of New York Harbor & vicinity (Manhattan, Brooklyn, Jersey City, Upper/Lower Bay, Sandy Hook) with title block and legend (cropped: colour-calibration strip removed)"
+  },
+  {
+    "name": "john",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:King_John_hunting_-_Statutes_of_England_(14th_C),_f.116_-_BL_Cotton_MS_Claudius_D_II.jpg",
+    "title": "King John hunting - Statutes of England, f.116 - BL Cotton MS Claudius D II",
+    "maker": "Unknown medieval illuminator (British Library scan)",
+    "year": "14th century",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "width": 1364,
+    "height": 1435,
+    "what_it_shows": "Medieval manuscript miniature: crowned King John on a white horse hunting a stag with hounds, caption 'Johannes rex'"
+  },
+  {
+    "name": "wash_map",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Regiones_Inundatae_in_finibus_Comitatus_Norfolci%C3%A6_-_Atlas_Maior,_vol_5,_map_23_-_Joan_Blaeu,_1667_-_BL_114.h(star).5.(23).jpg",
+    "title": "Regiones Inundatae in finibus Comitatus Norfolciae... (Atlas Maior vol 5, map 23)",
+    "maker": "Joan Blaeu",
+    "year": "1667",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "width": 3000,
+    "height": 2592,
+    "what_it_shows": "Hand-coloured map of the Fens with the Wash coast: King's Lynn, Wisbech, Boston, the sea sands and 'The Germain Ocean' (cropped to the plate)"
+  },
+  {
+    "name": "bull",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Lamassu_-_Palace_of_Sargon_II,_Khorsabad_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07525.JPG",
+    "title": "Lamassu - Palace of Sargon II, Khorsabad - Oriental Institute Museum, University of Chicago",
+    "maker": "Daderot",
+    "year": "2014 (photo); sculpture c. 710 BC",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "width": 3000,
+    "height": 2000,
+    "what_it_shows": "Colossal winged human-headed bull (lamassu) from Khorsabad in the Oriental Institute Museum, Chicago (Yelda Khorsabad Court sign visible)"
+  },
+  {
+    "name": "tigris",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-04-p077.jpg",
+    "title": "Le Tour du monde 04, p.077: excavating at Khorsabad",
+    "maker": "Eugène Flandin",
+    "year": "1861",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "width": 1244,
+    "height": 826,
+    "what_it_shows": "Wood engraving: workers digging out a winged bull and toppled carved slabs at the Khorsabad excavation"
+  },
+  {
+    "name": "corythosaurus",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Corythosaurus.jpg",
+    "title": "Corythosaurus (holotype AMNH 5240)",
+    "maker": "Barnum Brown",
+    "year": "1916",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "width": 3000,
+    "height": 1896,
+    "what_it_shows": "Photo plate: the Corythosaurus casuarius holotype skeleton with skin impressions, shown from both sides"
+  },
+  {
+    "name": "mount_temple",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Ss_mount_temple.jpg",
+    "title": "Ss mount temple (postcard)",
+    "maker": "Unknown photographer",
+    "year": "1907",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "width": 932,
+    "height": 586,
+    "what_it_shows": "Postcard photo of SS Mount Temple aground at West Ironbound Island, Nova Scotia, with a small boat alongside"
+  }
+]
