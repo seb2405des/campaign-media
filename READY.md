@@ -170,3 +170,5 @@ seeds and honest notes; read it before using the files.
 | 27 Dec 11:38 | Film D shot d3 (sand flats, tide) | [video/hd/5bt_fd_d3_sand_flats_tide_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-d/video/hd/5bt_fd_d3_sand_flats_tide_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 27 Dec 12:07 | #1848 clip A shot A1 (hands, phone, street food) | [video/hd/5bt_bkA1_hands_phone_streetfood_704x1280_121f_seed4242_i2v_hd.mp4](clips/2027-01-02-first-saturday-th/video/hd/5bt_bkA1_hands_phone_streetfood_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 27 Dec 12:08 | Film D shot d4 (stone wing in the river) | [video/hd/5bt_fd_d4_stone_wing_mud_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-d/video/hd/5bt_fd_d4_stone_wing_mud_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 27 Dec 12:15 | #1848 clip B: 6 voice lines + music (all parts ready) | [README](clips/2026-12-30-follow-your-team-th/README.md) |
+| 27 Dec 12:15 | #1848 clip A: 6 voice lines + music (all parts ready) | [README](clips/2027-01-02-first-saturday-th/README.md) |
