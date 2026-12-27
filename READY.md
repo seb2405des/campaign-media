@@ -184,3 +184,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 01:08 | #1927 LV2 (cream into a steel bowl) | [video/hd/5bt_lv1_cream_bowl_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-lavanille-agent1/video/hd/5bt_lv1_cream_bowl_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 28 Dec 01:08 | #1927 LV3 (melting chocolate) | [video/hd/5bt_lv1_choc_melt_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-lavanille-agent1/video/hd/5bt_lv1_choc_melt_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 28 Dec 02:07 | #1927 LV4 (scoop and ball) | [video/hd/5bt_lv1_scoop_ball_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-lavanille-agent1/video/hd/5bt_lv1_scoop_ball_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 28 Dec 02:08 | #1927 LV5 (cone hero) | [video/hd/5bt_lv1_cone_hero_704x1280_121f_seed4242_i2v_cut_hd.mp4](clips/2026-12-29-lavanille-agent1/video/hd/5bt_lv1_cone_hero_704x1280_121f_seed4242_i2v_cut_hd.mp4) |
