@@ -179,3 +179,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 01:08 | #1931 shot 3 take a (chocolate) | [video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 28 Dec 01:08 | #1931 shot 3 take b (chocolate) | [video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4243_i2v_cut_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4243_i2v_cut_hd.mp4) |
 | 28 Dec 01:08 | #1931 shot 5 take a (pistachios) | [video/hd/5bt_lv2_pistachio_green_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_pistachio_green_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 28 Dec 01:08 | #1931 shot 5 take b (pistachios) | [video/hd/5bt_lv2_pistachio_green_704x1280_121f_seed4243_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_pistachio_green_704x1280_121f_seed4243_i2v_hd.mp4) |
