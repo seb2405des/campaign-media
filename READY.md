@@ -158,3 +158,4 @@ seeds and honest notes; read it before using the files.
 | 27 Dec 07:42 | #1803 THAI FILM 2 FINISHED (ditch towns), 38.4 s, -14 LUFS, small 2.53 MB | [final/](clips/thai-2026-12-f2/final/) |
 | 27 Dec 08:41 | #1803 THAI FILM 3 FINISHED (the town that was not found), 32.2 s, -14 LUFS, small 2.13 MB | [final/](clips/thai-2026-12-f3/final/) |
 | 27 Dec 08:44 | #1803 THAI FILM 4 FINISHED (the elephant pen that was none), 31.1 s, -14 LUFS, small 2.09 MB | [final/](clips/thai-2026-12-f4/final/) |
+| 27 Dec 09:49 | #1845 THAI VOICE RETAKES: F1, F2, F4 re-made under the same names (42.4 s, 42.4 s, 34.0 s) | [f1](clips/thai-2026-12-f1/final/) [f2](clips/thai-2026-12-f2/final/) [f4](clips/thai-2026-12-f4/final/) |

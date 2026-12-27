@@ -37,3 +37,7 @@ Honest note: The small stop at 13 s is NOT in any seed: cut it in at 13 s in the
 `final/f4.mp4` 31.1 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.1 dB); `final/f4-cover.jpg` (square earth banks, สี่เหลี่ยม); `final/f4-small.mp4` 720x1280, 2.09 MB. Voice lines 1-8 in order, music M4 seed 303 (strongest opening, looped with a crossfade); short music drop and one thud on สี่เหลี่ยม (line 5). Thai key words exactly as in #1751, font Kanit (SIL OFL). Bottom line ภาพจำลองจาก AI throughout (no old pictures for this film). Last line holds 1.5 s.
 
 Honest: only four shots exist, so the square banks (4A) return often; the laser shot (4B) is a single green line, not a real scanner, used on lines 2-4; 4C is the cut 2.7 s version. Whisper read-back (Thai): all eight lines in order, but line 4 (มองทะลุต้นไม้), line 6 (ขุดดู, ภูเขา) and the last line คุณคิดว่ายังไง are misheard: the weakest voice of the four, worth a Thai ear or a re-take of lines 4, 6 and 8 before posting.
+
+## Voice retakes (#1845), 27 Dec 2026
+
+Lines 4 and 6 replaced; line 8 kept (all new takes the same). Film re-made under the same names: `final/f4.mp4` now 34.0 s, -14 LUFS, small 2.28 MB. In-film read-back now hears lines 4 and 8 exactly; line 6 (ขุดดู, ภูเขา) is still soft.

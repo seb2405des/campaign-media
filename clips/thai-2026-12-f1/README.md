@@ -48,3 +48,7 @@ Five new takes each, same voice and reference; the file was replaced only when t
 `final/f1.mp4` 40.7 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.2 dB); `final/f1-cover.jpg`; `final/f1-small.mp4` 720x1280, 2.67 MB. Voice lines 1-9 in order (line 8 = the #1752 correction), music M1 seed 202 (strongest opening; looped with a crossfade to cover 40.7 s), 1 s of music cut at line 7 with a deep thud as the gate falls. Thai key words exactly as written in #1751/#1752, font Kanit (SIL OFL). Bottom line: ภาพจำลองจาก AI on made shots; maker and year on the old pictures (Thomson 1865 on line 4, Mouhot engraving 1864 on lines 5-6, Norbury 1908 on line 5, signature cropped out). Last line holds 1.5 s. Shot 1C (odd tusk near the ear) was left out.
 
 Whisper read-back (large-v3-turbo, Thai): all nine lines in order; misheard words fall on the voice lines already marked LISTEN FIRST (line 2 เพนียด, end of line 3, line 5 บาทหลวง and ลพบุรี).
+
+## Voice retakes (#1845), 27 Dec 2026
+
+New takes with help spelling (3 per line). Lines 3 and 5 replaced; line 2 kept (no new take was heard better). Film re-made under the same names: `final/f1.mp4` now 42.4 s, -14 LUFS, small 2.78 MB. In-film read-back now hears บาทหลวงฝรั่งเศส (line 5) almost right; เพนียด (line 2) and ลพบุรี stay soft.
