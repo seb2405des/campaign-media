@@ -32,3 +32,9 @@ Honest note: The 1 s stop at 18 s is NOT in any seed: cut it in at 18 s in the e
 | 3B | 11 | 4242 Turbo 5 s | video/hd/5bt_th_3B_hands_part_wet_grass_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: close, two weathered adult hands part tall wet green grass in warm backlight, slow real motion; no face |
 | 3C | 44 | 4242 Turbo 5 s | video/hd/5bt_th_3C_red_earth_road_cut_704x1280_121f_seed4242_i2v_hd.mp4 | from above: red earth tracks with tyre marks between lines of green bush, slow steady drift; reads as red earth roads cut through scrub, not as one deep road cutting |
 | 3D | 33 | 4242 Turbo 5 s | video/hd/5bt_th_3D_valley_sea_of_mist_704x1280_121f_seed4242_i2v_hd.mp4 | GOOD: dawn over green mountains, a sea of mist flowing through the valley below, slow camera move, very real |
+
+## Finished film (#1803)
+
+`final/f3.mp4` 32.2 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.2 dB); `final/f3-cover.jpg` (sea of mist, หายไปจากพื้นดิน); `final/f3-small.mp4` 720x1280, 2.13 MB. Voice lines 1-9 in order, music M3 seed 202 (strongest opening, looped with a crossfade); the music stops for 1 s at line 5 and one soft low gong follows (the stop the music prompt asked for, made in the edit). Thai key words exactly as in #1751, font Kanit (SIL OFL). Bottom line ภาพจำลองจาก AI throughout (no old pictures for this film). Last line holds 1.5 s.
+
+Honest: only four shots exist, so each returns two to five times with different framing (some mirrored). Whisper read-back (Thai): all nine lines in order; small slips at line 5 (รัฐ) and line 6 (เหตุผล, หมู่บ้าน).
