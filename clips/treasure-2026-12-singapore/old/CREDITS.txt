@@ -1,0 +1,10 @@
+photo_2009: Jon Callas from San Jose, California, USA, CC BY 2.0
+photo_2012: Bryn Pinzgauer, CC BY 2.0
+statue: Photo Dharma from Sadao, Thailand, CC BY 2.0
+statue_alt: Gunawan Kartapranata, CC BY-SA 3.0
+base: Unknown author (KITLV / Leiden University Libraries), CC BY 4.0
+statue_back_1347: Photo Dharma from Sadao, Thailand, CC BY 2.0
+insc_1: Photo Dharma from Sadao, Thailand, CC BY 2.0
+insc_2: Photo Dharma from Sadao, Thailand, CC BY 2.0
+insc_3: Photo Dharma from Sadao, Thailand, CC BY 2.0
+museum: Terence Ong, CC BY 2.5
