@@ -11,3 +11,4 @@ Negative prompt: "text, letters, readable writing, logo, watermark, brand, face,
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
 | B1 `video/hd/5bt_bkB1_asleep_sofa_tv_..._hd.mp4` | Seen from behind, an adult asleep slumped on a sofa in a dark living room at night, head tilted to one side, a television glowing out of focus in front with only a soft green blur on its screen (+ realism and safety words) | 33 | Good: man seen from behind slumped on a green sofa, green TV glow, slow push, no face, nothing readable |
+| B2 `video/hd/5bt_bkB2_grab_phone_bedside_..._cut_hd.mp4` | Close: an adult hand grabs a smartphone in a hurry from a bedside table in a dark bedroom, the phone face shows only a plain soft glow, motion of the hand (+ realism and safety words) | 22 | Good: the hand grabs the phone from the bedside under a lamp and lifts it; screen dark, nothing readable. Cut to 100 frames (4.2 s): a blue blob flickers in at the very end |

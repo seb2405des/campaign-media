@@ -160,3 +160,4 @@ seeds and honest notes; read it before using the files.
 | 27 Dec 08:44 | #1803 THAI FILM 4 FINISHED (the elephant pen that was none), 31.1 s, -14 LUFS, small 2.09 MB | [final/](clips/thai-2026-12-f4/final/) |
 | 27 Dec 09:49 | #1845 THAI VOICE RETAKES: F1, F2, F4 re-made under the same names (42.4 s, 42.4 s, 34.0 s) | [f1](clips/thai-2026-12-f1/final/) [f2](clips/thai-2026-12-f2/final/) [f4](clips/thai-2026-12-f4/final/) |
 | 27 Dec 10:32 | #1848 clip B shot B1 (asleep on the sofa) | [video/hd/5bt_bkB1_asleep_sofa_tv_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-30-follow-your-team-th/video/hd/5bt_bkB1_asleep_sofa_tv_704x1280_121f_seed4242_i2v_hd.mp4) |
+| 27 Dec 10:49 | #1848 clip B shot B2 (grab the phone) | [video/hd/5bt_bkB2_grab_phone_bedside_704x1280_121f_seed4242_i2v_cut_hd.mp4](clips/2026-12-30-follow-your-team-th/video/hd/5bt_bkB2_grab_phone_bedside_704x1280_121f_seed4242_i2v_cut_hd.mp4) |
