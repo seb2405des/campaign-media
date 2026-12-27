@@ -176,3 +176,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 00:05 | La Vanille (#1927, Agent 1): lv_music_a and lv_music_b (2 takes each) | [README](clips/2026-12-29-lavanille-agent1/README.md) |
 | 28 Dec 01:08 | #1931 shot 1 take a (vanilla pod) | [video/hd/5bt_lv2_vanilla_pink_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_vanilla_pink_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 28 Dec 01:08 | #1931 shot 1 take b (vanilla pod, knife) | [video/hd/5bt_lv2_vanilla_pink_704x1280_121f_seed4243_i2v_cut_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_vanilla_pink_704x1280_121f_seed4243_i2v_cut_hd.mp4) |
+| 28 Dec 01:08 | #1931 shot 3 take a (chocolate) | [video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_choc_brown_704x1280_121f_seed4242_i2v_hd.mp4) |
