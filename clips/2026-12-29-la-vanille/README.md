@@ -33,7 +33,7 @@ L3 to L5 heard as written. L1: Whisper writes 5 for ห้า and ไอสก�
 | `voice_th/L5.wav` | แวะที่ร้าน หรือสั่งผ่าน Grab | 11 | 2.76 s | แวะที่ร้านหรือสั่งผ่าน Grab | 1.00 |
 
 ## Sounds, `sounds/`
-Coming: four dry close sounds from CC0 libraries only (licence of each in `sounds/CREDITS.json`).
+Honest note: free CC0 sounds that match were hard to get without a login. **`tub_set_down.wav`** is a real recording (TinyWorlds, OpenGameArt, CC0 1.0: a cup set on a table, so a little harder and brighter than a cardboard tub). **`lid_pop.wav`, `scoop_curl.wav`, `spoon_through_ice_cream.wav` are synthetic stand-ins** made by the CLI in code (no recording, free to use): fine as a soft layer under music, not as hero sounds. Better real CC0 sounds that need one click by a person on BigSoundBank are listed in `sounds/CREDITS.json`; drop them in and I trim and level them.
 
 ## Ingredient shots (#1931), `video/hd/`
 Coming tonight: SDXL still (best of 4 seeds) animated with Wan 2.2 TI2V-5B Turbo, 5 s, RealESRGAN to 1080x1920, two takes per shot.
