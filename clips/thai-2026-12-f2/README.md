@@ -50,3 +50,9 @@ Five new takes each, same voice and reference; the file was replaced only when t
 |---|---|---|---|---|
 | 01 | 131 | 4.42 / 3.4 s | the FALLBACK text from #1765 (the road name was still misheard when spelled) | 0.93 |
 | 08 | 121 | 4.36 / 3.6 s | help spelling from #1765 | 0.92 |
+
+## Finished film (#1803)
+
+`final/f2.mp4` 38.4 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.3 dB); `final/f2-cover.jpg` (ring ditch, กว่าหนึ่งพันสองร้อยแห่ง); `final/f2-small.mp4` 720x1280, 2.53 MB. Voice lines 1-9 in order, music M2 seed 202 (strongest opening, looped with a crossfade). Thai key words exactly as in #1751, font Kanit (SIL OFL). Bottom line: ภาพจำลองจาก AI on made shots, Holt S. Hallett, 1890 on the old pictures (two route maps and the ruins engraving with lines 7 and 8). Last line holds 1.5 s.
+
+Honest: only one aerial shot exists (2A), so it returns several times (twice mirrored and pushed in on 'not only one' and '1,200 sites'); 2D (brick wall) shows for about 1.3 s on 'keep out enemies'; the wall plan old_f was left out (big English words on it); the maps still show small printed place names. Whisper read-back (Thai): all nine lines in order, but line 1 'ถนนพหลโยธิน' is not recognised and line 2 (พะเยา, เนินวัด) and line 7 (ไม้ไผ่) are misheard: worth a Thai ear before posting.
