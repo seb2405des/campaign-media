@@ -1,0 +1,42 @@
+# La Vanille film (AGENT 2, notes #1930 and #1931): parts from the CLI
+
+Made on the laptop (RTX 4070 8 GB) with free tools. **Nothing was posted.** Agent 2 assembles the film with La Vanille's own pictures; Seb gives his go before anything goes out.
+
+## Music: ACE-Step 1.5 (Apache 2.0), `music/`
+
+Two takes, 20 s, instrumental. Prompt: "Instrumental, no vocals. Chic French house, about 112 bpm: warm round bass, crisp finger snaps, soft filtered chords, light elegant groove, smooth and stylish like a luxury dessert boutique. Clean start, clean ending." Four seeds made (101, 202, 303, 404); kept **seed 303** (fullest, -14.4 LUFS) and **seed 404** (-15.4 LUFS), both even all through. Lay under the voice at about -14 dB.
+
+## Voice: VoxCPM2 (Apache 2.0), one invented woman for both languages
+
+No real person's voice, not Tonce. Designed from words only ("A warm, calm adult woman, soft smooth elegant voice with a gentle smile, premium advert narrator"), English line 1 in 4 seeds; the clearest take (seed 11, `voice_en/_voice_design_ref_seed11.wav`) is the reference for every line, English and Thai, so it stays one character. Four takes per line, best Whisper large-v3-turbo read-back kept. Line 5 in English uses the correction ("Visit a shop, or get it on Grab.").
+
+### English, `voice_en/`
+All five heard exactly as written.
+
+| File | Line | Seed | Length | Whisper heard | Similarity |
+|---|---|---|---|---|---|
+| `voice_en/L1.wav` | This ice cream was made for five-star hotels. | 11 | 2.89 s | This ice cream was made for five-star hotels. | 1.00 |
+| `voice_en/L2.wav` | French cream. Fresh milk. Vanilla from Madagascar. | 11 | 5.06 s | French cream, fresh milk, vanilla from Madagascar. | 1.00 |
+| `voice_en/L3.wav` | Small batches, made right here, in Bangkok. | 11 | 3.36 s | Small batches, made right here, in Bangkok. | 1.00 |
+| `voice_en/L4.wav` | Now it's for you too. | 11 | 1.42 s | Now it's for you, too. | 1.00 |
+| `voice_en/L5.wav` | Visit a shop, or get it on Grab. | 11 | 2.08 s | Visit a shop or get it on Grab. | 1.00 |
+
+### Thai, `voice_th/`
+L3 to L5 heard as written. L1: Whisper writes 5 for ห้า and ไอสกรีม for ไอศกรีม (spelling only). L2 is the hardest line: heard as "ครีมฟรั่งเศษ น้มสด วานิล่าจากมัดกัสก้า", sound-alikes of ฝรั่งเศส, นมสด, วานิลลา, มาดากัสการ์; if a Thai speaker hears it as wrong, say so and I re-take it.
+
+| File | Line | Seed | Length | Whisper heard | Similarity |
+|---|---|---|---|---|---|
+| `voice_th/L1.wav` | ไอศกรีมที่ทำให้โรงแรมห้าดาว | 33 | 2.93 s | ไอสกรีมที่ทำให้โรงแรม 5 ดาว | 0.89 |
+| `voice_th/L2.wav` | ครีมฝรั่งเศส นมสด วานิลลาจากมาดากัสการ์ | 44 | 4.77 s | ครีมฟรั่งเศษ น้มสด วานิล่าจากมัดกัสก้า | 0.82 |
+| `voice_th/L3.wav` | ทำทีละน้อย สดใหม่ ในกรุงเทพฯ | 11 | 3.01 s | ทำทีละน้อย สดใหม่ในกรุงเทพ | 0.98 |
+| `voice_th/L4.wav` | วันนี้ คุณก็กินได้แล้ว | 11 | 1.75 s | วันนี้คุณก็กินได้แล้ว | 1.00 |
+| `voice_th/L5.wav` | แวะที่ร้าน หรือสั่งผ่าน Grab | 11 | 2.76 s | แวะที่ร้านหรือสั่งผ่าน Grab | 1.00 |
+
+## Sounds, `sounds/`
+Coming: four dry close sounds from CC0 libraries only (licence of each in `sounds/CREDITS.json`).
+
+## Ingredient shots (#1931), `video/hd/`
+Coming tonight: SDXL still (best of 4 seeds) animated with Wan 2.2 TI2V-5B Turbo, 5 s, RealESRGAN to 1080x1920, two takes per shot.
+
+| File | Prompt | Still seed | How it looks |
+|---|---|---|---|

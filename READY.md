@@ -172,3 +172,5 @@ seeds and honest notes; read it before using the files.
 | 27 Dec 12:08 | Film D shot d4 (stone wing in the river) | [video/hd/5bt_fd_d4_stone_wing_mud_704x1280_121f_seed4242_i2v_hd.mp4](clips/treasure-2026-12-four-d/video/hd/5bt_fd_d4_stone_wing_mud_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 27 Dec 12:15 | #1848 clip B: 6 voice lines + music (all parts ready) | [README](clips/2026-12-30-follow-your-team-th/README.md) |
 | 27 Dec 12:15 | #1848 clip A: 6 voice lines + music (all parts ready) | [README](clips/2027-01-02-first-saturday-th/README.md) |
+| 28 Dec 00:05 | La Vanille (#1930, Agent 2): music (2 takes), 5 English + 5 Thai voice lines | [README](clips/2026-12-29-la-vanille/README.md) |
+| 28 Dec 00:05 | La Vanille (#1927, Agent 1): lv_music_a and lv_music_b (2 takes each) | [README](clips/2026-12-29-lavanille-agent1/README.md) |
