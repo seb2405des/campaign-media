@@ -12,3 +12,4 @@ SDXL still (best of 4 seeds) animated with Wan 2.2 TI2V-5B Turbo, 121 frames, Re
 
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
+| d1 `video/hd/5bt_fd_d1_bones_crate_seafloor_..._hd.mp4` | Underwater, deep dark blue-green sea: huge brown fossil dinosaur bones on the silty floor next to a broken wooden crate, one weak torch beam (still remade once: the first stills were on a beach) | 88 | Fair: a long ribbed shape of old bones lies on the dark sea floor, particles drift, steady. Reads more as a wreck of bones than as a clear skeleton; no crate |
