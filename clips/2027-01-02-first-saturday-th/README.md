@@ -11,3 +11,4 @@ Negative prompt: "text, letters, readable writing, logo, watermark, brand, face,
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
 | A2 `video/hd/5bt_bkA2_friends_cheer_tv_..._hd.mp4` | Seen from behind, two adult friends on a sofa raising their arms in joy toward a television that shows only a soft green blur, dark living room at night (+ realism and safety words) | 22 | Good, all 5 s: two friends from behind, arms up, green TV, steady |
+| A3 `video/hd/5bt_bkA3_phone_lights_icedtea_..._cut_hd.mp4` | A smartphone lying face up on a wooden table lights up with a plain glowing shape and no text, a glass of Thai iced tea with ice beside it, warm evening light, no people (+ realism words) | 33 | Fair: phone and iced tea on a wooden table, warm light; the phone stays dark (it does not light up). Cut to 46 frames (1.9 s; the slow file is longer): after that a spoon-like object comes in from the right |
