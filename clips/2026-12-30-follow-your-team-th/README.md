@@ -10,3 +10,4 @@ Negative prompt: "text, letters, readable writing, logo, watermark, brand, face,
 
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
+| B1 `video/hd/5bt_bkB1_asleep_sofa_tv_..._hd.mp4` | Seen from behind, an adult asleep slumped on a sofa in a dark living room at night, head tilted to one side, a television glowing out of focus in front with only a soft green blur on its screen (+ realism and safety words) | 33 | Good: man seen from behind slumped on a green sofa, green TV glow, slow push, no face, nothing readable |
