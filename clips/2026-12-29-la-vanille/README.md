@@ -41,3 +41,4 @@ Coming tonight: SDXL still (best of 4 seeds) animated with Wan 2.2 TI2V-5B Turbo
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
 | 1a `video/hd/5bt_lv2_vanilla_pink_..._seed4242_i2v_hd.mp4` | Split vanilla pod on deep pink, black seeds spilling, a steel knife tip in the slit (+ premium dessert commercial, macro, slow motion, no hands, no text) | 11 | Good, all 5 s: the knife tip moves along the open pod, seeds glisten, deep pink |
+| 1b `video/hd/5bt_lv2_vanilla_pink_..._seed4243_i2v_cut_hd.mp4` | same prompt | 22 | Good start: a knife comes in and splits the pod, seeds spill. Cut to 46 frames (1.9 s): after that the pod opens into unreal green leaves |
