@@ -10,3 +10,4 @@ Negative prompt: "text, letters, readable writing, logo, watermark, brand, face,
 
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
+| A2 `video/hd/5bt_bkA2_friends_cheer_tv_..._hd.mp4` | Seen from behind, two adult friends on a sofa raising their arms in joy toward a television that shows only a soft green blur, dark living room at night (+ realism and safety words) | 22 | Good, all 5 s: two friends from behind, arms up, green TV, steady |
