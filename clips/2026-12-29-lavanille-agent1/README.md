@@ -13,3 +13,4 @@ Coming tonight: SDXL still (best of 4 seeds) animated with Wan 2.2 TI2V-5B Turbo
 
 | File | Prompt | Still seed | How it looks |
 |---|---|---|---|
+| LV1 `video/hd/5bt_lv1_vanilla_seeds_..._hd.mp4` | Split vanilla pod, tiny black vanilla seeds falling slowly through the air, black background with faint pink rim light (+ premium dessert commercial, macro, slow motion, no hands, no text) | 44 | Good, all 5 s: seeds rain past an upright split pod. The background came out soft pink, not black |
