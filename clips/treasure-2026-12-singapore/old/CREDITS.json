@@ -193,5 +193,47 @@
     "width": 3000,
     "height": 2000,
     "what_it_shows": "The Fullerton Hotel seen across the Singapore River near its mouth, recent daytime photo (2019)."
+  },
+  {
+    "name": "muara_jambi",
+    "file": "muara_jambi.jpg",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:020_Candi_Gumpung_and_Platform,_Candi_Gumpung_(24266825577).jpg",
+    "title": "File:020 Candi Gumpung and Platform, Candi Gumpung (24266825577).jpg",
+    "maker": "Anandajoti Bhikkhu (via Flickr)",
+    "year": "2017",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "what_it_shows": "Candi Gumpung, a restored brick temple on its platform in the Muara Jambi (Muaro Jambi) temple compound, Jambi, Sumatra, framed by forest; no people. Downscaled from 6000 px to 2400 px.",
+    "width": 2400,
+    "height": 1600,
+    "bytes": 1799482
+  },
+  {
+    "name": "kern_1907",
+    "file": "kern_1907.jpg",
+    "file_page_url": "https://archive.org/details/journalof495019071908roya/page/n126/mode/1up",
+    "title": "H. Kern, \"Concerning some old Sanskrit Inscriptions in the Malay Peninsula\", JSBRAS no. 49 (1907), p. 101",
+    "maker": "H. Kern (English translation published in JSBRAS); scan by Smithsonian Libraries / Biodiversity Heritage Library via Internet Archive",
+    "year": "1907",
+    "licence": "Public domain (published 1907; archive.org item marked \"Not in copyright\")",
+    "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "what_it_shows": "Printed page 101 of Kern's article: his attempt to read the three Singapore Stone fragments published by Laidlay (letter groups 'saldgala-lasayananara', 'ya-amanavana', 'kesarabharala', 'yadalama'), dating to Sri Raja Wikrama (1223-1236) per Begbie, and his view that the script is Javanese-type Kawi; ends 'the Singapore record has been damaged beyond hope of restoration'. Footer: 'R. A. Soc., No. 49, 1907'. Image index n126 of item journalof495019071908roya.",
+    "width": 2252,
+    "height": 3595,
+    "bytes": 2050240
+  },
+  {
+    "name": "si_topayan",
+    "file": "si_topayan.jpg",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Prasasti_Sitopayan.jpg",
+    "title": "File:Prasasti Sitopayan.jpg",
+    "maker": "Zweiazzahra",
+    "year": "2026",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "what_it_shows": "The Si Topayan (Sitopayan) inscribed stone pedestal from Biaro Si Topayan, Padang Lawas, shown on display indoors. Cropped by us to remove a modern museum info placard on the right; inscription itself is faint/not legible at this angle.",
+    "width": 2250,
+    "height": 2880,
+    "bytes": 1784976
   }
 ]

@@ -191,3 +191,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 02:08 | #1931 shot 4 (mango) | [video/hd/5bt_lv2_mango_yellow_704x1280_121f_seed4243_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_mango_yellow_704x1280_121f_seed4243_i2v_hd.mp4) |
 | 28 Dec 02:08 | #1931 shot 6 take a (caramel) | [video/hd/5bt_lv2_caramel_amber_704x1280_121f_seed4242_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_caramel_amber_704x1280_121f_seed4242_i2v_hd.mp4) |
 | 28 Dec 02:08 | #1931 shot 6 take b (caramel thread) | [video/hd/5bt_lv2_caramel_amber_704x1280_121f_seed4243_i2v_hd.mp4](clips/2026-12-29-la-vanille/video/hd/5bt_lv2_caramel_amber_704x1280_121f_seed4243_i2v_hd.mp4) |
+| 28 Dec 11:20 | #1886 Agent 1 big games | Six 16 s instrumental tracks (stadium drums, night synth, brass hit, hip-hop court, derby strings, ice pulse), pick + spare, wav + mp3 | [music/2026-12-big-games/](music/2026-12-big-games/) |
