@@ -1,0 +1,106 @@
+[
+  {
+    "name": "dog",
+    "file": "dog.jpg",
+    "file_page_url": "https://wo2.collectienederland.nl/doc/snk-teruggegeven-werken/27674",
+    "source_image_url": "https://images.memorix.nl/rce/thumb/fullsize/14b95e12-583f-ebae-3786-c9a291c72d42.jpg",
+    "title": "Hond (Dog, posing in front of its basket) — SNK no. 2484, record 27674",
+    "maker": "J. Holswilder (1850–1890), painting; SNK documentation photograph, photographer unknown",
+    "year": "painting 1870–1890; photo c. 1946–1951",
+    "licence": "CC0 1.0 (RCE site reuse statement, Dutch page) — accepted with caveat",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "what_it_shows": "Black-and-white SNK (Stichting Nederlands Kunstbezit) documentation photo of the framed oil painting of a young boxer-type dog sitting on straw, with the number label '2484' under the frame. Recovered from the Wermelskirchen town hall (Germany), auctioned by Veilinghuis De Zon, Amsterdam, 18 Apr 1951; no restitution request.",
+    "terms_quote": "Iedereen mag op grond van de Wet Hergebruik van Overheidsinformatie de informatie op deze website hergebruiken, tenzij anders is aangegeven. [...] Het recht op hergebruik geldt voor alle soorten informatie zoals teksten, rapporten, foto's, grafieken en afbeeldingen. Het hergebruik geldt zowel voor commerciële als niet-commerciële doelen. De geldende licensie is de Creative Commons zero-verklaring (CC0 1.0). U mag de informatie hergebruiken onder vermelding van de bron: Rijksdienst voor het Cultureel Erfgoed. Hergebruik is toegestaan tenzij: via het copyrightteken (©) is aangegeven dat er op een foto copyright zit; het gaat om content van derden. — https://www.cultureelerfgoed.nl/service/copyright . CAVEAT: the record itself (https://wo2.collectienederland.nl/doc/snk-teruggegeven-werken/27674 , RCE 'Cultuurgoederen en de Tweede Wereldoorlog' portal) shows no rights statement and no © mark; its OAI-PMH EDM record has no edm:rights. The English RCE copyright page (https://english.cultureelerfgoed.nl/service/copyright) is stricter: 'There are almost no situations in which you are allowed to use visual materials (such as pictures and videos) ... you may be permitted to use an image, but only if this is specified next to the image'. Credit 'Rijksdienst voor het Cultureel Erfgoed'. The painting itself is public domain (artist died 1890).",
+    "width": 1073,
+    "height": 1600
+  },
+  {
+    "name": "dog_card",
+    "file": "dog_card.jpg",
+    "file_page_url": "https://wo2.collectienederland.nl/doc/snk-teruggegeven-werken/27674",
+    "source_image_url": "https://images.memorix.nl/rce/thumb/fullsize/67c43510-866e-3ab0-1914-3f6d93f1b5d2.jpg",
+    "title": "Record card 'Documentationfile Looted Works of Art', Holland-Office, Reg. Nr. 20312 / Inv. 2484 (Hond, Holswilder)",
+    "maker": "Documentationfile Looted Works of Art, Holland-Office (Amsterdam) / SNK",
+    "year": "form printed 1948 ('500-6-'48'); entries 1948–1951",
+    "licence": "CC0 1.0 (RCE site reuse statement, Dutch page) — accepted with caveat",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "what_it_shows": "Typed post-war record card for the dog painting: object, artist, title, size 90 x 70.5, owner line crossed out with '? onbekend', 'gestolen en terechtgekomen in Gem.huis te Wermelskirchen', stamp 'VERKOOP DE ZON 18 APR 1951', 'Düss.19, 4.6.48'.",
+    "terms_quote": "Iedereen mag op grond van de Wet Hergebruik van Overheidsinformatie de informatie op deze website hergebruiken, tenzij anders is aangegeven. [...] Het recht op hergebruik geldt voor alle soorten informatie zoals teksten, rapporten, foto's, grafieken en afbeeldingen. Het hergebruik geldt zowel voor commerciële als niet-commerciële doelen. De geldende licensie is de Creative Commons zero-verklaring (CC0 1.0). U mag de informatie hergebruiken onder vermelding van de bron: Rijksdienst voor het Cultureel Erfgoed. Hergebruik is toegestaan tenzij: via het copyrightteken (©) is aangegeven dat er op een foto copyright zit; het gaat om content van derden. — https://www.cultureelerfgoed.nl/service/copyright . CAVEAT: the record itself (https://wo2.collectienederland.nl/doc/snk-teruggegeven-werken/27674 , RCE 'Cultuurgoederen en de Tweede Wereldoorlog' portal) shows no rights statement and no © mark; its OAI-PMH EDM record has no edm:rights. The English RCE copyright page (https://english.cultureelerfgoed.nl/service/copyright) is stricter: 'There are almost no situations in which you are allowed to use visual materials (such as pictures and videos) ... you may be permitted to use an image, but only if this is specified next to the image'. Credit 'Rijksdienst voor het Cultureel Erfgoed'.",
+    "cover_boxes": [
+      [
+        925,
+        745,
+        1305,
+        784
+      ],
+      [
+        262,
+        962,
+        778,
+        1052
+      ],
+      [
+        205,
+        140,
+        250,
+        705
+      ]
+    ],
+    "cover_box_notes": [
+      "crossed-out owner name + city (family name)",
+      "handwritten frame/label notes incl. frame-maker (lijstmaker) note with firm name and town",
+      "printed office address column 'HOLLAND-OFFICE - KEIZERSGRACHT 105 - AMSTERDAM' (institutional address; cover only if you want no addresses at all)"
+    ],
+    "optional_cover_boxes": [
+      [
+        935,
+        185,
+        1100,
+        212
+      ],
+      [
+        790,
+        835,
+        1210,
+        862
+      ]
+    ],
+    "optional_cover_box_notes": [
+      "artist surname 'Holswilder' (artist, not owner)",
+      "'Gem.huis te Wermelskirchen' (town hall location, not a private address)"
+    ],
+    "width": 1600,
+    "height": 1167,
+    "note": "Covered: crossed-out owner name and town, frame-maker notes, office address."
+  },
+  {
+    "name": "papyrus",
+    "file": "papyrus.jpg",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Aramaic._Marriage_Document,_July_3,_449_B.C.E..jpg",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Aramaic._Marriage_Document%2C_July_3%2C_449_B.C.E..jpg",
+    "title": "Aramaic Marriage Document, July 3, 449 B.C.E. (Brooklyn Museum 47.218.89, Elephantine papyri)",
+    "maker": "Unknown scribe, Elephantine (Persian-period Egypt, 27th Dynasty); photo: Brooklyn Museum",
+    "year": "449 BCE (photo uploaded 2014)",
+    "licence": "No known copyright restrictions (Brooklyn Museum)",
+    "licence_url": "https://commons.wikimedia.org/wiki/Template:Brooklyn_Museum-no_known_restrictions",
+    "what_it_shows": "Unrolled papyrus with lines of Aramaic ink script, a 5th-century-BCE Jewish marriage contract from Elephantine, mounted under glass. Papyrus, ink, mud, linen; 33.7 x 38 cm.",
+    "terms_quote": "Commons licence template {{Brooklyn_Museum-no_known_restrictions}}: 'This image was uploaded by the Brooklyn Museum as a content partnership, and is considered to have no known copyright restrictions by the institutions of the Brooklyn Museum. Note: While the Brooklyn Museum cannot make an absolute statement on copyright status for legal reasons, it supports and encourages the Wikimedia community in researching and applying the copyright status tag that is most appropriate for their purposes.' extmetadata UsageTerms='No known copyright restrictions', Credit='Brooklyn Museum'. NOTE: this is a substitute; brooklynmuseum.org/opencollection/objects/60732 returned HTTP 429 (Vercel bot checkpoint), so object 60732 could not be identified or checked.",
+    "width": 1536,
+    "height": 1268
+  },
+  {
+    "name": "meteorite",
+    "file": "meteorite.jpg",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Sericho_Meteorite_Exterior_2_(51060422547).jpg",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Sericho_Meteorite_Exterior_2_%2851060422547%29.jpg",
+    "title": "Sericho Meteorite Exterior 2",
+    "maker": "Steve Jurvetson (Flickr)",
+    "year": "2021",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "what_it_shows": "Close-up of the dark, pitted outer surface of a 45 lb piece of the Sericho pallasite meteorite (found in Kenya in 2016). Resized from 5031x3640.",
+    "terms_quote": "Commons API extmetadata: LicenseShortName='CC BY 2.0', LicenseUrl='https://creativecommons.org/licenses/by/2.0', Artist='Steve Jurvetson from Los Altos, USA', Credit='Sericho Meteorite Exterior 2' (https://www.flickr.com/photos/jurvetson/51060422547/). Attribution: 'Steve Jurvetson, CC BY 2.0'; note it was resized.",
+    "width": 2400,
+    "height": 1736
+  }
+]
