@@ -195,3 +195,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 11:40 | #1902-#1904 Singapore Stone (rebuilt) | Finished film 89.7 s, cover, 1280 copy, credits, read-back, TikTok caption | [clips/treasure-2026-12-singapore/final/](clips/treasure-2026-12-singapore/final/) |
 | 28 Dec 11:40 | #1886 four-story film C | Finished film "Treasures nobody can touch" with map pins, cover, 1280 copy, credits, read-back | [clips/treasure-2026-12-four-c/final/](clips/treasure-2026-12-four-c/final/) |
 | 28 Dec 11:40 | four-story film D | Finished film "The weirdest treasures under water" with map pins, cover, 1280 copy, credits, read-back | [clips/treasure-2026-12-four-d/final/](clips/treasure-2026-12-four-d/final/) |
+| 28 Dec 16:45 | #1979 Singapore Stone v2 | Base photo out (statue foot instead), chart labels moved; 90.2 s, same voice and music | [clips/treasure-2026-12-singapore/final/](clips/treasure-2026-12-singapore/final/) |
