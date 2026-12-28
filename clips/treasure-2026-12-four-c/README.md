@@ -13,3 +13,6 @@ Shots made on the laptop with free tools: SDXL still (picked by eye) -> Wan 2.2 
 ## Real pictures, `old/`
 
 Public domain or CC0, except `lux_now` (Edgar El, CC BY 3.0: maker and licence on the screen while it shows, and in `old/CREDITS.txt`). Maker, year, page and licence of each in `old/CREDITS.json`. `lux_page` is the front page of the Courrier du Grand-Duché de Luxembourg of 11 Oct 1859 (the first-stone article starts at the foot of the right column and goes on to page 2). `hanoi_page` is the VOC report scan from the Nationaal Archief (1659 date taken from the order, the catalogue was offline). `hanoi_map` is the French plan of Hanoi, 1885 (shown cropped to Hanoi). `corregidor` is a US Army aerial photo of 1945 (labelled 1945). `coin` is a 1909 peso, marked CC0 by its uploader. **No usable photo of the bronze flame exists** (only CC BY-SA museum photos), so the film shows made shot c5 there instead.
+
+## Final film (28 Dec 2026, CLI)
+`final/four-untouchable.mp4` (80.5 s), `-1280.mp4` (3.53 MB), `-cover.jpg`, `CREDITS.txt`, `READBACK.md`. One 1.5 s NASA map per story (OUR ESTIMATE + coordinates, MAP-RULE.md).
