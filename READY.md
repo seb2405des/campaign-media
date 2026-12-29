@@ -199,3 +199,4 @@ seeds and honest notes; read it before using the files.
 | 29 Dec 09:00 | #1950 FOUR FILM E (war loot) | Finished film 95.5 s, cover, 1280 copy (3.52 MB), credits, read-back, caption | [clips/treasure-2027-01-four-e/final/](clips/treasure-2027-01-four-e/final/) |
 | 29 Dec 09:50 | #2001 FOUR FILM E v2 | Recut to 80.6 s (5 sentences out, voice as recorded), camera varied in story 2; same names | [clips/treasure-2027-01-four-e/final/](clips/treasure-2027-01-four-e/final/) |
 | 29 Dec 11:50 | #1950 LEONARDO PART 1 "The attic" | Finished film 36.5 s, cover PART 1, 1280 copy (2.26 MB), credits, read-back; real pictures + maps for all parts in old/ | [clips/treasure-2027-01-leonardo/part1/final/](clips/treasure-2027-01-leonardo/part1/final/) |
+| 29 Dec 12:30 | #1950 LEONARDO PART 2 "The green book" | Finished film 51.9 s, cover PART 2, 1280 copy (3.18 MB), credits, read-back | [clips/treasure-2027-01-leonardo/part2/final/](clips/treasure-2027-01-leonardo/part2/final/) |
