@@ -1,0 +1,12 @@
+Four-story film E, "Stolen in the war, still not solved" - credits (made by the CLI video desk, 29 Dec 2026)
+
+REAL PICTURES (clips/treasure-2027-01-four-e/old/CREDITS.json has every link and licence text)
+- dog: photo of the painting "Hond" by J. Holswilder, SNK reg. 2484, record wo2.collectienederland.nl/doc/snk-teruggegeven-werken/27674. Credit: Rijksdienst voor het Cultureel Erfgoed (RCE reuse terms, CC0).
+- dog_card: the record card of the same painting, same source and credit. Covered by us: crossed-out owner name and town, frame-maker notes, office address.
+- papyrus: Brooklyn Museum, "Aramaic Marriage Document, July 3, 449 B.C.E." (47.218.89), via Wikimedia Commons, no known copyright restrictions. Shown as REAL PAPYRUS, NOT THE LOST ONES.
+- meteorite: "Sericho Meteorite Exterior 2", Steve Jurvetson, CC BY 2.0 (resized). Shown as ANOTHER METEORITE OF THIS KIND.
+- maps: NASA Blue Marble, public domain (Amsterdam, Kyiv, Brussels; LAST SEEN, city only).
+NOT USED: the Belgian looted-art form (lootedart.belgium.be): its terms need prior approval for images.
+
+MADE (AI PICTURE): e1 iron box (still image with a slow push, the moving takes went wrong), e2 empty plinths, e3 mark on the wallpaper, e4 empty 1940s room. No people, no faces.
+VOICE: our own invented narrator (open model), never a real person. MUSIC: our own quiet underscore (made on the desk). Sounds: the desk's own sound set.

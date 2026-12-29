@@ -196,3 +196,4 @@ seeds and honest notes; read it before using the files.
 | 28 Dec 11:40 | #1886 four-story film C | Finished film "Treasures nobody can touch" with map pins, cover, 1280 copy, credits, read-back | [clips/treasure-2026-12-four-c/final/](clips/treasure-2026-12-four-c/final/) |
 | 28 Dec 11:40 | four-story film D | Finished film "The weirdest treasures under water" with map pins, cover, 1280 copy, credits, read-back | [clips/treasure-2026-12-four-d/final/](clips/treasure-2026-12-four-d/final/) |
 | 28 Dec 16:45 | #1979 Singapore Stone v2 | Base photo out (statue foot instead), chart labels moved; 90.2 s, same voice and music | [clips/treasure-2026-12-singapore/final/](clips/treasure-2026-12-singapore/final/) |
+| 29 Dec 09:00 | #1950 FOUR FILM E (war loot) | Finished film 95.5 s, cover, 1280 copy (3.52 MB), credits, read-back, caption | [clips/treasure-2027-01-four-e/final/](clips/treasure-2027-01-four-e/final/) |
