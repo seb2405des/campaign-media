@@ -41,3 +41,12 @@ Honest: only four shots exist, so the square banks (4A) return often; the laser 
 ## Voice retakes (#1845), 27 Dec 2026
 
 Lines 4 and 6 replaced; line 8 kept (all new takes the same). Film re-made under the same names: `final/f4.mp4` now 34.0 s, -14 LUFS, small 2.28 MB. In-film read-back now hears lines 4 and 8 exactly; line 6 (ขุดดู, ภูเขา) is still soft.
+
+## Version 3, new sound (#2166), 30 Dec 2026
+
+- **Voice:** the native Thai storyteller (vidIQ library voice "Songkran"), the same 8 lines; files `voice-v3/line01-08.wav` (originals `raw_lineNN.mp3`), each trimmed and brought to the same loudness (-17.5 to -18.0 LUFS), never sped up, 0.30 s between lines.
+- **Music:** the quiet Singapore Stone track `music/sg_quiet_80s_seed202.wav`, soft fade at the end; the hit on "สี่เหลี่ยม" is gone, no hits.
+- **Loudness, measured:** in the mix, voice -18.2 LUFS; music while he speaks -37.7 LUFS (**19.5 dB under**); music over the whole film -35.4 LUFS. Finished film -14.0 LUFS, peak -1.5 dBFS.
+- **Pictures:** same shots, cut to the new times; "คอกช้าง" / "หรืออ่างเก็บน้ำ?" whole on frame 0.
+- `final/f4-v3.mp4` 36.41 s, 1080x1920; `final/f4-v3-1280.mp4` 720x1280, 2.45 MB. The treasure chat's own cover stays.
+- **Whisper read-back of the finished mix (Thai):** all eight lines in order: "คนเคยเชื่อว่านี่คือครอกช้างโบราณแต่แสงเลเซอร์จากฟ้าเล่าอีกเรื่องหนึ่งปี 2565เลเซอร์สแกนเมืองโบราณอูทอง 55 ตรางกิโลเมตรมันมองถลุต้นไม้เห็นรูปร่างของดินข้างล่างผู้เชี่ยวชาญเคยบันทึกว่าครอกนี้กลมแต่เลเซอร์บอกว่าสี่เหลี่ยมส่วนนคอกอีกแห่งใกล้กัน พอคุดดูกลับเป็นที่เก็บน้ำจากผู้เขาแล้วตกลงมันคือคอกช้าง หรืออ่างเก็บน้ำของคนโบราณ คุณคิดว่ายังไง". Near-spellings (ครอก, อูทอง, ถลุ, คุด, ผู้เขา for คอก, อู่ทอง, ทะลุ, ขุด, ภูเขา): worth a Thai ear on "ภูเขา".
