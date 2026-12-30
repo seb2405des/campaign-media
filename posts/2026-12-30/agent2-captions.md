@@ -20,3 +20,9 @@ Thursday 31 December, 8:15 pm in New York.
 Bengals or Ravens?
 #nfl #cincinnatibengals #baltimoreravens #afcnorth #nflplayoffs
 Who sends it: a Bengals fan to the friend he watches with on New Year's Eve.
+
+**Lakers 131, Rockets 113, result** (Instagram about 13:25)
+Lakers 131, Rockets 113. Second beat third in the West. The Lakers are 25-8, three games behind San Antonio, who also won (123-104 in Memphis). Houston are 22-10, with Dallas 1.5 games behind them and coming to Houston on Friday 1 January, 8:30 pm in New York.
+Can the Lakers catch the Spurs?
+#nba #basketball #lakers #houstonrockets #lakeshow
+Who sends it: a Lakers fan to the friend who said Houston would win.
