@@ -15,7 +15,7 @@ Colorado or Utah?
 Who sends it: a Utah fan to the friend going to the stadium.
 
 **Ravens at Bengals** (Instagram 21:10, YouTube)
-Ravens at Bengals, New Year's Eve. If Cincinnati win, they are AFC North champions that night, and in the playoffs for the first time since 2022. If Baltimore win, Cincinnati need help on Sunday.
+Ravens at Bengals, New Year's Eve. If Cincinnati win, they are AFC North champions that night, and in the playoffs for the first time since 2022. If Baltimore win, the party has to wait.
 Thursday 31 December, 8:15 pm in New York.
 Bengals or Ravens?
 #nfl #cincinnatibengals #baltimoreravens #afcnorth #nflplayoffs
