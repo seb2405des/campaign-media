@@ -7,3 +7,5 @@ REAL PICTURES (pages and licences in clips/treasure-2027-01-magic/old/CREDITS.js
 MADE (AI PICTURE): b1 small chest with iron bands half in sand, b2 stone cell with a beam of light and an empty stool, b3 empty hole with a spade at dusk (each take cut at 3 to 3.5 s, before something moved in). No people.
 NOT SAID: a beach, lashes, life in prison, 1643, what was in the chest.
 VOICE: our own invented narrator. MUSIC: the desk's own track used for films A to D and Leonardo.
+
+v2 (30 Dec 2026): made shot mg_b1c (v2: iron-bound box in dark earth; was mg_b1).

@@ -7,3 +7,5 @@ REAL PICTURES (details in clips/treasure-2027-01-magic/old/CREDITS.json):
 NOT USED: the 1716 pamphlet (Munich scan, non-commercial only).
 MADE (AI PICTURE): d1 small wooden hut on a snowy slope at night, light in the window; d2 iron pan of glowing charcoal on a wooden floor (remade; take cut at 2.5 s); d3 the hut door half open on a grey winter morning, nobody seen (remade); d4 lanterns in the snow by the hut. No people, no bodies, no gallows, no ritual shown.
 VOICE: our own invented narrator. MUSIC: the desk's own track used for films A to D and Leonardo (silent on the last 2 s).
+
+v2 (30 Dec 2026): made shot mg_d4b (v2: candle lantern; was mg_d4).
