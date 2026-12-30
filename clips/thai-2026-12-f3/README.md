@@ -38,3 +38,12 @@ Honest note: The 1 s stop at 18 s is NOT in any seed: cut it in at 18 s in the e
 `final/f3.mp4` 32.2 s, 1080x1920, 30 fps, -14 LUFS (true peak -1.2 dB); `final/f3-cover.jpg` (sea of mist, หายไปจากพื้นดิน); `final/f3-small.mp4` 720x1280, 2.13 MB. Voice lines 1-9 in order, music M3 seed 202 (strongest opening, looped with a crossfade); the music stops for 1 s at line 5 and one soft low gong follows (the stop the music prompt asked for, made in the edit). Thai key words exactly as in #1751, font Kanit (SIL OFL). Bottom line ภาพจำลองจาก AI throughout (no old pictures for this film). Last line holds 1.5 s.
 
 Honest: only four shots exist, so each returns two to five times with different framing (some mirrored). Whisper read-back (Thai): all nine lines in order; small slips at line 5 (รัฐ) and line 6 (เหตุผล, หมู่บ้าน).
+
+## Version 3, new sound (#2166), 30 Dec 2026
+
+- **Voice:** the native Thai storyteller (vidIQ library voice "Songkran"), 8 lines; old line 7 (the satellite line) is out. Files in `voice-v3/` carry the OLD numbers (01-06, 08, 09); originals `raw_lineNN.mp3`. Each line trimmed and brought to the same loudness (-17.6 to -18.0 LUFS), never sped up, 0.30 s between lines.
+- **Music:** the quiet Singapore Stone track `music/sg_quiet_80s_seed202.wav`, soft fade at the end; no hits, no gong.
+- **Loudness, measured:** in the mix, voice -18.0 LUFS; music while he speaks -37.5 LUFS (**19.5 dB under**); music over the whole film -35.7 LUFS. Finished film -14.0 LUFS, peak -1.8 dBFS.
+- **Pictures:** same shots, cut to the new times; the satellite shot and its words are gone; "เมืองทั้งเมือง" / "หายไปจากพื้นดิน" whole on frame 0.
+- `final/f3-v3.mp4` 32.86 s, 1080x1920; `final/f3-v3-1280.mp4` 720x1280, 2.19 MB. The treasure chat's own cover stays.
+- **Whisper read-back of the finished mix (Thai):** all eight lines in order, nearly word for word: "เมืองทั้งเมืองหายไปจากพื้นดินบนภาพถ่ายจากเครื่องบินมันอยู่ตรงนั้นรูปร่างค่อนข้างกลมมีร่องรอยคู่น้ำคันดินแต่พอนักสำรวจไปถึงไม่พบร่องรอยของชุมชนโบราณนี่คือคำที่เขียนไว้ในทะเบียนของรัฐเหตุผลคือมีการตัดถนนใหม่และหมู่บ้านแถวนั้นย้ายที่บ่อยมันถูกถนนทับไปแล้วหรือไม่เคยมีอยู่จริงที่ไหนสักแห่งในจังหวัดน่านคำตอบอาจยังอยู่ใต้ดิน" (only คู่น้ำ for คูน้ำ).
