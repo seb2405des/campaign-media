@@ -1,0 +1,14 @@
+ALEXANDER THE GREAT, PART 4: WHAT THE BUILDERS HIT (alexander-4.mp4, 31.9 s, -14.0 LUFS)
+
+Real pictures (labelled REAL ... on screen):
+- alexandria1575_met: Georg Braun and Frans Hogenberg, Map of Alexandria (bird's-eye view), 1575, The Metropolitan Museum of Art 2013.642, public domain (Met Open Access) | https://www.metmuseum.org/art/collection/search/587676  (line 4 and cover)
+- coin_cle1917: Tetradrachm, head of Alexander (obverse), 297-281 BCE, Cleveland Museum of Art 1917.984, CC0 | https://www.clevelandart.org/art/1917.984  (last line)
+- Map: NASA astronaut photograph ISS069-E-25231, 26 Jun 2023, public domain | https://earthobservatory.nasa.gov/images/154431/egypts-mediterranean-coast . Circle 0.6 km radius around 31.2° N, 29.9° E (placed by eye, about +-0.3 km). Words OUR SEARCH AREA / 31.2° N, 29.9° E. No street name, no exact place of the 1898 find (order rule).
+
+Made footage (AI PICTURE), on the laptop, no people, no readable writing:
+- al_c1b building pit about 1900, huge pale blocks with a few red strokes that are not words (Z-Image still z11; clip cut to its clean first 72 frames: a hand came in at frame 80)
+- al_c2 deep narrow stone shaft with a lantern on a rope (still s22)
+
+Voice: invented male narrator (VoxCPM2, reference ref_map_1), lines A4_01-A4_06 from the order README, Whisper-picked takes.
+Music: clip 1 track, seed 202 (ACE-Step, made on the laptop).
+Source as in the order README: Botti 1898, in Adriani 1934 p. 88. Hercules and the shaft beside the mosque are left out, as ordered.
