@@ -1,0 +1,16 @@
+ALEXANDER THE GREAT, PART 1: IS ALEXANDER UNDER THIS PARK? (alexander-1.mp4, 59.9 s, -14.0 LUFS)
+
+Real pictures (labelled REAL ... on screen):
+- coin_cle1917: Tetradrachm, head of Alexander (obverse), 297-281 BCE, Cleveland Museum of Art 1917.984, CC0 | https://www.clevelandart.org/art/1917.984  (also the cover)
+- coin_alex_cle1916: Tetradrachm struck in Alexandria, head of Alexander III in the elephant skin, 306 BCE, Cleveland Museum of Art 1916.994, CC0 | https://www.clevelandart.org/art/1916.994
+- Map: NASA Blue Marble, public domain (city pin only, no search circle in part 1)
+
+Made footage (AI PICTURE), Wan 2.2 on the laptop, no people, no readable writing:
+- al_d1 green city park from above (still s33)
+- al_d2 rows of pale foundation blocks in a wet pit (still s11; framed left to keep a small white board out of view)
+- al_d3 side of a pit, layers of earth and broken white stone (still s11)
+- al_a2 heavy bronze door in torchlight (still s33)
+
+Voice: invented male narrator (VoxCPM2, reference ref_map_1), lines A1_01-A1_11 from the order README, Whisper-picked takes.
+Music: clip 1 track, seed 202 (ACE-Step, made on the laptop).
+"One chance in six" is our own guess, said as such.

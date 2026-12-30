@@ -211,3 +211,4 @@ seeds and honest notes; read it before using the files.
 | 30 Dec 12:35 | #2104 LEONARDO 1-4 v2 (words on frame 0, red binding and hand fixed) | leonardo-1..4-v2.mp4 36/51/46/44 s, -14.0 LUFS, 1280 copies 2.2-3.1 MB | [leonardo](clips/treasure-2027-01-leonardo/) |
 | 30 Dec 12:35 | #2104 MAGIC 1-4 (words on frame 0; m2 new box, m4 candle lantern) | magic-1-v2, magic-2-v2, magic-3-v3, magic-4-v2: 47/50/53/53 s, -14.0 LUFS, 1280 copies 2.9-3.2 MB | [magic](clips/treasure-2027-01-magic/) |
 | 30 Dec 12:35 | #2104 FOUR STORIES E v2 (words on frame 0) | four-war-v2.mp4 80 s, -14.0 LUFS, 1280 copy 3.4 MB | [four-e/final](clips/treasure-2027-01-four-e/final/) |
+| 30 Dec 13:40 | #2104 ALEXANDER PART 1, IS ALEXANDER UNDER THIS PARK? (due Fri 1 Jan 22:00) | alexander-1.mp4 59.9 s, -14.0 LUFS, 1280 copy 3.53 MB, cover on the real coin with 'part 1' line; Whisper read-back word-perfect | [part1/final](clips/treasure-2027-01-alexander/part1/final/) |

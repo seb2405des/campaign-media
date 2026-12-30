@@ -1,0 +1,5 @@
+# Whisper read-back of alexander-1.mp4 (large-v3-turbo, 30 Dec 2026)
+
+is alexander the great under this park alexandria egypt 10 meters below the ground lie the foundations of a giant 41 by 37 meters the archaeologist who dug here for years says this is his tomb by that dating it was built about a hundred years after he died and an old greek text says a king of that time built one tomb for his own family and for alexander egypt's experts are careful maybe a burial building they say more digging is needed no name no coffin no body one thing could help later probably in roman times people built on top of this ruin was that before the year 215, when an emperor still stood at the tomb. Then it cannot be the one. Our guess. One chance in six. What is yours? Tomorrow, the emperors who came to see him.
+
+Result: every line of part 1 heard as written (A1_01 to A1_11). 59.9 s, -14.0 LUFS. Opening words stand whole on frame 0. Checked on frame sheets at 0, 4, 7, 9.5, 10, 11, 14, 15.5, 20, 24, 25, 26, 31, 37.5, 42, 47.5, 49, 54, 57.5, 59 s.
