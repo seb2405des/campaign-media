@@ -1,0 +1,22 @@
+# Agent 2, 30 December 2026: captions and hashtags
+
+**Al Nassr v Al Hilal** (Instagram @eventglobe.app 15:50, YouTube Sport 101)
+Al Nassr v Al Hilal, the Riyadh derby. 2nd against 1st, three points apart. If Al Nassr win, both have 43. If Al Hilal win, they are six points clear at half-way.
+Friday 1 January, 7:30 pm in Riyadh, 11:30 pm in Jakarta and Bangkok.
+Yellow or blue?
+#alnassr #alhilal #riyadhderby #saudiproleague #النصر_الهلال
+Who sends it: a Hilal fan to his Nassr friend, with "six points clear".
+
+**Winter Classic** (Instagram 17:40, YouTube)
+Avalanche at Mammoth, outdoors. The first outdoor NHL game in Utah, in a football stadium, on New Year's Eve. Utah won the last meeting 3-2 in overtime.
+Thursday 31 December, 6:00 pm in New York, 4:00 pm in Salt Lake City.
+Colorado or Utah?
+#winterclassic #utahmammoth #coloradoavalanche #nhl #hockey
+Who sends it: a Utah fan to the friend going to the stadium.
+
+**Ravens at Bengals** (Instagram 21:10, YouTube)
+Ravens at Bengals, New Year's Eve. If Cincinnati win, they are AFC North champions that night, and in the playoffs for the first time since 2022. If Baltimore win, Cincinnati need help on Sunday.
+Thursday 31 December, 8:15 pm in New York.
+Bengals or Ravens?
+#nfl #cincinnatibengals #baltimoreravens #afcnorth #nflplayoffs
+Who sends it: a Bengals fan to the friend he watches with on New Year's Eve.
