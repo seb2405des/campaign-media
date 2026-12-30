@@ -60,3 +60,13 @@ Honest: only one aerial shot exists (2A), so it returns several times (twice mir
 ## Voice retakes (#1845), 27 Dec 2026
 
 Lines 1 and 2 replaced; line 7 kept (no new take was heard better, and in the new film it is heard right, ไม้ไผ่ included). Line 1 is back to the written ถนนพหลโยธิน (an earlier round had put in 'ถนนใหญ่ที่เราขับผ่านทุกวัน', which did not match the caption). Film re-made under the same names: `final/f2.mp4` now 42.4 s, -14 LUFS, small 2.78 MB. Line 2 is spoken more slowly, word by word.
+
+## Version 3, new sound (#2164, #2166), 30 Dec 2026
+
+- **Voice:** the native Thai storyteller (vidIQ library voice "Songkran"), from the treasure chat's links. Lines 1, 2, 3, 4, 5, 7, 8 and 9; line 6 is left out (#2166). Originals: `voice-v3/raw_lineNN.mp3`. Used files: `voice-v3/lineNN.wav`, silence trimmed at both ends, each line brought to the same loudness (-17.3 to -18.0 LUFS, within 0.7 dB), never sped up, 0.30 s between lines.
+- **Music:** the quiet Singapore Stone track `music/sg_quiet_80s_seed202.wav`, no loop, soft 2.5 s fade at the end, no hits, no gong, no thud.
+- **Loudness, measured:** in the mix, voice -18.4 LUFS; music while he speaks -37.7 LUFS (**19.3 dB under the voice**); music over the whole film -35.1 LUFS (16.7 dB under, the gaps between lines included). Finished film -14.0 LUFS, peak -1.7 dBFS (so in the finished file, voice about -14 and music under speech about -33).
+- **Pictures:** the same shots and Thai words, cut to the new times; the two shots and the words of line 6 are gone; ถนนพหลโยธิน stands whole on frame 0.
+- `final/f2-v3.mp4`: 40.27 s, 1080x1920. `final/f2-v3-1280.mp4`: 720x1280, 2.67 MB. The treasure chat's own cover stays.
+- **Whisper read-back of the finished mix (Thai):** all eight lines in order. Heard: "ถนนประหลโยทินที่เราขับผ่าน ตัดทะลุคู่เมืองโบราณที่พยาวเมืองรูปไข่ยาว 850 เมตรล้อมอยู่รอบเนินวัดคู่ 2 ชั้น คันดิน 3 ชั้นและไม่ได้มีแค่ที่เดียวภาพถ่ายจากเครื่องบินเผยชุมชนโบราณกว่า 1200 แห่งทั่วไทยปี 2427 เจ้าเมืองคนหนึ่งใช้ไม้ไภกับไม้ขีดไฟทำแผนที่เมืองร้างให้นักเดินทางเช้าอังกริปดูคู่พวกนี้ขุดไว้ทำไมกันสัตรู เก็บน้ำหรือบอกเขตเมืองแถวบ้านคุณมีคู่แปลกแปลกแบบนี้ไหม". The road name now comes back as a road name (the old voice was not recognised there); พะเยา, ไผ่, อังกฤษ, ศัตรู come back as near-spellings (Whisper's spelling, worth a Thai ear).
+- **Honest:** 40.3 s, a little over the graders' 30 to 38 s: that is the new voice's natural pace with line 6 already out; nothing was sped up.
