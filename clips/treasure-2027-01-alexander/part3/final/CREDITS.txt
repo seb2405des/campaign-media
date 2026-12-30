@@ -1,0 +1,16 @@
+ALEXANDER THE GREAT, PART 3: HOW DO YOU LOSE ALEXANDER THE GREAT? (alexander-3.mp4, 47.7 s, -14.0 LUFS)
+
+Real pictures (labelled REAL ... on screen):
+- alexandria1575_met: Georg Braun and Frans Hogenberg, Map of Alexandria (bird's-eye view), 1575, hand-coloured etching, The Metropolitan Museum of Art 2013.642, public domain (Met Open Access, isPublicDomain true) | https://www.metmuseum.org/art/collection/search/587676  (first shot and cover). The order named the Princeton copy of the same print; that one was blocked for me, the Met copy is the same plate.
+- nabi_daniel_met: "Mosquee Nabedemiane, a Alexandrie", print of 1843, The Metropolitan Museum of Art 2017.66.15, public domain (Met Open Access) | https://www.metmuseum.org/art/collection/search/774627
+- Map: NASA astronaut photograph ISS069-E-25231, 26 Jun 2023 (ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit, NASA Johnson Space Center), public domain | https://earthobservatory.nasa.gov/images/154431/egypts-mediterranean-coast . Circle 0.6 km radius around 31.2° N, 29.9° E, placed by eye on the south shore of the Eastern Harbour (about +-0.3 km). The sea above the photo is extended (blurred copy of the photo's own sea) so the zoom never runs off the picture. Words: OUR SEARCH AREA, NOT FOUND.
+
+Made footage (AI PICTURE), on the laptop, no people, no readable writing:
+- al_b1c far view of an ancient stone harbour, the sea drawn far back, bare seabed (Z-Image still z22; earlier b1 and b1b stills rejected: modern rowboats)
+- al_a1b long empty glass coffin in a plain ancient chamber (seed 777)
+- al_b2b empty ancient colonnaded street at dawn, dust (Z-Image still z33; old b2 stills rejected: Italian streets with balconies and lamps)
+- al_c1b building pit about 1900 with huge pale blocks and a few red strokes (Z-Image still z11; clip cut to its clean first 72 frames: a hand came in at frame 80), dark for TOMORROW
+
+Voice: invented male narrator (VoxCPM2, reference ref_map_1), lines A3_01-A3_09 from the order README, Whisper-picked takes.
+Music: clip 1 track, seed 202 (ACE-Step, made on the laptop).
+Sources as in the order README: Libanius oration 49 (around 390), John Chrysostom homily 26 on Second Corinthians (he preached elsewhere, not in Alexandria; through modern summaries).

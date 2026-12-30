@@ -1,0 +1,10 @@
+{
+ "lat": 31.2,
+ "lon": 29.9,
+ "px_per_deg_lat": 16086.95652173913,
+ "px_per_deg_lon": 13760.782608695654,
+ "x_pin": 3893,
+ "y_pin": 2245,
+ "km_per_px": 0.0069,
+ "source": "NASA ISS069-E-25231, 26 Jun 2023, public domain; pin placed by eye on the south shore of the Eastern Harbour (approx., +-0.3 km); top padded with 1800 px of blurred sea so the zoom never runs off the photo"
+}

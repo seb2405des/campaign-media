@@ -1,7 +1,64 @@
 [
- {"name": "coin_cle1917", "title": "Tetradrachm: Head of Alexander (obverse); Athena (reverse)", "date": "297-281 BCE", "museum": "Cleveland Museum of Art", "id": "1917.984", "licence": "CC0", "page": "https://www.clevelandart.org/art/1917.984", "label": "REAL COIN WITH ALEXANDER'S HEAD"},
- {"name": "coin_alex_cle1916", "title": "Tetradrachm: Head of Alexander III [The Great] (obverse); Athena (reverse)", "date": "306 BCE", "museum": "Cleveland Museum of Art", "id": "1916.994", "licence": "CC0", "page": "https://www.clevelandart.org/art/1916.994", "label": "REAL COIN STRUCK IN ALEXANDRIA"},
- {"name": "head_alex_cle1927", "title": "Head of Alexander the Great", "date": "c. 300-200 BCE", "museum": "Cleveland Museum of Art", "id": "1927.209", "licence": "CC0", "page": "https://www.clevelandart.org/art/1927.209", "label": "REAL MARBLE HEAD OF ALEXANDER (never tie its nose to the story)"},
- {"name": "augustus_met", "title": "Colossal marble head of the emperor Augustus", "date": "ca. 14-30 CE", "museum": "The Metropolitan Museum of Art", "id": "21.88.94", "licence": "Public domain (Met Open Access)", "page": "https://www.metmuseum.org/art/collection/search/251114", "label": "REAL HEAD OF AUGUSTUS"},
- {"name": "nabi_daniel_met", "title": "98. Mosquee Nabedemiane, a Alexandrie", "date": "1843", "museum": "The Metropolitan Museum of Art", "id": "2017.66.15", "licence": "Public domain (Met Open Access)", "page": "https://www.metmuseum.org/art/collection/search/774627", "label": "REAL PRINT OF THE NABI DANIEL MOSQUE, 1843"}
+ {
+  "name": "coin_cle1917",
+  "title": "Tetradrachm: Head of Alexander (obverse); Athena (reverse)",
+  "date": "297-281 BCE",
+  "museum": "Cleveland Museum of Art",
+  "id": "1917.984",
+  "licence": "CC0",
+  "page": "https://www.clevelandart.org/art/1917.984",
+  "label": "REAL COIN WITH ALEXANDER'S HEAD"
+ },
+ {
+  "name": "coin_alex_cle1916",
+  "title": "Tetradrachm: Head of Alexander III [The Great] (obverse); Athena (reverse)",
+  "date": "306 BCE",
+  "museum": "Cleveland Museum of Art",
+  "id": "1916.994",
+  "licence": "CC0",
+  "page": "https://www.clevelandart.org/art/1916.994",
+  "label": "REAL COIN STRUCK IN ALEXANDRIA"
+ },
+ {
+  "name": "head_alex_cle1927",
+  "title": "Head of Alexander the Great",
+  "date": "c. 300-200 BCE",
+  "museum": "Cleveland Museum of Art",
+  "id": "1927.209",
+  "licence": "CC0",
+  "page": "https://www.clevelandart.org/art/1927.209",
+  "label": "REAL MARBLE HEAD OF ALEXANDER (never tie its nose to the story)"
+ },
+ {
+  "name": "augustus_met",
+  "title": "Colossal marble head of the emperor Augustus",
+  "date": "ca. 14-30 CE",
+  "museum": "The Metropolitan Museum of Art",
+  "id": "21.88.94",
+  "licence": "Public domain (Met Open Access)",
+  "page": "https://www.metmuseum.org/art/collection/search/251114",
+  "label": "REAL HEAD OF AUGUSTUS"
+ },
+ {
+  "name": "nabi_daniel_met",
+  "title": "98. Mosquee Nabedemiane, a Alexandrie",
+  "date": "1843",
+  "museum": "The Metropolitan Museum of Art",
+  "id": "2017.66.15",
+  "licence": "Public domain (Met Open Access)",
+  "page": "https://www.metmuseum.org/art/collection/search/774627",
+  "label": "REAL PRINT OF THE NABI DANIEL MOSQUE, 1843"
+ },
+ {
+  "name": "alexandria1575_met",
+  "title": "Map of Alexandria (bird's-eye view, Civitates orbis terrarum)",
+  "date": "1575",
+  "museum": "The Metropolitan Museum of Art",
+  "id": "2013.642",
+  "licence": "Public domain (Met Open Access API: isPublicDomain true)",
+  "page": "https://www.metmuseum.org/art/collection/search/587676",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP855367.jpg",
+  "label": "REAL VIEW OF ALEXANDRIA, 1575 · THE MET",
+  "note": "Georg Braun and Frans Hogenberg; same print as the Princeton copy named in the order, which was blocked"
+ }
 ]
