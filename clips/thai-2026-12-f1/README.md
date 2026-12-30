@@ -52,3 +52,13 @@ Whisper read-back (large-v3-turbo, Thai): all nine lines in order; misheard word
 ## Voice retakes (#1845), 27 Dec 2026
 
 New takes with help spelling (3 per line). Lines 3 and 5 replaced; line 2 kept (no new take was heard better). Film re-made under the same names: `final/f1.mp4` now 42.4 s, -14 LUFS, small 2.78 MB. In-film read-back now hears บาทหลวงฝรั่งเศส (line 5) almost right; เพนียด (line 2) and ลพบุรี stay soft.
+
+## Version 3, new sound and new opening (#2166), 30 Dec 2026
+
+- **Voice:** the native Thai storyteller (vidIQ library voice "Songkran"), 7 lines; old lines 4 and 8 are out. Files in `voice-v3/` carry the OLD line numbers (01, 02, 03, 05, 06, 07, 09) so the pictures stay in step; originals `raw_lineNN.mp3`. Each line trimmed and brought to the same loudness (-17.4 to -18.0 LUFS), never sped up, 0.30 s between lines.
+- **Music:** the quiet Singapore Stone track `music/sg_quiet_80s_seed202.wav`, soft fade at the end; no hits, no thud (the gate thud is gone).
+- **Loudness, measured:** in the mix, voice -18.3 LUFS; music while he speaks -37.9 LUFS (**19.6 dB under**); music over the whole film -35.4 LUFS. Finished film -14.0 LUFS, peak -1.5 dBFS.
+- **Pictures:** frame 0 is the real 1864 engraving (Lange after Henri Mouhot), already moving, with "กับดักนี้ จับช้างป่าได้" / "ครั้งละ 40-50 ตัว" whole on the first frame. Line 7 ("วันนี้กับดักยังอยู่ที่เดิม คุณเคยไปหรือยัง") is on the real John Thomson photo of 1865, with its year.
+- **Why not a photo of today:** in Commons category "Elephant Kraal, Ayutthaya" the photos of the kraal today (E20QS, 2010-2011) are CC BY-SA 4.0, which the order does not allow (only CC0, public domain or CC BY); the one public-domain file ("ElephantKraalAyutthaya.jpg") is a scan of the 1864 engraving, not a photo of today. So the order's fallback was used.
+- `final/f1-v3.mp4` 34.96 s, 1080x1920; `final/f1-v3-1280.mp4` 720x1280, 2.30 MB; `final/f1-v3-cover.jpg` (new cover from the 1864 engraving with the same words).
+- **Whisper read-back of the finished mix (Thai):** all seven lines in order: "รู้ไหม กับดักนี้ต้อนช้างป่าเข้าไปได้ครั้งละ 40 ถึง 50 ตัวนี่คือเพเนียดคล้องช้างที่อายุทยาเสาสุง 2 แถวกลางออกเหมือนปีกบีบโคลงช้างเข้ามาทีละนิดเมื่อกว่า 300 ปีก่อนบาทหลวงฟรั่งเศษได้เห็นการคล้องช้างที่ลบบุรีเขาเล่าว่าคนวิ่งล่อช้างใหญ่เข้าไประหว่างประตูสองบานแล้วหลบออกทางช่องแคบประตูตกลงมา ช้างออกไม่ได้แล้ววันนี้กับดักยังอยู่ที่เดิม คุณเคยไปหรือยัง". Near-spellings only (เพเนียด, อายุทยา, ฟรั่งเศษ, ลบบุรี).
