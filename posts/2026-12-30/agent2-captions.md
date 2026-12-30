@@ -28,3 +28,10 @@ Can the Lakers catch the Spurs?
 Who sends it: a Lakers fan to the friend who said Houston would win.
 
 **Winter Classic, version 2 (Instagram)**: after Tuesday night Utah (47 points) hold the last playoff place in the West, one point ahead of St. Louis; Colorado are second in the Central. The YouTube version (made before those games) still says "one point from a playoff place".
+
+**United Cup, Poland v Switzerland** (Instagram about 19:30; new colour look)
+Champions Poland, without Swiatek. The United Cup starts with the rematch of the last final: Poland v Switzerland. Poland won that one 2-1, but Belinda Bencic beat Swiatek in it. This time she meets Maja Chwalinska first, then Hurkacz v Kym.
+Friday 1 January: 10:00 am in Warsaw and Zurich, 5:00 pm in Perth, 4:00 pm in Bangkok.
+Poland, or Swiss revenge?
+#unitedcup #tennis #chwalinska #bencic #tenis
+Who sends it: a Polish fan to the friend who says it cannot work without Swiatek.
