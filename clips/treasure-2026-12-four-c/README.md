@@ -16,3 +16,11 @@ Public domain or CC0, except `lux_now` (Edgar El, CC BY 3.0: maker and licence o
 
 ## Final film (28 Dec 2026, CLI)
 `final/four-untouchable.mp4` (80.5 s), `-1280.mp4` (3.53 MB), `-cover.jpg`, `CREDITS.txt`, `READBACK.md`. One 1.5 s NASA map per story (OUR ESTIMATE + coordinates, MAP-RULE.md).
+
+## Sound version 2 (#2168), 30 Dec 2026
+
+`final/four-untouchable-v2-sound.m4a`: sound only, exactly 80.53 s, the same timing as the film, -14.0 LUFS (peak -0.7 dBFS), AAC 192k.
+- Same voice; each of the 25 lines brought to the same loudness first (before: -20.5 to -25.6 LUFS, a 5 dB spread).
+- Music at mvol .13 (was .22); all effects hits at half.
+- Measured in the mix: voice -19.7 LUFS; music while he speaks -28.2 LUFS (8.5 dB under the voice); music over the whole film -25.5 LUFS (5.8 dB under).
+- Whisper read-back of the mix: every line, word for word.
