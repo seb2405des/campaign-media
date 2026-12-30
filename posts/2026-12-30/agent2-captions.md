@@ -26,3 +26,5 @@ Lakers 131, Rockets 113. Second beat third in the West. The Lakers are 25-8, thr
 Can the Lakers catch the Spurs?
 #nba #basketball #lakers #houstonrockets #lakeshow
 Who sends it: a Lakers fan to the friend who said Houston would win.
+
+**Winter Classic, version 2 (Instagram)**: after Tuesday night Utah (47 points) hold the last playoff place in the West, one point ahead of St. Louis; Colorado are second in the Central. The YouTube version (made before those games) still says "one point from a playoff place".
