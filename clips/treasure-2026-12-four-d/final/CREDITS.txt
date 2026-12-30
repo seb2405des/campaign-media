@@ -10,4 +10,4 @@ Picture credits for four-underwater.mp4 (shown small on screen while each pictur
 
 Maps: NASA Blue Marble (NASA Goddard Space Flight Center), public domain, via Wikimedia Commons, File:Whole_world_-_land_and_oceans_12000.jpg. Pins and circles are our own estimates (handover/maps).
 
-Made footage (AI PICTURE): fd_d1, fd_d3, fd_d4, Wan 2.2 on the laptop. Voice: invented narrator (VoxCPM2). Music: clip 1 track, seed 202.
+Made footage (AI PICTURE): fd_d1, fd_d3b (v2: empty tide flats, no cart; was fd_d3), fd_d4, Wan 2.2 on the laptop. Voice: invented narrator (VoxCPM2). Music: clip 1 track, seed 202.
