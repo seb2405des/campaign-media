@@ -5,3 +5,10 @@ Note: the D read-back missed the first line under the music; read alone (first 4
 
 ## v2, 30 Dec 2026 (#2104)
 four-underwater-v2.mp4: same voice and words as v1 (70.7 s, -14.0 LUFS). Changes only: opening words stand whole on the first frame (0.0 s, no pop or fade); the King John shots use fd_d3b, empty tidal flats, no cart (clip cut to its clean first 44 frames, nothing enters the frame). Checked on a frame sheet at 0, 23.5, 25.3, 27.6, 33.3, 34.4 s.
+
+## Sound version 2 (#2168), 30 Dec 2026
+
+`four-underwater-v2-sound.m4a`: sound only, exactly 70.74 s (the same length and timing as four-underwater-v2.mp4), -14.0 LUFS, peak -1.3 dBFS, AAC 192k.
+- Same voice; each of the 24 lines brought to the same loudness first (before: -20.7 to -25.7 LUFS, a 5 dB spread). Music at mvol .13 (was .22). All effects hits at half.
+- Measured in the mix: voice -19.6 LUFS; music while he speaks -28.1 LUFS (8.5 dB under the voice); music over the whole film -25.4 LUFS (6.2 dB under).
+- Whisper read-back of the mix: every line right; it adds "I'll guess" after "Divers bring most of them back." (not in the voice line; most likely Whisper hearing the music in the gap).
