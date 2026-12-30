@@ -33,5 +33,5 @@ Who sends it: a Lakers fan to the friend who said Houston would win.
 Champions Poland, without Swiatek. The United Cup starts with the rematch of the last final: Poland v Switzerland. Poland won that one 2-1, but Belinda Bencic beat Swiatek in it. This time she meets Maja Chwalinska first, then Hurkacz v Kym.
 Friday 1 January: 10:00 am in Warsaw and Zurich, 5:00 pm in Perth, 4:00 pm in Bangkok.
 Poland, or Swiss revenge?
-#unitedcup #tennis #chwalinska #bencic #tenis
+#unitedcup #igaswiatek #bencic #chwalinska #tennis
 Who sends it: a Polish fan to the friend who says it cannot work without Swiatek.
