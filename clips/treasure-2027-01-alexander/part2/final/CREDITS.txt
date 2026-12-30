@@ -1,0 +1,15 @@
+ALEXANDER THE GREAT, PART 2: THE EMPERORS WHO CAME TO SEE HIM (alexander-2.mp4, 41.6 s, -14.0 LUFS)
+
+Real pictures (labelled REAL ... on screen):
+- augustus_met: Colossal marble head of the emperor Augustus, ca. 14-30 CE, The Metropolitan Museum of Art 21.88.94, public domain (Met Open Access) | https://www.metmuseum.org/art/collection/search/251114  (first shot and cover). Note: this head has a broken nose of its own; it is not the nose of the story (Alexander's). Framed on brow and eyes.
+- coin_cle1917: Tetradrachm, head of Alexander (obverse), 297-281 BCE, Cleveland Museum of Art 1917.984, CC0 | https://www.clevelandart.org/art/1917.984
+- Map: NASA Blue Marble, public domain (city pin only, no search circle in part 2)
+
+Made footage (AI PICTURE), on the laptop, no people, no body, no readable writing:
+- al_a1b long empty glass coffin on a limestone block in a plain ancient stone chamber (Z-Image still z11, Wan 2.2 clip seed 777; the seed 4242 clip was rejected: a pale wisp crossed the doorway)
+- al_a2 heavy bronze door in torchlight (still s33; also dark for TOMORROW)
+- al_a3 gold ring with a purple stone on a purple cloak (still s44)
+
+Voice: invented male narrator (VoxCPM2, reference ref_map_1), lines A2_01-A2_08 from the order README, Whisper-picked takes.
+Music: clip 1 track, seed 202 (ACE-Step, made on the laptop).
+Sources as in the order README: Cassius Dio 51.16 (the nose, "it is said"), Strabo 17.1.8 (gold, then glass), Cassius Dio 76.13 (Severus), Herodian 4.8.9 (Caracalla, cloak and rings).
