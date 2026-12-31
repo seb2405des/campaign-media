@@ -13,3 +13,5 @@ Made footage (AI PICTURE), on the laptop, no people, no body, no readable writin
 Voice: invented male narrator (VoxCPM2, reference ref_map_1), lines A2_01-A2_08 from the order README, Whisper-picked takes.
 Music: clip 1 track, seed 202 (ACE-Step, made on the laptop).
 Sources as in the order README: Cassius Dio 51.16 (the nose, "it is said"), Strabo 17.1.8 (gold, then glass), Cassius Dio 76.13 (Severus), Herodian 4.8.9 (Caracalla, cloak and rings).
+
+VERSION 2 (31 Dec 2026, CLI, repair asked in #2179): the Caracalla cloak shot is new. The old al_a3 clip looked like modern jeans (gold double seams, pocket edges). New shot video/hd/w14_al_a3d_cloak_ring_v2_s4242_hd.mp4 (AI PICTURE): a plain heavy deep purple woollen cloth in folds, frayed edges, no seams, one gold ring. Still: Z-Image Turbo (laptop); video: Wan 2.2 I2V 14B on the rented GPU server, frames 0-68 only (later frames turned the ring into a flame), 1080x1920. Everything else, voice and words, unchanged. Files: alexander-2-v2.mp4, alexander-2-v2-1280.mp4 (2.58 MB); cover unchanged.
