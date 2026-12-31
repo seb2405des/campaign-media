@@ -11,12 +11,13 @@ video/S1b_sea_stadium_fans_take777.mp4   For Brighton v Man United. QC OK #2294.
 video/qa_stand_jumps_take4242/777   (a) a stand erupts at a goal, from behind the fans, rain in the floodlights. QC OK #2294.
    USE 4242: in 777 a shirt number "38" shows at the end (last second, right edge).
 video/qc_keeper_dive_take4242/777   (c) keeper dives, seen from behind the net, the ball flies in. Both clean; tiny unreadable boards far away.
+video/qb_boots_ball_take4242/777   (b) boot strikes the ball low on wet grass, spray flies. Boot is teal with no readable brand.
+video/qh_bangkok_bar_take4242/777   (h) Bangkok bar fans jump up, seen from behind; the screen stays a blur.
 QC #2298 on S1: background behind words only, once per film, 3 s at most.
 
 extras_not_qc/  S2 tunnel dusk, S3 ball on the spot, S4 American football in snow (one take).
                 Made BEFORE QC #2294 turned S2-S12 down as empty places. NOT QC OK: use only if QC says so.
 
 COMING (QC OK in #2294 / #2296), two takes each, in this order on the server:
- (b) boot hits the ball, spray in the floodlight   (h) Bangkok bar fans jump at a goal, from behind
  Voice B1-B4 (Thai presenter) and music M1/M2 (two takes each) are being made on the laptop now.
  E1-E4 / T1-T4 wait for Agent 1's "taken" on QC's new lines.

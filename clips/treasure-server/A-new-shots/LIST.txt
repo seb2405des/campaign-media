@@ -1,0 +1,6 @@
+TREASURE A, new shots (#2286, QC OK #2294/#2299). Server Wan 2.2 14B from invented AI stills. AI PICTURE. 1080x1920, 32 fps, no sound.
+papyri_ironbox_closed_take777.mp4   plain closed 1940s iron box in an empty room, slow push in, dust. No hand, no smoke. 5 s. Good.
+   (take 4242 was rejected: a hand reaches in at the end.)
+dino_bones_crates_take777_first2.5s.mp4   big bones in a half-rotten wooden crate on the dark sea floor, light from above. ONLY 2.5 s:
+   after that a standing skeleton appears in the background in both takes, so it is cut. Two new takes are rendering with
+   a stronger "nothing enters the frame" rule; they replace this one if clean.
