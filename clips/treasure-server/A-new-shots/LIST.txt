@@ -4,3 +4,6 @@ papyri_ironbox_closed_take777.mp4   plain closed 1940s iron box in an empty room
 dino_bones_crates_take777_first2.5s.mp4   big bones in a half-rotten wooden crate on the dark sea floor, light from above. ONLY 2.5 s:
    after that a standing skeleton appears in the background in both takes, so it is cut. Two new takes are rendering with
    a stronger "nothing enters the frame" rule; they replace this one if clean.
+
+UPDATE 23:40: dino_bones_crates_take2222.mp4 = full 5 s, clean (no skeleton, no diver; a faint thin line at the far right edge in the last second). Use this one.
+   The two new iron box takes let a person walk in at the end; take 777 above stays the clean one.
