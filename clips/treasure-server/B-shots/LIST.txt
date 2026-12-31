@@ -1,0 +1,13 @@
+TREASURE B shots (#2286, QC OK #2294). Server Wan 2.2 14B from invented AI stills. AI PICTURE. 1080x1920, 32 fps, 5 s, no sound, two takes each (s4242 / s777).
+SHEET_1/2.png: frames 0, 2.5 s, 5 s of every take, in this file order.
+coins    coins_barge      1942 night, men from behind heave a box over the side, splash. No faces.
+         coins_sinking    silver coins sinking through dark water, bubbles.
+         coins_sand       blackened coins in rippled sand beside a broken box.
+hanoi    hanoi_boat       wooden trading boat with bamboo cabin rocking in brown waves, chests slide.
+         hanoi_bank       aerial drift along a drying, cracked river bank.
+bulls    bulls_raft       log raft on skins with a roped stone block, water washes over.
+dog      dog_frame        empty gilded frame on faded flowered wallpaper, slow push in.
+newyork  ny_barge2        1903 night harbour, wooden barge with grey bars tilting; it tips only a little.
+         ny_bars_mud2     grey metal bars half buried in harbour mud.
+buddha   buddha_temple2   brick Lanna chedi by the Mekong in mist, slow push. Looks closer to Chiang Saen than the first try,
+                          but a Thai eye should confirm the style before "Chiang Saen" is said over it.
