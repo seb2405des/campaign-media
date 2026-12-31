@@ -1,0 +1,13 @@
+TREASURE C shots (#2286, QC OK #2294). Server Wan 2.2 14B from invented AI stills. AI PICTURE. 1080x1920, 32 fps, 5 s, no sound, two takes each.
+SHEET.png: frames 0 / 2.5 / 5 s of each take (left column first, file order).
+C1 silver spell   spell_tube2    a hand brushes dust off a small corroded metal amulet case in the soil.
+                  spell_house    two-storey stone house with arches, dust in late light (749).
+                  spell_sheet    thin silver sheet floating in the dark, slowly turning/uncurling; scratches unreadable.
+C2 forbidden books books_quill   candle-lit hand writing with a quill, writing unreadable.
+                  books_table    old books under a cloth, candle. Take 777: a hand comes in at the end - use 4242.
+                  books_list     a folded paper passed between gloved hands at a lantern-lit door.
+C3 angry river    river_mill     wooden mill burning by a forest river at night.
+                  river_hail     hail falling on a ripe grain field under a black-green sky.
+                  river_dam      small wooden dam breaking, brown water rushing.
+                  river_ash      volcanic ash cloud over a dark sea at dusk. WARNING: its shape looks a lot like a mushroom cloud;
+                                 judge before using.
