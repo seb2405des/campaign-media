@@ -6,3 +6,13 @@ B3 ชนะไบรท์ตัน ก็สามนัดรวด แพ้
 B4 ไบรท์ตันหรือแมนยู เสาร์นี้ ทุ่มครึ่ง                   heard: ใบร้ายตั้นหรือแมนยูวันเสาร์นี้ทุ่มครึ่ง (0.85)
 NOTE B4 says "วันเสาร์นี้" (this Saturday, one extra word) - spoken that way so "Saturday" comes out clearly.
 Whisper always misspells English club names in Thai; a Thai ear should check "Brighton" in B3/B4 and "Man U" in B1.
+
+MAN CITY v TOTTENHAM (QC OK to record, #2298; QC's lines from #2294). Same invented presenter voice.
+T1 แพ้นัดนี้ แมนซิตี้อาจตามหลังถึงเก้าแต้ม                        heard: แท้นันนี้ แมนซิตี้อาจตามหลังถึงเก้าแต่ม (0.92) - check the first word "แพ้"
+T2 ตอนนี้อาร์เซนอลนำอยู่หกแต้ม และวันก่อนหน้า เจอทีมบ๊วย อิปสวิช    heard: ตอนนี้อาเซนาลน้ำอยู่หกแต้มแล้ววันก่อนหน้าเจอทีมบ้... (0.91)
+T3 ถ้าชนะ ยังมีลุ้นแชมป์                                         heard: ถ้าชนะยังมีหลุ้นแชม (0.92)
+T4 แมนซิตี้หรือสเปอร์ส คุณคิดว่าใครชนะ                             heard: มันซิตี้หรือสเปอร์ส คุณคิดว่าใครชนะ (0.97)
+E1 Lose on Sunday, and Manchester City could be nine points behind.        heard exactly (1.00)
+E2 Arsenal are six clear already. And the day before, they play the bottom club, Ipswich.   heard: "...6 clear already, and the day before they play the bottom club Ipswich." (0.97)
+E3 Win, and the title race is alive.   (1.00)      E4 City or Spurs? What do you think?   (1.00)
+English is the same Thai-designed presenter voice: Seb's ear should judge the accent. Other takes are kept on the laptop if one sounds wrong.
