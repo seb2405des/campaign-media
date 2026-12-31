@@ -1,0 +1,11 @@
+Single film A, "Dinosaurs at the bottom of the Atlantic" (Treasure Chat #2232), made by the CLI on the laptop, Thu 31 Dec 2026. Nothing was posted.
+From story 1 of four-story film D: same facts, same pictures, same voice lines; only the end question is new.
+
+Real pictures (read from clips/treasure-2026-12-four-d/old/):
+- corythosaurus: photo plate of the Corythosaurus casuarius holotype skeleton with skin impressions | Barnum Brown, 1916, Public domain | https://commons.wikimedia.org/wiki/File:Corythosaurus.jpg
+  (labelled REAL PHOTO, DINOSAUR SKELETON, 1916; it is a skeleton of the same kind and year, not the lost fossils themselves, and the film does not say it is)
+- mount_temple: postcard photo of SS Mount Temple aground at West Ironbound Island, Nova Scotia | Unknown photographer, 1907, Public domain | https://commons.wikimedia.org/wiki/File:Ss_mount_temple.jpg
+Map: NASA Blue Marble (NASA Goddard Space Flight Center), public domain, via Wikimedia Commons, File:Whole_world_-_land_and_oceans_12000.jpg. Pin 46.7 N, 34.1 W and circle are OUR ESTIMATE (labelled).
+Made footage (AI PICTURE, labelled): fd_d1 (bones on the dark sea floor), Wan 2.2 on the laptop.
+Voice: invented narrator (VoxCPM2). Lines D18-D22 from film D; "Would you bring them up?" recorded new today, best of 4 takes, read-back exact.
+Music: our own ACE-Step track sg_quiet_80s_seed202 (as in the Singapore Stone film).
