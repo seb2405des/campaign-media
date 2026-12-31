@@ -1,0 +1,8 @@
+B1-B4 Thai, invented energetic male football presenter (VoxCPM2, voice designed from words only; not Tonce, not copied).
+Whisper large-v3-turbo read-back, best of 5-6 takes each:
+B1 แมนยูเป็นบ๊วยตอนคริสต์มาส ตอนนี้ขึ้นมาอันดับสิบห้า   heard: แม่นอยู่เป็นบ้วยตอนคริสมาสตอนนี้ขึ้นมาอันดับสิบห้า (0.93)
+B2 แต่ยังเหนือโซนตกชั้นแค่สี่แต้ม                        heard: แต่ยังเหนือโซนตกชั้นแค่ 4 แต้ม (0.93)
+B3 ชนะไบรท์ตัน ก็สามนัดรวด แพ้ ก็ยังต้องลุ้นหนีตาย       heard: ชนะไวตันก็สามนัดรวดแพ้ก็ยังต้องรุ้นหนีตาย (0.92)
+B4 ไบรท์ตันหรือแมนยู เสาร์นี้ ทุ่มครึ่ง                   heard: ใบร้ายตั้นหรือแมนยูวันเสาร์นี้ทุ่มครึ่ง (0.85)
+NOTE B4 says "วันเสาร์นี้" (this Saturday, one extra word) - spoken that way so "Saturday" comes out clearly.
+Whisper always misspells English club names in Thai; a Thai ear should check "Brighton" in B3/B4 and "Man U" in B1.
