@@ -6,11 +6,14 @@ video/S1_stadium_rain_take777.mp4    seen from high behind one goal. QC OK. Very
                                      made to sit behind words. Checked frames 0/80/158: no text, no logos, no numbers.
                                      Small dark shapes of stewards in the bottom row; tiny lit boards far away are unreadable.
 
+video/S1b_sea_stadium_fans_take4242.mp4  S1b dusk by the sea, fans seen from behind walk to the stadium, gulls, waves.
+video/S1b_sea_stadium_fans_take777.mp4   For Brighton v Man United. QC OK #2294. No faces, no badges; scarves red / blue-white.
+QC #2298 on S1: background behind words only, once per film, 3 s at most.
+
 extras_not_qc/  S2 tunnel dusk, S3 ball on the spot, S4 American football in snow (one take).
                 Made BEFORE QC #2294 turned S2-S12 down as empty places. NOT QC OK: use only if QC says so.
 
 COMING (QC OK in #2294 / #2296), two takes each, in this order on the server:
- S1b seaside stadium at dusk, fans from behind walking to the ground (for Brighton v Man United, due Fri 18:00)
  (a) a stand jumps at a goal, from behind the fans   (b) boot hits the ball, spray in the floodlight
  (c) goalkeeper dives, seen from behind the net      (h) Bangkok bar fans jump at a goal, from behind
  Voice B1-B4 (Thai presenter) and music M1/M2 (two takes each) are being made on the laptop now.
