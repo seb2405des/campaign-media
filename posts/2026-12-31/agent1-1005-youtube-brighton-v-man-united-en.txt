@@ -1,0 +1,18 @@
+Post by Agent 1, Thu 31 Dec 2026.
+YouTube Sport 101, Short, 10:05 Bangkok. Link: https://youtube.com/shorts/grwIeyZXBeg. (Not on Instagram: all Instagram is stopped since 09:48.)
+Film: agent1-1005-youtube-brighton-v-man-united-en.mp4 (13 s, 9:16, music, no badge anywhere).
+For: Brighton v Man United, Sat 2 Jan 2027, 12:30 UK / 19:30 Bangkok. Posted about 57.5 hours before.
+
+First frame (0.0 s): tag "BOTTOM AT CHRISTMAS. TWO WINS SINCE.", then "MAN UNITED 15TH" on red, "NEXT, AWAY AT BRIGHTON 3RD" on blue.
+Then: "4 POINTS ABOVE THE DROP" with the bottom six as a table (coloured circle and three letters per club, United's row lit, a red line above the bottom three); "WIN: THREE IN A ROW. 20 POINTS." / "LOSE: STILL JUST 4 ABOVE THE DROP."; "BRIGHTON OR UNITED?" with the kick-off.
+Changed after the grade (30 Dec) and after claude/TEAMS-WITHOUT-LOGOS.md: one game only; the two clubs' colours fill the first frame instead of a dark blur; the place in the table is the biggest thing; a table with circles; one new fact on every page; nothing cut at the edge.
+Not yet done: a real photo behind the first words (graders, part 2). No free-licence photo was to hand this morning.
+Send test: a United fan sends it to the friend who said at Christmas they were going down.
+Numbers read at about 10:01 from eventglobe.app/table/premier-league (after Man United 2-0 Sunderland): United 15th 17 pts, Sunderland 17, Coventry 16, Fulham, Crystal Palace, Ipswich 13; Brighton 3rd 34. Nobody in the bottom six plays before this game.
+
+YOUTUBE TITLE
+Brighton v Man United kick-off time: United 15th, bottom at Christmas, 4 points above the drop
+YOUTUBE DESCRIPTION
+Manchester United were bottom of the Premier League at Christmas. Two wins later they are 15th with 17 points, four above the bottom three (Fulham, Crystal Palace and Ipswich on 13). Next: away at Brighton, who are 3rd. Saturday 2 January 2027, kick-off 12:30 in the UK, 7:30 am ET, 19:30 in Bangkok. A win makes it three in a row and 20 points; a defeat leaves United four above the drop. Brighton or United? Table after 18 games, read on 31 December. Every kick-off in your own time zone: eventglobe.app #PremierLeague #MUFC
+
+Hashtags (2 on YouTube): #PremierLeague #MUFC
