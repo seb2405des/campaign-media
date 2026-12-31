@@ -1,0 +1,8 @@
+TREASURE D spare shots (#2286; QC #2294: OK, last in queue). Server Wan 2.2 14B from invented AI stills. AI PICTURE. 1080x1920, 32 fps, 5 s, no sound, two takes each.
+SHEET.png: left column amphorae, archive, chest; right column lidar_plane, map, storm (two takes each, frames 0/2.5/5 s).
+chest        open chest of coins on the sea floor, fish, light rays.
+storm        1600s ship in a night storm, lightning, waves.
+amphorae     rows of clay amphorae on the sea floor, light beam. WARNING: a lamp hangs visibly in the water; near the end a dark shape enters top right. Use the first 3 s at most.
+lidar_plane  small plain white plane over jungle hills at sunrise, mist.
+archive      white-gloved hands open an archive box of yellowed papers.
+map          a hand traces a line on an old map with a pen, compass on it; lines not readable as words.
