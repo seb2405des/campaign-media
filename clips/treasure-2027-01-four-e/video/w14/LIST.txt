@@ -1,0 +1,6 @@
+Wan 2.2 14B remakes (GPU server, 31 Dec 2026), 720x1280, 5 s at 16 fps, AI PICTURE. SHEET.jpg shows them in this order, left to right, 6 a row. No suffix = seed 4242, _s777 = second take. Not yet in any film: pick, then the film is re-cut.
+1  w14_fe_e1_iron_box.mp4
+2  w14_fe_e1_iron_box_s777.mp4
+3  w14_fe_e4_empty_room_1940s.mp4
+4  w14_fe_e4_empty_room_1940s_s777.mp4
+WARNING: w14_fe_e1_iron_box.mp4 (seed 4242): a hand comes in from the left (a person): use the _s777 take.

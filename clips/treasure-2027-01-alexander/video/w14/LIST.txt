@@ -1,0 +1,20 @@
+Wan 2.2 14B remakes (GPU server, 31 Dec 2026), 720x1280, 5 s at 16 fps, AI PICTURE. SHEET.jpg shows them in this order, left to right, 6 a row. No suffix = seed 4242, _s777 = second take. Not yet in any film: pick, then the film is re-cut.
+1  w14_al_a1b_glass_coffin.mp4
+2  w14_al_a1b_glass_coffin_s777.mp4
+3  w14_al_a2_bronze_door.mp4
+4  w14_al_a2_bronze_door_s777.mp4
+5  w14_al_b1c_sea_retreat.mp4
+6  w14_al_b1c_sea_retreat_s777.mp4
+7  w14_al_b2b_empty_street.mp4
+8  w14_al_b2b_empty_street_s777.mp4
+9  w14_al_c1b_building_pit.mp4
+10  w14_al_c1b_building_pit_s777.mp4
+11  w14_al_c2_deep_shaft.mp4
+12  w14_al_c2_deep_shaft_s777.mp4
+13  w14_al_d1_city_park.mp4
+14  w14_al_d1_city_park_s777.mp4
+15  w14_al_d2_foundation_pit.mp4
+16  w14_al_d2_foundation_pit_s777.mp4
+17  w14_al_d3_pit_layers.mp4
+18  w14_al_d3_pit_layers_s777.mp4
+WARNING: 1 and 2 (glass coffin): the light shaft from the roof turns into falling water in both takes; keep the old coffin shot or use only the first second.

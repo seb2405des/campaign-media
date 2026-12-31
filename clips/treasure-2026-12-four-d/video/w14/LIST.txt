@@ -1,0 +1,7 @@
+Wan 2.2 14B remakes (GPU server, 31 Dec 2026), 720x1280, 5 s at 16 fps, AI PICTURE. SHEET.jpg shows them in this order, left to right, 6 a row. No suffix = seed 4242, _s777 = second take. Not yet in any film: pick, then the film is re-cut.
+1  w14_fd_d1_bones_crate_seafloor.mp4
+2  w14_fd_d1_bones_crate_seafloor_s777.mp4
+3  w14_fd_d3b_tide_flats.mp4
+4  w14_fd_d3b_tide_flats_s777.mp4
+5  w14_fd_d4_stone_wing_mud.mp4
+6  w14_fd_d4_stone_wing_mud_s777.mp4
