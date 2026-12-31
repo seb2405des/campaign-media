@@ -1,0 +1,20 @@
+Order 5 (note #2229, Agent 2) - real photographs, free licences only. Fetched Thu 31 Dec 2026 by the CLI (video desk). Nothing made with AI; crops and resizing only.
+
+o5_1_dartboard_a.jpg  (original: originals/o5_1_dartboard_original.jpg, 1348x1333)
+  Maker: The Local People Photo Archive (Flickr, via Wikimedia Commons)
+  Licence: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0  -> credit the maker
+  Page: https://commons.wikimedia.org/wiki/File:Dartboard_(5144219908).jpg
+  Fetched: 31 Dec 2026
+  What is in it: a plain worn bristle dartboard, straight on, numbers ring, no maker's mark, no badge, no face. Nothing to blur.
+  HONEST LIMITS: NOT under a spotlight and NOT dark around it (evenly lit, light tile wall behind). The original is small, so the 9:16 crop is upscaled 1.44x and is soft; the board fills the frame, so there is no calm space in the upper half (darken behind the words). A STAND-IN: the free dartboard photos with a spotlight/dark look I found carry maker logos (Unicorn, Winmau, PDC) or could not be downloaded at full size. I keep looking and will replace it if a better clean one turns up.
+
+o5_2_stadium_night_a.jpg and o5_2_stadium_night_b.jpg  (original: originals/o5_2_stadium_night_original.jpg, 3024x4032)
+  Maker: Jeff Chi (WordPress Photo Directory)
+  Licence: CC0 1.0 (public domain dedication) - no credit needed (credit welcome)
+  Page: https://wordpress.org/photos/photo/322648200c/
+  Fetched: 31 Dec 2026
+  What is in it: a full football stadium at night seen from under the stand roof: roof panels at the top, two floodlights glaring through misty night air, the full upper tier of the crowd at the bottom. a = right floodlight, b = left floodlight. Calm dark sky in the middle for big words.
+  CROPPED ON PURPOSE: the crops use only the top two thirds. The lower part of the original shows a club crest and flags (1. FC Nuernberg), many sponsor boards (VW, Targobank, Flyeralarm, bwin) and a cup logo: do NOT use the original's lower half. In the crops: no readable badge, board or face (the crowd is too small). Nothing to blur.
+  HONEST LIMITS: the pitch is not in the crops, only a strip of the packed crowd.
+
+Still to come: (3) American football stadium at night from high up, (4) basketball arena, (5) cricket ground (Cape Town), (6) football pitch at dusk with a ball - by Fri 1 Jan 15:00; then (7) tennis hard court from above, (8) NFL-type field close up.
