@@ -1,0 +1,275 @@
+{
+ "len": 17.5,
+ "label": "AI picture",
+ "music": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/music/m3_lions_18s_seed202.wav",
+ "music_end": 17.85,
+ "music_in": 0.0,
+ "music_tail": 0.3,
+ "music_db": -15,
+ "voice": [
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/L1.wav",
+   0.05
+  ],
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/L2.wav",
+   2.9
+  ],
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/L3.wav",
+   7.2
+  ],
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/L4.wav",
+   9.6
+  ],
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/L5.wav",
+   13.8
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 2.8,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P1_blue_hat_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 0,
+     "b": 2.8,
+     "y": 300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "LIONS:",
+        "#4fa3e0"
+       ]
+      ],
+      [
+       [
+        "12 WINS",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 0,
+     "b": 2.8,
+     "y": 760,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "STILL ONLY",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "SECOND?",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 2.8,
+   "t1": 5.35,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P2_snap_take4242.mp4",
+   "from": 0,
+   "crop": [
+    1.5,
+    0.5,
+    1.0
+   ],
+   "texts": [
+    {
+     "a": 2.8,
+     "b": 5.35,
+     "y": 1250,
+     "size": 200,
+     "lines": [
+      [
+       [
+        "12-3",
+        "#4fa3e0"
+       ]
+      ],
+      [
+       [
+        "v 12-3",
+        "#ff8a2a"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 5.35,
+   "t1": 7.1,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P2_snap_take777.mp4",
+   "from": 0.3,
+   "crop": [
+    1.5,
+    0.5,
+    1.0
+   ],
+   "texts": [
+    {
+     "a": 5.35,
+     "b": 7.1,
+     "y": 1300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "WINNER TAKES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "THE NORTH",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7.1,
+   "t1": 9.5,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P3_snow_coach_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 7.1,
+     "b": 9.5,
+     "y": 300,
+     "size": 160,
+     "lines": [
+      [
+       [
+        "LOSER =",
+        "#ff3b3b"
+       ]
+      ],
+      [
+       [
+        "ON THE ROAD",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 9.5,
+   "t1": 13.7,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P4_thanksgiving_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 9.5,
+     "b": 13.7,
+     "y": 250,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "THANKSGIVING",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 12.55,
+     "b": 13.7,
+     "y": 420,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "BEARS ",
+        "#ff8a2a"
+       ],
+       [
+        "39-35",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 13.7,
+   "t1": 17.5,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P5_snow_stand_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 13.7,
+     "b": 17.5,
+     "y": 300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "REVENGE",
+        "#4fa3e0"
+       ]
+      ],
+      [
+       [
+        "OR REPEAT?",
+        "#ff8a2a"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 15.0,
+     "b": 17.5,
+     "y": 700,
+     "size": 62,
+     "semi": true,
+     "box": "#000000c8",
+     "lines": [
+      [
+       [
+        "SUN 4:25 PM NEW YORK · 3:25 PM CHICAGO",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 16.0,
+     "b": 17.5,
+     "y": 840,
+     "size": 56,
+     "semi": true,
+     "box": "#000000c8",
+     "lines": [
+      [
+       [
+        "eventglobe.app",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

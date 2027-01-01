@@ -1,0 +1,27 @@
+LIONS AT BEARS, English, v1 (QC #2338 film 3). 17.5 s, 1080x1920, 30 fps, -14.2 LUFS, peak -1.7 dB, left = right. YouTube Sport 101.
+VOICE (start s, same invented presenter L1-L5): 0.05 L1 | 2.90 L2 (both lines, "Lions at Bears, both 12 and 3. The winner takes the NFC North.") | 7.20 L3 | 9.60 L4 | 13.80 L5.
+SHOTS: 0-2.8 P1 blue hat 4242 | 2.8-5.35 P2 snap 4242, lower half only (crop 1.5 from the bottom: no jersey numbers, the ball and the line) | 5.35-7.1 P2 snap 777 from 0.3 s, same crop, cut on "The winner" | 7.1-9.5 P3 players to the snowy coach at night | 9.5-13.7 P4 Thanksgiving family leaping at the TV | 13.7-17.5 P5 blue and orange fans in a snowy stand.
+SCREEN: LIONS: 12 WINS / STILL ONLY SECOND? (SECOND red) | 12-3 v 12-3 (on the grass, under the helmets) | WINNER TAKES THE NORTH | LOSER = ON THE ROAD | THANKSGIVING, then BEARS 39-35 on "39-35" | REVENGE OR REPEAT?, from 15.0 s SUN 4:25 PM NEW YORK · 3:25 PM CHICAGO, from 16.0 s eventglobe.app.
+MUSIC: m3_lions_18s_seed202 (the strongest of the three takes, sound to its last hit at 17.8 s), 15 dB under, its last hit in the last half second.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo):
+LEFT CHANNEL ALONE:
+[0, 2.88] 12 wins, and the Lions might still finish second.
+[2.88, 5.28] Lions at Bears, both 12 and 3.
+[5.28, 7.48] The winner takes the NFC North.
+[7.48, 9.56] The loser starts the playoffs on the road.
+[9.56, 13.8] And on Thanksgiving in Detroit, the Bears already won 39-35.
+[13.8, 17.4] So Lions revenge, or Bears again?
+RIGHT CHANNEL ALONE:
+[0, 2.88] 12 wins, and the Lions might still finish second.
+[2.88, 5.28] Lions at Bears, both 12 and 3.
+[5.28, 7.48] The winner takes the NFC North.
+[7.48, 9.56] The loser starts the playoffs on the road.
+[9.56, 13.8] And on Thanksgiving in Detroit, the Bears already won 39-35.
+[13.8, 17.4] So Lions revenge, or Bears again?
+BOTH TOGETHER:
+[0, 2.88] 12 wins, and the Lions might still finish second.
+[2.88, 5.28] Lions at Bears, both 12 and 3.
+[5.28, 7.48] The winner takes the NFC North.
+[7.48, 9.56] The loser starts the playoffs on the road.
+[9.56, 13.8] And on Thanksgiving in Detroit, the Bears already won 39-35.
+[13.8, 17.4] So Lions revenge, or Bears again?
