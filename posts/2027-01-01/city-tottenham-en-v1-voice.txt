@@ -1,0 +1,7 @@
+MAN CITY v TOTTENHAM, English, v1 (QC plan #2327). 13.6 s, 1080x1920, 30 fps, -14.6 LUFS. Voice E1-E4, music M2_tense_A ending on its last hit.
+0.05  E1 Lose on Sunday, and Manchester City could be nine points behind.
+3.65  E2 Arsenal are six clear already. And the day before, they play the bottom club, Ipswich.
+8.05  E3 Win, and the title race is alive.
+10.6  E4 City or Spurs? What do you think?
+Shots: keeper 777 @1.95 then boots 777 @0.5; S1 4242 darker 2.5 s + table (1 Arsenal 41, 2 Man City 35, 3 Brighton 34) with "ARSENAL +6"; keeper 4242 @2.25; stand jumps 4242 0-2.5 and 2.5-4.9 (last 0.5 s held).
+NOTE: a small shirt number "13" can be seen on one fan at the bottom of the stand shot from about 10 s.
