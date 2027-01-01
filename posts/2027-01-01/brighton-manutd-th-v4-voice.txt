@@ -1,0 +1,28 @@
+BRIGHTON v MAN UNITED, Thai, v4 (QC #2353 MODIFY of v3). 17.3 s, 1080x1920, 30 fps, -14.4 LUFS, peak -1.8 dB, left = right.
+WHAT CHANGED FROM v3: (1) first screen 0.0-3.1 s (and the cover): the three lines are smaller at the top and spaced so there is clear air between them, ตกชั้น stays biggest, nothing touches the label or his head. (2) H: 0.3 s longer (11.05-12.3 s), zoomed so his head sits lower; ชนะเยือน / 0 moved up and to the right over the window, clear of his hair. G5 and G6 start 0.3 s later. (3) End: the music's last hit is 6 dB lower (from 16.4 s), and the last line G6 is trimmed just after "ว่าไง".
+ABOUT "แย่": Whisper still writes "แย่" after G6 when it reads the WHOLE film. Read on its own, the last 3.3 s of the same file read back clean ("...รอดหรือร่วงเด็กผีว่าไง", nothing after), and the same with the music removed. So it is Whisper making up a word at the end of the clip, not a sound in the film. A Thai ear can confirm.
+VOICE (start s): 0.05 G1 | 3.20 G2 | 6.20 G3 (music in) | 8.60 G4 | 12.30 G5 | 15.20 G6 — lines as in v3, all at 1.1x.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo); E = the last 3.3 s alone:
+LEFT CHANNEL ALONE:
+[0, 3.16] แมนอยู่บ้อยตอนคริสมัส ครั้งล่าสุด ตกชั้น
+[3.16, 6.16] นั่นคือ ปี 1936 แล้วปีนี้ บ้อยอีก
+[6.16, 8.56] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.56, 11.54] รู้ไหม ซีสันนี้ไปเยือนในหรือ 9 นัด ชนะกี่นัด 0
+[12.3, 14.34] เสาร์นี้ ทุ่มครึ่งไปเยือน ไปไล้ตั้น
+[14.34, 17.16] อันดับ 3 รอดหรือร่วงเด็กผีว่าไง แย่
+RIGHT CHANNEL ALONE:
+[0, 3.16] แมนอยู่บ้อยตอนคริสมัส ครั้งล่าสุดตกชั้น
+[3.16, 6.16] นั่นคือ ปี 1936 แล้วปีนี้ บ้อยอีก
+[6.16, 8.56] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.56, 11.6] รู้ไหม ซีสันนี้ไปเยือนในหลี 9 นัด ชนะกี่นัด 0
+[12.28, 14.4] เสาร์นี้ ทุ่มครึ่งไปเยือน ไปไล้ตั้น
+[14.4, 17.16] อันดับ 3 รอดหรือร่วงเด็กผีว่าไง แย่
+BOTH TOGETHER:
+[0, 3.16] แมนอยู่บ้อยตอนคริสสมาส ครั้งล่าสุด ตกชั้น
+[3.16, 6.16] นั่นคือ ปี 1936 แล้วปีนี้ บ้อยอีก
+[6.16, 8.56] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.56, 11.54] รู้ไหม ซีสันนี้ไปเยือนในหลี 9 นัด ชนะกี่นัด 0
+[12.3, 14.34] เสาร์นี้ ทุ่มครึ่งไปเยือน ไปไล้ตั้น
+[14.34, 17.16] อันดับ 3 รอดหรือร่วงเด็กผีว่าไง แย่
+LAST 3.3 s ALONE (from 14.0 s):
+[0, 3.2] ได้ตั้น อันดับ 3 รอดหรือร่วงเด็กผีว่าไง
