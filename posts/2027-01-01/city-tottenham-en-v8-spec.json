@@ -1,0 +1,434 @@
+{
+ "len": 16.6,
+ "label": "AI picture",
+ "music": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/music/M2_tense_A.wav",
+ "music_end": 13.47,
+ "music_in": 0.0,
+ "music_tail": -0.25,
+ "music_db": -15,
+ "rain": [
+  0,
+  2.8
+ ],
+ "rain_db": -10,
+ "voice": [
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/H1.wav",
+   0.05
+  ],
+  [
+   "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/voice/H2.wav",
+   2.2
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/line21_seed11.wav",
+   3.65
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/line22_split.wav",
+   6.1
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/line23_seed11.wav",
+   8.25
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/line24_seed11.wav",
+   10.75
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/line27_seed44.wav",
+   13.95
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/h/voice/takes/hit40.wav",
+   7.276
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 2.1,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/video/qcD_skyblue_fan_take4242.mp4",
+   "from": 1.0,
+   "crop": [
+    1.18,
+    0.5,
+    0.0
+   ],
+   "texts": [
+    {
+     "a": 0,
+     "b": 2.1,
+     "y": 300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "CITY ",
+        "#ffffff"
+       ],
+       [
+        "CAN'T",
+        "#ff3b3b"
+       ],
+       [
+        " BEAT",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "SPURS AT HOME",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 2.1,
+   "t1": 3.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_q1_hands_face_s777_00001_.mp4",
+   "from": 2.9,
+   "texts": [
+    {
+     "a": 2.1,
+     "b": 3.6,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "LAST BEAT THEM HERE",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "JAN 2023",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 3.6,
+   "t1": 6.0,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r1_city_rain_s4242_00001_.mp4",
+   "from": 0.3,
+   "texts": [
+    {
+     "a": 3.6,
+     "b": 6.0,
+     "y": 200,
+     "size": 300,
+     "lines": [
+      [
+       [
+        "52",
+        "#6cc5f0"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 3.6,
+     "b": 6.0,
+     "y": 520,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "HOME GAMES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "UNBEATEN",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ],
+   "crop": [
+    1.2,
+    0.85,
+    0.15
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.2,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/video/qcK_away_white_take777.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 6.0,
+     "b": 7.286,
+     "y": 300,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "THEN SPURS CAME",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.286,
+     "b": 8.2,
+     "y": 250,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "SPURS WON, NOV 2024",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.286,
+     "b": 7.436,
+     "y": 380,
+     "size": 420,
+     "lines": [
+      [
+       [
+        "4-0",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.436,
+     "b": 8.2,
+     "y": 390,
+     "size": 300,
+     "lines": [
+      [
+       [
+        "4-0",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ],
+   "crop": [
+    1.3,
+    0.0,
+    0.3
+   ]
+  },
+  {
+   "t0": 8.2,
+   "t1": 10.7,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/video/qcL_leave_early_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 8.2,
+     "b": 10.7,
+     "y": 1050,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "SPURS WON, AUG 2025",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 8.2,
+     "b": 10.7,
+     "y": 1180,
+     "size": 280,
+     "lines": [
+      [
+       [
+        "2-0",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 10.7,
+   "t1": 13.9,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/video/qcM_london_pub_take4242.mp4",
+   "from": 0,
+   "tables": [
+    {
+     "a": 10.7,
+     "b": 13.9,
+     "y": 300,
+     "size": 72,
+     "rows": [
+      {
+       "pos": "1",
+       "team": "Arsenal",
+       "pts": "41"
+      },
+      {
+       "pos": "2",
+       "team": "Man City",
+       "pts": "35",
+       "hi": "#2f6f9f"
+      }
+     ],
+     "lift": 14
+    }
+   ],
+   "texts": [
+    {
+     "a": 10.7,
+     "b": 11.6,
+     "y": 720,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "6 POINTS BEHIND",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 11.6,
+     "b": 13.9,
+     "y": 720,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "9 POINTS BEHIND",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 11.6,
+     "b": 13.9,
+     "y": 880,
+     "size": 70,
+     "lines": [
+      [
+       [
+        "if Arsenal win Sat + City lose Sun",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ],
+   "bright": 0.12
+  },
+  {
+   "t0": 13.9,
+   "t1": 16.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_q1_peek777_pingpong.mp4",
+   "from": 0.0,
+   "texts": [
+    {
+     "a": 13.9,
+     "b": 16.6,
+     "y": 250,
+     "size": 140,
+     "lines": [
+      [
+       [
+        "CITY WIN",
+        "#6cc5f0"
+       ]
+      ],
+      [
+       [
+        "OR ",
+        "#ffffff"
+       ],
+       [
+        "SPURS",
+        "#ffffff"
+       ],
+       [
+        " AGAIN?",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.9,
+     "b": 16.6,
+     "y": 1180,
+     "size": 80,
+     "lines": [
+      [
+       [
+        "MAN CITY v TOTTENHAM",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.9,
+     "b": 16.6,
+     "y": 1290,
+     "size": 64,
+     "semi": true,
+     "box": "#000000c8",
+     "lines": [
+      [
+       [
+        "SUN 4:30 PM UK · 11:30 AM NEW YORK",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 15.1,
+     "b": 16.6,
+     "y": 1420,
+     "size": 56,
+     "semi": true,
+     "box": "#000000c8",
+     "lines": [
+      [
+       [
+        "eventglobe.app",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "music_gaps": [
+  [
+   7.029999999999999,
+   7.286
+  ]
+ ]
+}
