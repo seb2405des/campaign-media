@@ -1,0 +1,19 @@
+MAN CITY v TOTTENHAM, English, v3 (QC #2338 plan). 16.0 s, 1080x1920, 30 fps, -14.3 LUFS, peak -1.7 dB, left = right.
+WHAT CHANGED FROM v2: new lines H1-H5 (same invented presenter, asked to be conversational, not a trailer); a different shot for each beat; the three scores each on their own shot (E 777 net, K 777 away fans, L City fans leaving), one at a time; "LAST HOME WIN v SPURS:" so it cannot be read as no home win at all; the most important line (F4) now over the London pub leaping up, with the table and the gap counting +6, +7, +8, +9 on "nine"; qa_stand_jumps not used at all; D from 1.0 s (no loose hand) and zoomed so the scarf crest is out of frame; no frozen frames.
+VOICE (start s): 0.05 H1 Man City can't beat Tottenham at home. | 2.20 H2 Not since January 2023. | 5.00 H3 Three-three. Then Spurs win four-nil. Then they come back, and win again. | 9.00 H4 Lose again on Sunday, and Arsenal could be nine points clear. Nine. | 12.55 H5 So, does it end on Sunday? City or Spurs?
+SHOTS: 0-2.0 D 4242 from 1.0 s | 2.0-4.95 K 4242 | 4.95-5.73 E 777 from 1.2 s (on "Three-three") | 5.73-7.19 K 777 from 0.5 s (cut on "Then Spurs win") | 7.19-8.9 L 4242 (cut on "Then they come back") | 8.9-12.45 M 4242, a little darker | 12.45-16.0 N 4242.
+SCREEN: CITY CAN'T (red) BEAT / SPURS AT HOME | LAST HOME WIN / v SPURS: then JAN 2023 | 2023: 3-3 | 2024: / SPURS WON 4-0 | 2025: / SPURS WON / 2-0 (on the empty seats, left, clear of heads) | table 1 Arsenal 41, 2 Man City 35, GAP +6 counting to +9 on "nine", under it on a dark strip: if Arsenal win on Saturday | CITY OR SPURS?, then one line SUN 4:30 PM UK · 11:30 AM NEW YORK, last 1.5 s eventglobe.app.
+SOUND: rain 0-2.8 s, M2_tense_A (from 2.8 s, the track has 13.5 s of sound), at least 14 dB under and ducked, its last hit in the last half second.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo). "Three-three" now reads back as "3-3".
+LEFT CHANNEL ALONE:
+[0, 6.84] Man City can't beat Tottenham at home, not since January 2023, 3-3, then Spurs win 4-0,
+[7.08, 12.22] then they come back and win again, lose again on Sunday, and Arsenal could be 9 points clear, 9.
+[12.48, 15.04] So, does it end on Sunday, City or Spurs?
+RIGHT CHANNEL ALONE:
+[0, 6.82] Man City can't beat Tottenham at home, not since January 2023, 3-3, then Spurs win 4-0,
+[7.08, 12.22] then they come back and win again, lose again on Sunday, and Arsenal could be 9 points clear, 9.
+[12.46, 15.06] So, does it end on Sunday, City or Spurs?
+BOTH TOGETHER:
+[0, 6.84] Man City can't beat Tottenham at home, not since January 2023, 3-3, then Spurs win 4-0,
+[7.08, 12.22] then they come back and win again, lose again on Sunday, and Arsenal could be 9 points clear, 9.
+[12.46, 15.04] So, does it end on Sunday, City or Spurs?
