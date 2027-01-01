@@ -1,0 +1,12 @@
+LA VANILLE ENGLISH v3, the riddle (#2484). 19.2 s = 8 bars of the same house track (100 bpm, bar 2.4 s), -14.1 LUFS, peaks -1.3 dB.
+WHY 8 BARS, NOT 7: the seven ordered lines are about 17 s of speech; 16.8 s cannot hold them without rushing. Bars 6 and 7 carry line 6.
+bar 1 0.0-2.4  AI LV-D: gloved hand lifts the silver dome at the window over the river city, white flash at 2.15-2.4, nothing seen under it | "Stayed at a five-star hotel in Bangkok?" | STAYED AT A 5-STAR / HOTEL IN BANGKOK? whole at 0.0, "AI picture"
+bar 2 2.4-4.8  out of the flash into the round real mango ball, very close, their own film; the tub label is soft and under the words | "You may have eaten this." | YOU MAY HAVE / EATEN THIS
+bar 3 4.8-7.2  AI LV-P: the blind goes up, sunrise floods the seat and empty table | "Or on a plane. And nobody told you who made it." (1.1x) | OR ON A PLANE, "AI picture"
+bar 4 7.2-9.6  REAL scoop through vanilla, very close (their public Facebook reel, lid and label out of frame) | "For years, you couldn't buy it." | YOU COULDN'T / BUY IT on the words
+bar 5 9.6-12.0 pink is never empty: the white tub is already falling, lands on the half beat (music stops 9.6-9.9) | "Now you can. La Vanille." | LA VANILLE big, on the name
+bar 6 12.0-14.4 four tubs, one per beat, scoop on its tub: vanilla, chocolate, mango, pistachio | "Thirteen flavours. Bangkok..." | 13 FLAVOURS, then BANGKOK on the word
+bar 7 14.4-16.8 REAL shop front with customers from behind (Facebook), then REAL chocolate pouring from their machine | "...Phuket, or on Grab." | PHUKET, GRAB, each on its word
+bar 8 16.8-19.2 the real mango scoop, full, bright, with its label | "Who ate it at the hotel with you? Send them this." | WHO ATE IT / WITH YOU?, @lavanille.icecream and the AI credit above the lowest fifth
+No name, logo or label before bar 5. Words: Segoe UI Black, white with a soft dark edge, no grey boxes. Not used: the brand-film bite (face, Leo decides), the Facebook bite clip (face partly seen).
+READ-BACK both channels: "Stayed at a five-star hotel in Bangkok? / You may have eaten this. / Or on a plane. / And nobody told you who made it. / For years, you couldn't buy it. / Now you can. / La Vanille, 13 flavors. / Bangkok, Phuket, or on Grab. / Who ate it at the hotel with you? / Send them this."
