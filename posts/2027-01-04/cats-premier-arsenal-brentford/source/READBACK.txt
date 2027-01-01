@@ -1,0 +1,16 @@
+ 1 1.00 ('bf_emma', 1.15, 1.26) said: Brentford have brought bees to a cat fight. | heard: Brentford have brought bees to a catfight.
+ 2 0.75 ('bm_george', 1.25, 0.8) said: Bins. Any last words? | heard: Inns any last words.
+ 3 1.00 ('bm_fable', 1.3, 1.3) said: Yeah. We held you one-one last month. | heard: Yeah, we held you one one last month.
+ 4 1.00 ('bf_emma', 1.15, 1.34) said: People hold me too. Then they bleed. | heard: People hold me too, then they bleed.
+ 5 0.83 ('bm_george', 1.15, 0.74) said: Smugsy. Describe Brentford, in one word. | heard: Smugsy described Brentford in one word.
+ 6 1.00 ('bf_emma', 1.15, 1.3) said: Lunch. | heard: Lunch.
+ 7 1.00 ('bm_george', 1.15, 0.8) said: Bins. Arsenal. One word. | heard: Bins arsenal one word
+ 8 1.00 ('bm_fable', 1.3, 1.3) said: Gunners. Who lost a shootout. | heard: Gunners who lost a shoot out.
+ 9 1.00 ('bm_george', 1.15, 0.74) said: That's five. | heard: That's five
+10 1.00 ('bf_emma', 1.15, 1.34) said: Champions League final, darling. You watched from a bin. | heard: Champions League final darling, you watched from a bin.
+11 0.75 ('bm_fable', 1.1, 1.3) said: This bin won four-nil at Manchester United! | heard: This thin one 4-0 at Manchester United.
+12 1.00 ('bm_george', 1.25, 0.8) said: Why will you win Tuesday? | heard: Why will you win Tuesday?
+13 0.90 ('bf_emma', 1.05, 1.34) said: Six visits to the Emirates. No wins. Even mice learn. | heard: 6 visits to the Emirates, no wins even mice learn.
+14 1.00 ('bm_fable', 1.3, 1.3) said: Took me seven tries to kill your sofa. Tuesday? Number seven! | heard: took me seven tries to kill your sofa, Tuesday number seven
+15 1.00 ('bm_george', 1.25, 0.74) said: Champions? Or insects? | heard: champions or insects
+LENGTH 34.9s  whole film heard: Brentford have brought bees to a catfight. Bins any last words? Yes, we held you one one last month. People hold me too, then they bleed. Smudgy, described Brentford in one word. Lunch. Bins Arsenal, one word. Gunners who lost a shootout. That's five. Champions League final darling, you watched from a bin. This bin won four-nil at Manchester United. Why will you win Tuesday? Six visits to the Emmerates, no wins, even mice learn. We seven tries to kill you.
