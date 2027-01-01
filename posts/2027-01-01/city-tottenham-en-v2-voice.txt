@@ -1,0 +1,30 @@
+MAN CITY v TOTTENHAM, English, v2 (QC #2333 plan). 16.0 s, 1080x1920, 30 fps, -15.1 LUFS, peak -1.9 dB.
+WHAT CHANGED FROM v1: new story and lines F1-F5 (same invented presenter, English), new shots D (sky-blue scarf fan, hands on head) and E (ball into the net, seen from behind the goal); stereo voice fault fixed; no table; no frozen frames; Tottenham named in the first line.
+VOICE (start s, line):
+0.05  F1 Tottenham are Manchester City's nightmare.
+2.95  F2 City haven't beaten them at home for almost four years.
+6.20  F3 Three-all. Then four-nil to Spurs. Then two-nil to Spurs.
+9.80  F4 Lose again on Sunday, and Arsenal could be nine points clear.
+12.75 F5 So, does it end on Sunday? City or Spurs?
+SHOTS: 0-2.8 D take4242 | 2.8-6.15 D take777 from 1.6 s | 6.15 E take4242 from 1.2 s, hard cut on "four-nil" at 6.99 to E take777 from 1.5 s, hard cut on "two-nil" at 8.17 to E take4242 mirrored from 2.1 s; each score pops in on its word and stays | 9.7-12.6 S1 take4242 darker, slow push in | 12.6-16.0 stand jumps take4242 0-3.4 s, zoomed 1.3x keeping the top-left (the shirt number "13" is out of frame).
+Both D takes had a small crest on the scarf end at the bottom of the frame; zoomed 1.18x keeping the top, so it is out of frame.
+SOUND: rain under F1-F2 (0-3.4 s, made here); M2_tense_A from 2.8 s, at least 14 dB under the voice, ducked, last hit in the last half second.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo). NOTE: Whisper writes "Three-all" as "3-0" (the voice file alone read back as "3 all"); on screen it says 3-3. Seb's ear should judge it.
+LEFT CHANNEL ALONE:
+[0, 3.0] Tottenham are Manchester City's Nightmare.
+[3.0, 6.0] City haven't beaten them at home for almost 4 years.
+[6.0, 10.0] 3-0, then 4-0 to Spurs, then 2-0 to Spurs.
+[10.0, 13.0] Lose again on Sunday and Arsenal could be 9 points clear.
+[13.0, 15.96] So, does it end on Sunday? City or Spurs?
+RIGHT CHANNEL ALONE:
+[0, 3.0] Tottenham are Manchester City's Nightmare.
+[3.0, 6.2] City haven't beaten them at home for almost 4 years.
+[6.2, 9.8] 3-0, then 4-0 to Spurs, then 2-0 to Spurs.
+[9.8, 12.8] Lose again on Sunday and Arsenal could be 9 points clear.
+[12.8, 15.96] So, does it end on Sunday? City or Spurs?
+BOTH TOGETHER:
+[0, 3.0] Tottenham are Manchester City's Nightmare.
+[3.0, 6.2] City haven't beaten them at home for almost 4 years.
+[6.2, 9.8] 3-0, then 4-0 to Spurs, then 2-0 to Spurs.
+[9.8, 12.8] Lose again on Sunday and Arsenal could be 9 points clear.
+[12.8, 15.96] So, does it end on Sunday? City or Spurs?
