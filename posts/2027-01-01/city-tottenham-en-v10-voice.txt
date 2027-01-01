@@ -1,0 +1,7 @@
+MAN CITY v TOTTENHAM, ENGLISH v10 (#2482 point 2). 15.5 s, -14.2 LUFS, peaks -1.9 dB, left = right. Laptop only, no new shot.
+(a) PUB 10.0-12.8 (2.8 s, was 3.6): new take "Lose again, and Arsenal could be nine points clear." (h29 s11, word for word); Arsenal's 41 jumps to 44 on "Arsenal", then big COULD BE / 9 BEHIND on "could"; no "if" box. (2.8 not 2.6: "Spurs again" has to finish before "Lose again" starts; the two overlapped at 2.6.)
+(b) 7.95 s: 9 MONTHS LATER at once with "Nine months later" (line 23 starts 0.3 s earlier, on the cut to the stairs), then the hit with SPURS WON, AUG 2025 / 2-0 on "two-nil".
+(c) the patches are now filled from the cloth and sky around them (delogo), not blurred: the crest on the coat at 0.0, the scarf letters 6.0-7.7, the white dot in the sky 2.1-3.6 (gone).
+(d) 52 smaller, HOME GAMES / UNBEATEN higher and smaller, off the heads.
+Everything else as v9.
+READ-BACK (left and right): "Man City can't beat Tottenham at home. / Not since January 2023. / They went 52 home games unbeaten. / Then Spurs came. / 4-0. / 9 months later, 2-0. / Spurs again. / Lose again and Arsenal could be 9 points clear. / City or Spurs, what's your score?"
