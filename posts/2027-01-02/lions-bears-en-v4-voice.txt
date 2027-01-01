@@ -1,0 +1,9 @@
+LIONS v BEARS, ENGLISH v4 (#2422, new story). 15.9 s, -14.3 LUFS, left = right.
+0-2.9 R4 tunnel, seen from behind: he drops the blue coat, pulls on the navy coat with the orange collar | l21 s11 "He built the Lions offense. Now he coaches the Bears." | HE BUILT THE / LIONS' OFFENSE, at 1.5 s NOW HE COACHES / THE BEARS
+2.9-6.05 R6 the family in sky-blue sweaters dancing, turkey | l22 s22 "Thanksgiving. Detroit lead by eleven, eight minutes left." | DETROIT +11 / 8 MINUTES LEFT
+6.05-8.45 R7 the catch: hands come up from the turf, the ball drops into them (the take played backwards, it was a drop forwards) | l23 s22 "Three seconds left. One catch. Bears win." | 3 SECONDS / LEFT, then on the catch BEARS 39-35; the music stops at "catch" (7.3) and is silent to the next cut
+8.45-11.0 R5 take 4242, nose to nose in the snow | l24 s55 "Now both are twelve and three. One takes the North." | 12-3 v 12-3 / ONE TAKES / THE NORTH
+11.0-13.0 P3 the bus | NO VOICE (see below) | LOSER STARTS / PLAYOFFS / ON THE ROAD
+13.0-15.9 R5 take 777, both fans turn and look into the camera | L5 "So, Lions revenge or Bears again?" | REVENGE / OR REPEAT?, the time line at once, eventglobe.app from 14.4 (last 1.5 s)
+L2 LEFT OUT ON PURPOSE: the stock L2 says "Lions at Bears, both 12 and 3, the winner takes the NFC North." It repeats l24 two seconds later and says something other than the card; with it the film was 18 s. Without it 15.9 s, the bus card stands on the music. If you want a voice there, write the line and it is one take.
+READ-BACK (left and right): "He built the Lions offense, now he coaches the Bears. / Thanksgiving, Detroit lead by 11, eight minutes left. / Three seconds left, one catch, Bears win. / Now both are 12 and 3, one takes the North. / So, Lions revenge or Bears again?"
