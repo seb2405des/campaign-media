@@ -30,7 +30,7 @@
  [
   "F",
   "Smugsy. Describe Brentford, in one word.",
-  "DESCRIBE BRENTFORD|IN ONE WORD",
+  "SMUGSY. BRENTFORD.|ONE WORD.",
   "",
   0.2
  ],
@@ -92,8 +92,8 @@
  ],
  [
   "B",
-  "Took me seven tries to kill your sofa. Tuesday? Number seven!",
-  "7 TRIES TO KILL YOUR SOFA.|TUESDAY? NUMBER 7!",
+  "Seventh visit. This time, I brought bees!",
+  "7TH VISIT.|THIS TIME, I BROUGHT BEES!",
   "TUESDAY = VISIT No. 7|19:30 UK TIME",
   0.5
  ],
