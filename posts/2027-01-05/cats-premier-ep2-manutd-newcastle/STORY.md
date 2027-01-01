@@ -4,20 +4,25 @@ For Leo (quality control), who passes it to the CLI (video desk). Written Fri 1 
 
 **Seb, 23:24:** "ask your agents to work on the scenario, dialogue, use the last video in ENG as a base for the quality". **23:29:** "Keep leo and CLI busy".
 
+**23:39, on the looks:** "You can slightly change background and cats outfit too". Done, see "Background" and the looks below.
+
 **Game:** Premier League, Old Trafford. THU 7 JANUARY, 20:00 UK TIME = Fri 8 January, 03:00 Bangkok.
 **Story in one sentence:** a market trader who supports Newcastle sells the whole TV studio, piece by piece, while an old king who supports Manchester talks about his glory; at the end even the floor is sold. A Newcastle fan sends it to a Manchester fan, and gets it straight back.
 **The satire:** the "project": a club that sells its three best players and calls it a plan.
 **Length:** 40 s. 15 turns, 61 spoken words.
 
-## The cats (drawn, see new-cats.png; code in source/cats2.html, same paper pieces as episode 1)
+## The cats (drawn, see new-cats.png and outfits.png; code in source/cats2.html, same paper pieces as episode 1)
 | Cat | Look | Funny voice |
 |---|---|---|
-| **BARGAIN**, Newcastle, he, left. NEW | Black and white stripes, flat cap too big, pencil behind the ear, a roll of SOLD stickers | An auctioneer: nasal, very fast, rattles like coins in a tin, then one long shout on the price word. Every insult makes him happier: he hears a slogan |
-| **MOTHBALLS**, Manchester, he, right. NEW | Long old ginger king, red robe full of moth holes, bent tin crown, cobweb, one tooth, asleep whenever others talk | A leaking squeeze-box: starts grand, runs out of air by the third word, ends in a tiny whistle |
-| **FLUFFY**, presenter | As in episode 1 | As chosen by Seb: take 3, the pompous host |
-| **BINS**, guest, one word | As in episode 1, comes out of his bin | As in episode 1 |
-| **SMUGSY**, guest, silent | As in episode 1, walks through the picture with what she bought | Silent |
+| **BARGAIN**, Newcastle, he, left. NEW | Black and white stripes under an open camel trader's coat with a fleece collar and a £1 tag, flat cap too big, pencil behind the ear, a roll of SOLD stickers | An auctioneer: nasal, very fast, rattles like coins in a tin, then one long shout on the price word. Every insult makes him happier: he hears a slogan |
+| **MOTHBALLS**, Manchester, he, right. NEW | Long old ginger king, wine-red robe full of moth holes with one blue patch, faded gold sash, one old medal, bent tin crown, cobweb, one tooth, asleep whenever others talk | A leaking squeeze-box: starts grand, runs out of air by the third word, ends in a tiny whistle |
+| **FLUFFY**, presenter | NEW OUTFIT: plum dinner jacket, gold bow tie, gold pocket square. Same face, same brown wig | As chosen by Seb: take 3, the pompous host |
+| **BINS**, guest, one word | NEW OUTFIT: orange bin-man waistcoat, same scarf. Comes out of his bin | As in episode 1 |
+| **SMUGSY**, guest, silent | NEW OUTFIT: sunglasses on the head and pearls, same scarf: she has been shopping. Walks through the picture with what she bought | Silent |
 Invented voices, no imitation of a real person or a known cartoon. The accent of a region is not the joke.
+
+## Background
+The same studio, now half market stall: petrol-green curtain instead of purple, yellow and cream awning at the top, a string of bulbs (they blink one by one as in episode 1), price tags of £2 and 50p hanging from the sign. The purple desk and the yellow frame stay, so it is clearly the same show. In the code: `market(frame)`, `tag(...)`, and `ep:2` switches the new outfits on for Fluffy, Smugsy and Bins; without it they look as in episode 1. The fact cards cover the bulbs, never the sign.
 
 ## The script
 The running joke: **with every cut one more thing in the studio has a SOLD sticker and is gone. Nobody mentions it until line 14.**
@@ -55,7 +60,7 @@ The running joke: **with every cut one more thing in the studio has a SOLD stick
 | 5, 6 | Man United 0-4 Brentford, 28 Nov 2026 | premierleague.com, sports data feed |
 | 7, 8 | Newcastle sold three key players in summer 2026: to Barcelona, Tottenham and Arsenal (the captain). Over £240m in all player sales (Sky), about £236m for the three (Squawka) | Sky Sports, Squawka |
 | 10 | Newcastle 2-1 Man United, 2 Dec 2026 | Football Web Pages, Opta |
-| 11 | Newcastle 0-1 Sunderland, at home, 6 Dec 2026 | sports data feed: one source, read it once more |
+| 11 | Newcastle 0-1 Sunderland, at home, 6 Dec 2026 | Reuters (The Star), AFP, Opta: read again 1 January, correct |
 | 13 | Last league title: April 1927 | newcastleunited.com, The Chronicle |
 | Kick-off | Thu 7 January, 20:00 UK, Old Trafford | Sky Sports, nufc.com |
 "Nobody beats me at home" is the king's own claim and is shown to be wrong one second later. No player, coach or owner is named. No badge. No betting. Both clubs are called United, so the voices only say Manchester and Newcastle.
