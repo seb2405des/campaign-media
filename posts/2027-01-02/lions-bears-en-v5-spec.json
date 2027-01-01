@@ -1,0 +1,375 @@
+{
+ "len": 16.8,
+ "label": "AI picture",
+ "music": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/music/m3_lions_18s_seed202.wav",
+ "music_end": 17.85,
+ "music_in": 2.35,
+ "music_tail": 0.3,
+ "music_db": -15,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line25_seed22.wav",
+   0.05
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line22_seed22.wav",
+   3.15
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line26_seed22.wav",
+   6.35
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line24_seed55.wav",
+   9.15
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line27_seed44.wav",
+   11.75
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/l/voice/takes/line28_seed11.wav",
+   13.95
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 3.1,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r4_tunnel_coat_s4242_00001_.mp4",
+   "from": 0.3,
+   "texts": [
+    {
+     "a": 0,
+     "b": 1.73,
+     "y": 240,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "BEN JOHNSON BUILT",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "THE LIONS' OFFENSE",
+        "#4fa3e0"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 1.73,
+     "b": 3.1,
+     "y": 240,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "NOW HE COACHES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "THE BEARS",
+        "#ff8a2a"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 3.1,
+   "t1": 6.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r6_thanksgiving_dance_s4242_00001_.mp4",
+   "from": 0.5,
+   "crop": [
+    1.35,
+    0.0,
+    0.5
+   ],
+   "texts": [
+    {
+     "a": 3.1,
+     "b": 6.3,
+     "y": 220,
+     "size": 80,
+     "lines": [
+      [
+       [
+        "THANKSGIVING",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 3.1,
+     "b": 6.3,
+     "y": 330,
+     "size": 160,
+     "lines": [
+      [
+       [
+        "LIONS UP 11",
+        "#4fa3e0"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 3.1,
+     "b": 6.3,
+     "y": 520,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "8 MINUTES LEFT",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 6.3,
+   "t1": 9.1,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r7_catch_hands_s777_rev.mp4",
+   "from": 2.808,
+   "speed": 0.8,
+   "blur": [
+    [
+     0.365,
+     0.375,
+     0.08,
+     0.115,
+     0.9,
+     1.5
+    ],
+    [
+     0.365,
+     0.435,
+     0.08,
+     0.13,
+     1.5,
+     2.8
+    ]
+   ],
+   "texts": [
+    {
+     "a": 6.3,
+     "b": 7.289999999999999,
+     "y": 1480,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "3 SECONDS LEFT",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.289999999999999,
+     "b": 9.1,
+     "y": 230,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "BEARS ",
+        "#ff8a2a"
+       ],
+       [
+        "39-35",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.289999999999999,
+     "b": 9.1,
+     "y": 420,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "FIRST LEAD ALL DAY",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 9.1,
+   "t1": 11.7,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r5_nose_to_nose_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 9.1,
+     "b": 11.7,
+     "y": 250,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "12-3",
+        "#4fa3e0"
+       ],
+       [
+        " v ",
+        "#ffffff"
+       ],
+       [
+        "12-3",
+        "#ff8a2a"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 9.1,
+     "b": 11.7,
+     "y": 430,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "ONE TAKES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "THE NORTH",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 11.7,
+   "t1": 13.9,
+   "clip": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/lions-bears-2027-01/video/P3_snow_coach_take4242.mp4",
+   "from": 0,
+   "texts": [
+    {
+     "a": 11.7,
+     "b": 13.9,
+     "y": 200,
+     "size": 115,
+     "lines": [
+      [
+       [
+        "LOSER STARTS",
+        "#ff3b3b"
+       ]
+      ],
+      [
+       [
+        "PLAYOFFS",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "ON THE ROAD",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 13.9,
+   "t1": 16.8,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_r5_nose_to_nose_s777_00001_.mp4",
+   "from": 2.2,
+   "texts": [
+    {
+     "a": 13.9,
+     "b": 16.8,
+     "y": 220,
+     "size": 140,
+     "lines": [
+      [
+       [
+        "LIONS FANS:",
+        "#4fa3e0"
+       ]
+      ],
+      [
+       [
+        "TAKE HIM BACK?",
+        "#ff8a2a"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.9,
+     "b": 16.8,
+     "y": 1400,
+     "size": 80,
+     "lines": [
+      [
+       [
+        "LIONS AT BEARS",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.9,
+     "b": 16.8,
+     "y": 1510,
+     "size": 62,
+     "lines": [
+      [
+       [
+        "SUN 4:25 PM NEW YORK · 3:25 PM CHICAGO",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    },
+    {
+     "a": 15.3,
+     "b": 16.8,
+     "y": 1630,
+     "size": 56,
+     "lines": [
+      [
+       [
+        "eventglobe.app",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "music_gaps": [
+  [
+   7.289999999999999,
+   9.1
+  ]
+ ]
+}
