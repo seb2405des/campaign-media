@@ -1,0 +1,8 @@
+LIONS AT BEARS, English, v2 (QC Decisions No. 6, #2390 film 3). 15.5 s, 1080x1920, 30 fps, -14.3 LUFS, left = right. YouTube Sport 101.
+WHAT CHANGED FROM v1: first 7.5 s redone. New R2 (a fan in blue and a fan in orange and navy, face to face in falling snow in front of a full night stadium, breath in the air, they stare) with LIONS 12-3 / BEARS 12-3 / ONE TAKES THE NORTH and the new L1. New R3: the snap in the snow at night, low from the side, the centre's hand on the ball, then the lines crash; players are dark backlit silhouettes, so no numbers and no marks can be read (the first two R3 takes showed numbers and were not used); NFC NORTH in full. L2 is now only "The loser starts the playoffs on the road." Thanksgiving: BEARS WON 39-35 from the first second of the shot. End: time box and eventglobe.app moved one line down, clear of OR REPEAT?; the stadium board with false letters cropped away.
+VOICE (start s): 0.05 L1 Lions, twelve and three. Bears, twelve and three. Only one wins the North. | 4.85 L2 The loser starts the playoffs on the road. | 7.10 L3 And on Thanksgiving in Detroit, the Bears already won 39-35. | 11.50 L4 So, Lions revenge, or Bears again?
+SHOTS: 0-2.8 R2 777 from 2.2 s | 2.8-4.8 R3 silhouette 4242 from 0.5 s | 4.8-7.0 P3 snowy coach | 7.0-11.4 P4 Thanksgiving | 11.4-15.5 P5 snowy stand, cropped (1.3, bottom).
+MUSIC: m3_lions_18s_seed202 from 2.35 s, so its last hit still lands in the last half second.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo), the same on left, right and both:
+[0, 6.92] Lions, 12-3. Bears, 12-3. Only one wins the North. The loser starts the playoffs on the road.
+[7.16, 13.76] And on Thanksgiving in Detroit, the Bears already won 39-35. So, Lions revenge or Bears again?
