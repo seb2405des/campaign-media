@@ -1,0 +1,10 @@
+MAN CITY v TOTTENHAM, ENGLISH v6 (#2413, new story). 15.8 s, -14.2 LUFS. Shots: D, D crop jump, R1, K, L, M, N.
+0-2.1 D | H1 "Man City can't beat Tottenham at home." | CITY CAN'T BEAT / SPURS AT HOME
+2.1-3.6 D crop 1.6 jump | H2 "Not since January 2023." | SINCE / JAN 2023
+3.6-6.0 R1 4242, crop away the bottom-left blue shapes | h21 s11 "They went fifty-two home games unbeaten." | 52 / HOME GAMES / UNBEATEN
+6.0-8.2 K 777 | h22 s22 "Then Spurs came. Four-nil." | 2024: SPURS WON / 4-0 (big), rain louder at the start
+8.2-10.7 L 4242 | h23 s11 "Nine months later: two-nil. Spurs again." | 2025: SPURS WON / 2-0, same size and place
+10.7-13.5 M | h24 s11 "If City lose again, and Arsenal win: nine points." | table; GAP: 6 jumps to GAP: 9 on "nine", box under it: if Arsenal win Sat + City lose Sun
+13.5-15.8 N | H5-new "City or Spurs?" | CITY OR SPURS? + time line at once; eventglobe.app only from 14.3 (last 1.5 s)
+Dropped: 3-3, shot E, "does it end on Sunday".
+READ-BACK from the mp4 (both channels): "Man City can't beat Tottenham at home. / Not since January 2023. / They went 52 home games unbeaten. / Then Spurs came. 4-0. / 9 months later. 2-0. Spurs again. / If City lose again and Arsenal win 9 points, / City or Spurs?" (the first full pass heard "Did City lose again" with take s33: swapped to s11, now "If" on left, right and both)
