@@ -1,0 +1,39 @@
+BRIGHTON v MAN UNITED, Thai, v3 (QC #2338 plan). 17.0 s, 1080x1920, 30 fps, -14.4 LUFS, peak -1.7 dB.
+WHAT CHANGED FROM v2: the new story and new lines G1-G6 (same invented presenter, warmer, played at 1.1x so six lines fit in 17 s). New shots F, G, H, I, J; B and A now come in at "แล้วปีนี้"; no bar, no bottles anywhere (the Bangkok fans sit in a fan-zone hall with plastic chairs and a projector showing a green pitch); no sea, no sunset; coach C only its first 2 s (played at 0.8x, before the sign lights), then H on "ศูนย์"; words moved so they never sit on a head; the address sits on a dark strip.
+VOICE (start s, line):
+0.05  G1 แมนยูบ๊วยตอนคริสต์มาส ครั้งล่าสุด... ตกชั้น
+3.20  G2 นั่นคือปี 1936 (said หนึ่งเก้าสามหก) แล้วปีนี้... บ๊วยอีก
+6.20  G3 แต่เดี๋ยวก่อน ชนะสองนัดติด ขึ้นมาอันดับสิบห้าแล้ว   (music M1_hype_A comes in here)
+8.60  G4 รู้ไหม ซีซั่นนี้ไปเยือนในลีกเก้านัด ชนะกี่นัด... ศูนย์
+12.00 G5 เสาร์นี้ ทุ่มครึ่ง ไปเยือนไบรท์ตัน อันดับสาม
+14.95 G6 รอดหรือร่วง เด็กผีว่าไง
+SHOTS: 0-3.1 F take4242 PLAYED BACKWARDS from 1.7 s (the model made the hands go down; reversed they slide up over his face) | 3.1-5.0 B 4242 from 3.0 s | 5.0-6.2 A 4242 | 6.2-8.55 G 4242 | 8.55-11.05 C 777 first 2.0 s at 0.8x, zoom 1.25 | 11.05-12.0 H 4242, zoom 1.2 | 12.0-14.9 I 4242 | 14.9-17.0 J 4242.
+SCREEN: 0.0 แมนยู(red)บ๊วยคริสต์มาส / ครั้งล่าสุด = / ตกชั้น (red, biggest) | 3.1 คริสต์มาส / 1936 | 5.0 คริสต์มาส 2026: / บ๊วยอีก (red) | 6.2 ชนะ 2 นัดติด, 6.9 อันดับ 15 (yellow) | 8.55 เยือนในลีก 9 นัด, 9.9 ชนะกี่นัด? | 11.05 ชนะเยือน / 0 (red, big) | 12.0 เสาร์ 2 ม.ค. / 19:30 น. alone, then 12.9 เยือนไบรท์ตัน / อันดับ 3 (the date comes first because the voice says it first) | 14.9 รอด หรือ ร่วง? | 15.5 dark strip: เวลาแข่งทุกคู่: eventglobe.app
+SOUND: rain 0-6.6 s (made here), M1_hype_A from 6.2 s, at least 14 dB under and ducked, its last hit in the last half second.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo; English names always come out badly). NOTE: Whisper hears an extra "แย่" at the very end, after G6; the voice file alone read back clean, so it may be the music's last hit. A Thai ear should check.
+LEFT CHANNEL ALONE:
+[0, 3.18] แมนอยู่บ้อยตอนคริสสมาส ครั้งล่าสุดตกชั้น
+[3.18, 6.18] นั่นคือ ฟี 1936 แล้วปีนี้ บ้อยอีก
+[6.18, 8.58] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.58, 11.58] รู้ไหม ซีสันนี้ไปเยือนในหลี 9 นัด ชนะกี่นัด ศูนย์
+[11.58, 14.88] เสาร์นี้ ทุ่มครึ่งไปเยือน ไปไล้ตั้น อันดับ 3
+[14.88, 16.86] รอดหรือร่วงเด็กขีว่าไง แย่
+RIGHT CHANNEL ALONE:
+[0, 3.16] แมนอยู่บ้อยตอนคริสสมาส ครั้งล่าสุด ตกชั้น
+[3.16, 6.16] นั่นคือ ฟี 1936 แล้วปีนี้ บ้อยอีก
+[6.16, 8.56] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.56, 10.96] รู้ไหม ซีสันนี้ไปเยือนในหลี 9 นัด ชนะกี่นัด
+[10.96, 14.04] 0 เส่านี้ ทุ่มครึ่งไปเยือน ไปไล้ตั้น
+[14.04, 16.86] อันดับ 3 รอดหรือร่วงเด็กผีว่าไง แย่
+BOTH TOGETHER:
+[0, 2.0] แมนอยู่บ้อยตอนคริสสมาร์ท ครั้งล่าสุด
+[2.5, 3.12] ตกชั้น
+[3.12, 5.5] นั่นคือ ฟี 1936 แล้วปีนี้
+[5.5, 6.16] บ้อยอีก
+[6.16, 8.5] แต่เดี๋ยวก่อน ชนะ 2 นัดติดขึ้นมาอันดับ 15 แล้ว
+[8.5, 10.08] รู้ไหม ซีสันนี้ไปเยือนในหลี 9 นัด
+[10.08, 11.5] ชนะกี่นัด 0
+[12.0, 14.04] เสาร์นี้ ทุ่มครึ่งไปเยือนไปไล้ตั้น
+[14.04, 14.84] อันดับ 3
+[14.84, 16.34] รอดหรือร่วงเด็กขีว่าไง
+[16.34, 16.86] เย็น
