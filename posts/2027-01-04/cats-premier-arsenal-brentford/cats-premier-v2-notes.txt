@@ -1,0 +1,57 @@
+CATS PREMIER, EPISODE 1, ARSENAL v BRENTFORD, v2. 43.7 s, 1080x1920, paper movement at 12 pictures a second (shown at 30), -14.4 LUFS, peaks -1.6 dB, left = right. Made with AI and code, all free, on the laptop (no server, no video model).
+LENGTH: 43.7 s, NOT 32 s: see the CLI's question #2383. Seb's Fluffy (take 3) speaks 16.8 s with every inner pause trimmed; the guests 21.8 s; the gags and silences QC asked to keep about 7.6 s. Fluffy is played 1.2 x and the guests 1.05 x (pitch kept). A cut to about 32 s is only a timing change in v2_tl.json: QC and the cats choose which lines.
+VOICES: Smugsy and Bins made again with the cats' own Kokoro settings (source-v2/cats_sb_voice.py); "This bin won" (11) and "Took me" (14) re-said in the same voice until the read-back got them; line 13 has a clear stop before "Even mice learn." FLUFFY = take 3, the pompous host, all six lines the same voice, levelled.
+GAGS (#2379/#2380, the cats' list): "Lunch." dead silence, whistle, a giant burger bun slams shut on BINS (flat head, spiral eyes, stars until the end of his line 8) | "Who lost a shootout." silence, FLUFFY at once "That's five.", THEN a football in SMUGSY's face, POW, sad trumpet after the ball; BLACK EYE to the end, nobody mentions it | line 11 clean: bin lid, boos, card | line 13 "Even mice learn": thunder, a rain cloud over BINS, drizzle, gone on "Number seven!" | end: "Champions, or insects?", the mug tips over the front of the desk and smashes in the middle of the picture, silence, the wig flies off, mrrEEP, both cats frozen with stars, ARSENAL OR BRENTFORD? / TUE 5 JANUARY · 19:30 UK TIME, then eventglobe.app; the opening fanfare again, played badly. DROPPED: hammer, glove, bleep, referee count, ROUND 2.
+REPAIRS #2364: smash in the middle | studio audience in the lower third (cat heads from behind, red and yellow-black scarves, shake when they laugh, jump at the smash) | closer pictures (3 close on Bins then wide for the paw, 6 close then Smugsy and Fluffy, 12 Fluffy, 13 Smugsy, 14 Bins with the sofa) | studio sign only in wide pictures, never cut | claws pop out one by one on "bleed", whole paw in front | bee across her nose in the first half second | label "Made with AI and code" once at the start.
+DATE AND TIME #2374: first card ARSENAL v BRENTFORD / TUE 5 JANUARY, 19:30 UK TIME for 2.6 s | sign TUE 5 JAN · 19:30 UK in every wide picture | card at line 14 "19:30 UK TIME" | end as above.
+NEWS LINE (#2378/#2380): once, during line 2 and 3: BREAKING / EXPERT PREDICTS THAT ONE TEAM MAY WIN.
+SOUND: music M-A (ACE-Step, our own): proud brass fanfare breaking off on "cat fight" with a wrong note, funk groove 15 dB under the voices, dead stop after "Lunch." and after "shootout", drum build from line 13 to the smash. Audience made from 16 Kokoro voices (laughs, ooh, boos); every crowd sound fades out before the next word. Small sounds made in code: whistle, slam, bonk, pow, boing, birds, thunder, drizzle, smash, paw scrapes, mrrEEP.
+READ-BACK FROM THE FINISHED MP4 (Whisper large-v3-turbo): all fifteen lines in order, the same on left, right and both. "1-1" is heard as "on one" (the card shows 1-1).
+LEFT CHANNEL ALONE:
+[0, 1.8] Brentford have brought bees to a catfight.
+[1.8, 3.9] BINS! Any last words?
+[3.9, 5.9] Yeah, we held you on one last month.
+[5.9, 8.2] People hold me too, then they bleed.
+[8.2, 11.7] Smuggsy, describe Brentford in one word.
+[11.7, 12.7] Lunch.
+[13.9, 16.9] BINS! Arsenal! One word!
+[16.9, 19.0] Gunners who lost a shootout.
+[19.0, 20.3] That's five.
+[22.2, 24.8] Champions League final, darling. You watched from a bin.
+[24.8, 27.8] This bin won 4-0 at Manchester United.
+[27.8, 30.8] Why will you win Tuesday?
+[30.8, 33.8] Six visits to the Emirates, no wins. Even mice learned.
+[33.8, 37.8] Took me seven tries to kill your sofa. Tuesday, number seven.
+[37.8, 40.8] Champions or insects?
+RIGHT CHANNEL ALONE:
+[0, 1.8] Brentford have brought bees to a catfight.
+[1.8, 3.9] BINS! Any last words?
+[3.9, 5.9] Yeah, we held you on one last month.
+[5.9, 8.2] People hold me too, then they bleed.
+[8.2, 11.7] Smuggsy, describe Brentford in one word.
+[11.7, 12.7] Lunch.
+[13.9, 16.9] BINS! Arsenal! One word!
+[16.9, 19.0] Gunners who lost a shootout.
+[19.0, 20.3] That's five.
+[22.2, 24.8] Champions League final, darling. You watched from a bin.
+[24.8, 27.8] This bin won 4-0 at Manchester United.
+[27.8, 30.8] Why will you win Tuesday?
+[30.8, 33.8] Six visits to the Emirates, no wins. Even mice learned.
+[33.8, 37.8] Took me seven tries to kill your sofa. Tuesday, number seven.
+[37.8, 40.8] Champions or insects?
+BOTH TOGETHER:
+[0, 1.8] Brentford have brought bees to a catfight.
+[1.8, 3.9] BINS! Any last words?
+[3.9, 5.9] Yeah, we held you on one last month.
+[5.9, 8.2] People hold me too, then they bleed.
+[8.2, 11.7] Smuggsy, describe Brentford in one word.
+[11.7, 12.7] Lunch.
+[13.9, 16.9] BINS! Arsenal! One word!
+[16.9, 19.0] Gunners who lost a shootout.
+[19.0, 20.3] That's five.
+[22.2, 24.8] Champions League final, darling. You watched from a bin.
+[24.8, 27.8] This bin won 4-0 at Manchester United.
+[27.8, 30.8] Why will you win Tuesday?
+[30.8, 33.8] Six visits to the Emirates, no wins. Even mice learned.
+[33.8, 37.8] Took me seven tries to kill your sofa. Tuesday, number seven.
+[37.8, 40.8] Champions or insects?
