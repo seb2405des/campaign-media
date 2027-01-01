@@ -1,107 +1,107 @@
 [
-[
-"S",
-"Brentford have brought bees to a cat fight.",
-"BRENTFORD HAVE BROUGHT|BEES TO A CAT FIGHT",
-"CATS PREMIER|ARSENAL v BRENTFORD|TUE 5 JANUARY, 19:30 UK TIME",
-0.18
-],
-[
-"F",
-"Bins. Any last words?",
-"BINS. ANY LAST WORDS?",
-"",
-0.12
-],
-[
-"B",
-"Yeah. We held you one-one last month.",
-"YEAH. WE HELD YOU|1-1 LAST MONTH",
-"BRENTFORD 1-1 ARSENAL|2 December",
-0.15
-],
-[
-"S",
-"People hold me too. Then they bleed.",
-"PEOPLE HOLD ME TOO.|THEN THEY BLEED.",
-"",
-0.35
-],
-[
-"F",
-"Smugsy. Describe Brentford, in one word.",
-"DESCRIBE BRENTFORD|IN ONE WORD",
-"",
-0.2
-],
-[
-"S",
-"Lunch.",
-"LUNCH.",
-"",
-0.55
-],
-[
-"F",
-"Bins. Arsenal. One word.",
-"BINS. ARSENAL.|ONE WORD.",
-"",
-0.15
-],
-[
-"B",
-"Gunners. Who lost a shootout.",
-"GUNNERS. WHO LOST|A SHOOTOUT.",
-"CHAMPIONS LEAGUE FINAL 2026|Arsenal lost on penalties",
-0.45
-],
-[
-"F",
-"That's five.",
-"THAT'S FIVE.",
-"",
-0.1
-],
-[
-"S",
-"Champions League final, darling. You watched from a bin.",
-"CHAMPIONS LEAGUE FINAL, DARLING.|YOU WATCHED FROM A BIN.",
-"",
-0.12
-],
-[
-"B",
-"This bin won four-nil at Manchester United!",
-"THIS BIN WON 4-0|AT MANCHESTER UNITED!",
-"MAN UNITED 0-4 BRENTFORD|28 November",
-0.25
-],
-[
-"F",
-"Why will you win Tuesday?",
-"WHY WILL YOU|WIN TUESDAY?",
-"",
-0.12
-],
-[
-"S",
-"Six visits to the Emirates. No wins. Even mice learn.",
-"6 VISITS TO THE EMIRATES.|NO WINS. EVEN MICE LEARN.",
-"BRENTFORD AT THE EMIRATES|6 visits, 0 wins",
-0.2
-],
-[
-"B",
-"Took me seven tries to kill your sofa. Tuesday? Number seven!",
-"7 TRIES TO KILL YOUR SOFA.|TUESDAY? NUMBER 7!",
-"TUESDAY = VISIT No. 7|19:30 UK TIME",
-0.5
-],
-[
-"F",
-"Champions? Or insects?",
-"CHAMPIONS, OR INSECTS?",
-"",
-0.35
-]
+ [
+  "S",
+  "Brentford have brought bees to a cat fight.",
+  "BRENTFORD HAVE BROUGHT|BEES TO A CAT FIGHT",
+  "CATS PREMIER|ARSENAL v BRENTFORD|TUE 5 JAN 19:30 UK",
+  0.18
+ ],
+ [
+  "F",
+  "Bins. Any last words?",
+  "BINS. ANY LAST WORDS?",
+  "",
+  0.12
+ ],
+ [
+  "B",
+  "Yeah. We held you one-one last month.",
+  "YEAH. WE HELD YOU|1-1 LAST MONTH",
+  "BRENTFORD 1-1 ARSENAL|2 December",
+  0.15
+ ],
+ [
+  "S",
+  "People hold me too. Then they bleed.",
+  "PEOPLE HOLD ME TOO.|THEN THEY BLEED.",
+  "",
+  0.35
+ ],
+ [
+  "F",
+  "Smugsy. Describe Brentford, in one word.",
+  "DESCRIBE BRENTFORD|IN ONE WORD",
+  "",
+  0.2
+ ],
+ [
+  "S",
+  "Lunch.",
+  "LUNCH.",
+  "",
+  0.55
+ ],
+ [
+  "F",
+  "Bins. Arsenal. One word.",
+  "BINS. ARSENAL.|ONE WORD.",
+  "",
+  0.15
+ ],
+ [
+  "B",
+  "Gunners. Who lost a shootout.",
+  "GUNNERS. WHO LOST|A SHOOTOUT.",
+  "CHAMPIONS LEAGUE FINAL 2026|Arsenal lost on penalties",
+  0.45
+ ],
+ [
+  "F",
+  "That's five.",
+  "THAT'S FIVE.",
+  "",
+  0.1
+ ],
+ [
+  "S",
+  "Champions League final, darling. You watched from a bin.",
+  "CHAMPIONS LEAGUE FINAL, DARLING.|YOU WATCHED FROM A BIN.",
+  "",
+  0.12
+ ],
+ [
+  "B",
+  "This bin won four-nil at Manchester United!",
+  "THIS BIN WON 4-0|AT MANCHESTER UNITED!",
+  "MAN UNITED 0-4 BRENTFORD|28 November",
+  0.25
+ ],
+ [
+  "F",
+  "Why will you win Tuesday?",
+  "WHY WILL YOU|WIN TUESDAY?",
+  "",
+  0.12
+ ],
+ [
+  "S",
+  "Six visits to the Emirates. No wins. Even mice learn.",
+  "6 VISITS TO THE EMIRATES.|NO WINS. EVEN MICE LEARN.",
+  "BRENTFORD AT THE EMIRATES|6 visits, 0 wins",
+  0.2
+ ],
+ [
+  "B",
+  "Took me seven tries to kill your sofa. Tuesday? Number seven!",
+  "7 TRIES TO KILL YOUR SOFA.|TUESDAY? NUMBER 7!",
+  "TUESDAY = VISIT No. 7|19:30 UK TIME",
+  0.5
+ ],
+ [
+  "F",
+  "Champions? Or insects?",
+  "CHAMPIONS, OR INSECTS?",
+  "",
+  0.35
+ ]
 ]
