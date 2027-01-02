@@ -1,0 +1,8 @@
+FILM 9 "TWO DENTISTS", MEDIHUB, ENGLISH v1 (#2514 C, QC OK). 14.5 s, 1080x1920, 30 fps, -14.5 LUFS, peaks -1.8 dB. Presenter voice, track M2_tense_A under it. Label "AI picture" on all. No clinic, no dentist's tool, no "best", no promise.
+0.0-4.9 Y1 a man holding his cheek between two plain white doors | "Two dentists. One has five stars. The other has four point eight." | 5.0 OR 4.8?
+4.9-6.3 Y2 he grabs the left handle, smiling | "Easy, right?" | EASY?
+6.3-8.6 Y3 behind the door: one big waving family | "Five stars, from nine people." | 5.0 / FROM 9 PEOPLE, small "Invented example" (readable)
+8.6-11.0 Y4 behind the other door: a long calm queue | "Four point eight, from three thousand." | 4.8 / FROM 3,000, small "Invented example"
+11.0-14.5 Y5 he looks at us between both handles | "So, which door?" | LEFT / OR RIGHT? to the last frame, medihub101.com the last 1.5 s; it ends on the question.
+READ-BACK (left and right): "Two dentists. One has 5 stars, the other has 4.8. Easy, right? 5 stars from 9 people. 4.8 from 3,000. So, which door?"
+HONEST POINTS: the man wears a white T-shirt in Y1 and a dark one in Y2 and Y5 (separate shots). The family in Y3 has more than nine people in it; the words say nine. 14.5 s.

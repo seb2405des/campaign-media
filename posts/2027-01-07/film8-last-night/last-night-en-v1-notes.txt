@@ -1,0 +1,9 @@
+FILM 8 "LAST NIGHT", EVENTGLOBE, ENGLISH v1 (#2514 C, QC OK with the new line 1). 16.5 s, 1080x1920, 30 fps, -14.3 LUFS, peaks -1.9 dB. Presenter voice (agent1 reference), quiet track sg_quiet_80s_seed202 under it. Label "AI picture" on all.
+0.0-2.3 X1 taxi, stadium glowing behind the wet glass, she looks the other way | "Your favourite singer. Same city. Same night." | YOUR FAVOURITE / SINGER, then SAME CITY. / SAME NIGHT.
+2.3-4.3 X2 airport gate, phone (screen not seen), mouth falls open | "And nobody told you." | NOBODY / TOLD YOU (red)
+4.3-7.4 X3 crowd from behind, arms up, confetti | "Ten minutes from your hotel. Forty thousand people." | 10 MINUTES / AWAY
+7.4-9.9 X4 bathrobe, lifts the lid: one sad sandwich | "You had room service." | YOU HAD / ROOM SERVICE (from the lid)
+9.9-12.0 X5 hands spin the globe, small lights | "Check the city before you pack." | CHECK THE CITY / BEFORE YOU PACK
+12.0-16.5 X6 luggage belt, one points, the other hides | "Who would do this? Send it to them." | WHO DOES / THIS?, eventglobe.app the last 1.5 s
+READ-BACK (right; left the same without stops): "Your favorite singer, same city, same night, and nobody told you. / 10 minutes from your hotel, 40,000 people. / You had room service. / Check the city before you pack. / Who would do this? / Send it to them."
+HONEST POINTS: the woman of X1, X2, X4 is similar, not exactly the same person (separate shots). Short: 16.5 s, because the lines are quick.

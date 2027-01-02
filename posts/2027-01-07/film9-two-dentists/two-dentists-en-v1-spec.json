@@ -1,0 +1,217 @@
+{
+ "len": 14.5,
+ "label": "AI picture",
+ "music": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/music/M2_tense_A.wav",
+ "music_end": 14.5,
+ "music_in": 0.0,
+ "music_tail": 0.0,
+ "music_db": -15,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/agent1/f9/voice/takes/line01_seed11.wav",
+   0.05
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f9/voice/takes/line02_seed11.wav",
+   5.0
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f9/voice/takes/line03_seed11.wav",
+   6.4
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f9/voice/takes/line04_seed22.wav",
+   8.7
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f9/voice/takes/line05_seed22.wav",
+   11.2
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 4.9,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_y1_two_doors_s4242_00001_.mp4",
+   "from": 0.2,
+   "texts": [
+    {
+     "a": 0,
+     "b": 4.9,
+     "y": 300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "5.0",
+        "#ffd21f"
+       ],
+       [
+        " OR ",
+        "#ffffff"
+       ],
+       [
+        "4.8?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 4.9,
+   "t1": 6.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_y2_left_handle_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 4.9,
+     "b": 6.3,
+     "y": 300,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "EASY?",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 6.3,
+   "t1": 8.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_y3_family_waiting_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 6.3,
+     "b": 8.6,
+     "y": 300,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "5.0",
+        "#ffd21f"
+       ]
+      ],
+      [
+       [
+        "FROM 9 PEOPLE",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 6.3,
+     "b": 8.6,
+     "y": 1520,
+     "size": 48,
+     "lines": [
+      [
+       [
+        "Invented example",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "t1": 11.0,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_y4_long_queue_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 8.6,
+     "b": 11.0,
+     "y": 300,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "4.8",
+        "#ffd21f"
+       ]
+      ],
+      [
+       [
+        "FROM 3,000",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 8.6,
+     "b": 11.0,
+     "y": 1520,
+     "size": 48,
+     "lines": [
+      [
+       [
+        "Invented example",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 14.5,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_y5_which_door_s4242_00001_.mp4",
+   "from": 0.3,
+   "texts": [
+    {
+     "a": 11.0,
+     "b": 14.5,
+     "y": 300,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "LEFT",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "OR RIGHT?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.0,
+     "b": 14.5,
+     "y": 1500,
+     "size": 76,
+     "lines": [
+      [
+       [
+        "medihub101.com",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  }
+ ]
+}

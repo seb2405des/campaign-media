@@ -1,0 +1,237 @@
+{
+ "len": 16.5,
+ "label": "AI picture",
+ "music": "/home/lab/free-tools-test/en_films/singapore2/music/sg_quiet_80s_seed202.wav",
+ "music_end": 16.5,
+ "music_in": 0.0,
+ "music_tail": 0.0,
+ "music_db": -15,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/agent1/f8/voice/takes/line01_seed22.wav",
+   0.05
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f8/voice/takes/line03_seed44.wav",
+   4.4
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f8/voice/takes/line04_seed44.wav",
+   8.4
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f8/voice/takes/line05_seed11.wav",
+   10.0
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/f8/voice/takes/line06_seed11.wav",
+   12.2
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 2.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x1_taxi_stadium_s4242_00001_.mp4",
+   "from": 0.3,
+   "texts": [
+    {
+     "a": 0,
+     "b": 2.3,
+     "y": 300,
+     "size": 104,
+     "lines": [
+      [
+       [
+        "YOUR FAVOURITE",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "SINGER",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 0.9,
+     "b": 2.3,
+     "y": 1380,
+     "size": 90,
+     "lines": [
+      [
+       [
+        "SAME CITY.",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "SAME NIGHT.",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 2.3,
+   "t1": 4.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x2_gate_phone_s4242_00001_.mp4",
+   "from": 1.2,
+   "texts": [
+    {
+     "a": 2.3,
+     "b": 4.3,
+     "y": 300,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "NOBODY",
+        "#ff3b3b"
+       ]
+      ],
+      [
+       [
+        "TOLD YOU",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 4.3,
+   "t1": 7.4,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x3_concert_crowd_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 4.3,
+     "b": 7.4,
+     "y": 300,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "10 MINUTES",
+        "#ffd21f"
+       ]
+      ],
+      [
+       [
+        "AWAY",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7.4,
+   "t1": 9.9,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x4_sad_sandwich_s4242_00001_.mp4",
+   "from": 0.4,
+   "texts": [
+    {
+     "a": 8.3,
+     "b": 9.9,
+     "y": 300,
+     "size": 116,
+     "lines": [
+      [
+       [
+        "YOU HAD",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "ROOM SERVICE",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 9.9,
+   "t1": 12.0,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x5_globe_spin_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 9.9,
+     "b": 12.0,
+     "y": 300,
+     "size": 104,
+     "lines": [
+      [
+       [
+        "CHECK THE CITY",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "BEFORE YOU PACK",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 16.5,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_x6_luggage_belt_s4242_00001_.mp4",
+   "from": 0.3,
+   "texts": [
+    {
+     "a": 12.0,
+     "b": 16.5,
+     "y": 300,
+     "size": 124,
+     "lines": [
+      [
+       [
+        "WHO DOES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "THIS?",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 15.0,
+     "b": 16.5,
+     "y": 1500,
+     "size": 80,
+     "lines": [
+      [
+       [
+        "eventglobe.app",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  }
+ ]
+}
