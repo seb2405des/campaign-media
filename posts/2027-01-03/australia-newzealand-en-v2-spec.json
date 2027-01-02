@@ -1,0 +1,312 @@
+{
+ "len": 18.0,
+ "label": "AI picture",
+ "music": "/mnt/c/Users/sebde/AppData/Local/Temp/claude/s/304908462082/scratchpad/campaign-media/clips/2027-01-agent1-stock/music/M2_tense_A.wav",
+ "music_end": 18.0,
+ "music_in": 0.0,
+ "music_tail": 0.0,
+ "music_db": -15,
+ "rain": [
+  10.4,
+  13.6
+ ],
+ "rain_db": -9,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/agent1/n/voice/takes/line01_seed22.wav",
+   0.05
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/n/voice/takes/line02_seed44.wav",
+   2.15
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/n/voice/takes/line03_seed11.wav",
+   7.5
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/n/voice/takes/line04e_seed33.wav",
+   10.6
+  ],
+  [
+   "/home/lab/free-tools-test/agent1/n/voice/takes/line05_seed44.wav",
+   13.8
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_n1b_hug_crowd_s777_00001_.mp4",
+   "from": 0.8,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 0,
+     "b": 2.4,
+     "y": 280,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "NEW ZEALAND:",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "NO WIN",
+        "#ff3b3b"
+       ],
+       [
+        " NEEDED.",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 7.4,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_n2_radio_farm_s4242_00001_.mp4",
+   "from": 0.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 2.4,
+     "b": 7.4,
+     "y": 260,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "A DRAW IN SYDNEY",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "= SERIES WIN",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 5.0,
+     "b": 7.4,
+     "y": 1380,
+     "size": 96,
+     "lines": [
+      [
+       [
+        "FIRST SINCE 1985-86",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7.4,
+   "t1": 10.4,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_n3_stumps_s777_00001_.mp4",
+   "from": 2.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 7.4,
+     "b": 10.4,
+     "y": 280,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "NZ LEAD 1-0",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.6,
+     "b": 10.4,
+     "y": 480,
+     "size": 76,
+     "lines": [
+      [
+       [
+        "ADELAIDE: BY 77 RUNS",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ],
+   "delogo": [
+    [
+     0.19,
+     0.45,
+     0.18,
+     0.2
+    ]
+   ]
+  },
+  {
+   "t0": 10.4,
+   "t1": 13.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_n4_rain_covers_s4242_00001_.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 10.4,
+     "b": 13.6,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "RAIN",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "STOPPED THEM",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 10.6,
+     "b": 13.6,
+     "y": 1380,
+     "size": 72,
+     "lines": [
+      [
+       [
+        "MELBOURNE: NZ NEEDED 201",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ],
+   "crop": [
+    1.8,
+    0.3,
+    0.2
+   ],
+   "delogo": [
+    [
+     0.01,
+     0.875,
+     0.98,
+     0.05
+    ]
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 18.0,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_n5b_zinc_woman_s1111_00001_.mp4",
+   "from": 0.6,
+   "speed": 1.0,
+   "push": true,
+   "texts": [
+    {
+     "a": 13.6,
+     "b": 18.0,
+     "y": 260,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "HISTORY",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "OR ESCAPE?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 13.6,
+     "b": 18.0,
+     "y": 1380,
+     "size": 80,
+     "lines": [
+      [
+       [
+        "AUSTRALIA v NEW ZEALAND",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 15.2,
+     "b": 18.0,
+     "y": 1490,
+     "size": 64,
+     "lines": [
+      [
+       [
+        "SYDNEY, MONDAY 10:30 AM",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    },
+    {
+     "a": 15.2,
+     "b": 18.0,
+     "y": 1590,
+     "size": 56,
+     "lines": [
+      [
+       [
+        "6:30 AM IN BANGKOK",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    },
+    {
+     "a": 16.5,
+     "b": 18.0,
+     "y": 1700,
+     "size": 56,
+     "lines": [
+      [
+       [
+        "eventglobe.app",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  }
+ ],
+ "music_gaps": []
+}
