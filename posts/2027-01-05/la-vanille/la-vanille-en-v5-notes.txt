@@ -1,0 +1,11 @@
+LA VANILLE ENGLISH v5 (#2513 "five lists"). 19.2 s, -14.1 LUFS, peaks -1.2 dB. Same voice, same track (100 bpm), every cut on a beat.
+0.0-3.0   REAL mango scoop moving from frame 0, no label | "We read five lists of Bangkok's best ice cream." | BEST ICE CREAM / IN BANGKOK? whole at 0.0
+3.0-4.2   REAL vanilla scoop | "This one is on none of them." | 5 LISTS. / THIS ONE: ON 0.
+4.2-7.8   AI dome (window cropped away: no hard edge), lift at once, flash at 5.4, then REAL chocolate ribbon | "But five-star hotels have bought it since 2008." | 5-STAR HOTELS / SINCE 2008 (darker edge over the machine)
+7.8-10.2  AI plane 1 s, then the REAL ribbon, later part (the machine's mark cropped out) | "Chefs, too. Even airlines." | CHEFS. / AIRLINES.
+10.2-12.0 REAL vanilla, another piece | "For years, you couldn't buy it." | YOU COULDN'T / BUY IT
+12.0-14.4 pink, tub falls, music stops 12.0-12.3 | "Now you can." ... "La Vanille." | NOW YOU CAN, then LA VANILLE
+14.4-15.6 REAL shop front, whole sign, 1.2 s | "Bangkok and Phuket." | BANGKOK + PHUKET
+15.6-19.2 REAL mango with its label, the scoop lifting | "Send this to whoever you're going to Bangkok with." | GOING TO BANGKOK? / SEND THIS; handle in its own box above the cup, AI line at the bottom below the cup, nothing over NAMDOKMAI
+OUT: NOT FOR SALE, "since 2008 it was made", Grab, the tubs row. "AI picture" now centred in its box. No "best" claim: only "five lists".
+READ-BACK both channels: "We read five lists of Bangkok's best ice cream. / This one is on none of them. / But five-star hotels have bought it since 2008. / Chefs, too. / Even airlines. / For years, you couldn't buy it. / Now you can. / La Vanille. / Bangkok and Phuket. / Send this to whoever you're going to Bangkok with."
