@@ -1,0 +1,14 @@
+CATS PREMIER 1, THAI v2 (#2543 point 2). 39.4 s, 1080x1920, -14.3 LUFS, peaks -1.9 dB. SOUND TO THE LAST FRAME: measured with silencedetect -45 dB. The only silence is the 0.32 s pause after the smash, which is on purpose.
+(a) the first frame is the 1.0 s picture: the bee is on her nose, her eyes already wide.
+(b) the host's card now reads 0 (like the 0/10 card).
+(c) the rat line: the second caption line หนูท่อยังรู้จักเข็ด now appears when it is spoken (28.1 s); in v1 it came 0.26 s before the cut.
+(d) 20.5-31 s is 1.6 s shorter: lines 10 and 11 are 1.25x (from 1.12x) with their inner pauses squeezed, the pause after the boos is 0.3 s instead of 0.6 s, and the rat line keeps its own speed with its pauses squeezed. I first had the rat line at 1.25x too (2.0 s saved), but it read back worse, so I put it back.
+(e) the caption boxes are measured on the real Thai text, so มาตบกับแมว and the rest sit inside their boxes.
+(f) the bees fly out low and swirl below the CATS PREMIER sign; after the smash they scatter sideways; the wig flies off to the right under the sign.
+(g) คืนวันอังคาร เข้าพุธ 6 ม.ค. 02:30 น. on the opening card, the studio sign, the card for line 14 and the end card.
+(h) the mug reads แชมป์ / พรีเมียร์ลีก, and the shards read แชมป์ พรี เมีย ร์ ลีก.
+(i) 39.4 s (v1 41.7). The bad fanfare now plays under the end card to the last frame.
+ทีมต่อย is kept, as you decided.
+READ-BACK (Whisper, Thai): "Bandford ส่งถูกพื้น มาตกพันแนว / ไปทาง มีอะไรจะสั่งเสียมไหม / มี เลือนที่แล้ว คายันเจไว้ หนึ่งหนึ่งได้ / ใครมายันฉัน เลือสิกทุกลายอ่ะ / อืม คุณหน้าย นี่อำBandford ขอคำเดียว / ของว่าง / ไปทาง Arsenal ขอคำเดียว / ปืนใหญ่ ด้วนจุดโทษ และสูนด้าน / นั้น จะเป็นยังความ / ลักชิง Champions League จะแค่ดูจักในทังขยะ / แต่ทั้งไว้นี่ วุปป่าพีแน้ง 40 ถึงบ้าน / มาให้เวล สบคร้าว ไม่เคยชนะ ดูท่อยังรู้จัดเช็ด / ต้องเจ้าจะขึ้นแค่ตัวเดี๋ยวนะ เขานี่มาทั้งหลัง / พีชแช้งหรือพิมปล่อย / (Bins laughs)"
+HONEST POINTS: this is about the same as v1. Whisper hears the rat line as ดูท่อ… (v1: หนูท่อ…) and the last line less cleanly than in v1. ผึ้ง is still not heard as ผึ้ง. The voices were not recorded again. A Thai ear is still needed before posting. 39.4 s, not exactly 39.
+FILES: source-v2/cats_mix_th2.py (args 1.12 1.12 1.5 0 4.4 1.25), th2_audio.wav, th2_tl.json, script_th2.json, show_th2.html.
