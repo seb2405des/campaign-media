@@ -1,0 +1,314 @@
+{
+ "len": 19.6,
+ "label": "ภาพจำลองจาก AI",
+ "music": "/mnt/c/Users/sebde/Videos/la-vanille-rebuild/parts/clips/2026-12-29-la-vanille/music/lv_house_20s_seed404.wav",
+ "music_end": 19.6,
+ "music_in": 0.0,
+ "music_tail": 0.0,
+ "music_db": -17,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/thai/dh1/voice/fast_line01_r3_seed44.wav",
+   0.05
+  ],
+  [
+   "/home/lab/free-tools-test/thai/dh1/voice/fast_line02_r3_seed33.wav",
+   4.75
+  ],
+  [
+   "/home/lab/free-tools-test/thai/dh1/voice/fast_line03_r3_seed22.wav",
+   8.05
+  ],
+  [
+   "/home/lab/free-tools-test/thai/dh1/voice/fast_line04_r3_seed55.wav",
+   12.4
+  ],
+  [
+   "/home/lab/free-tools-test/thai/dh1/voice/fast_line05_r3_seed11.wav",
+   15.4
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_a2_wok_s4242_00001_.mp4",
+   "from": 0.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 0,
+     "b": 4.6,
+     "y": 260,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "ร้านไทยร้านแรก =",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 0,
+     "b": 4.6,
+     "y": 420,
+     "size": 170,
+     "lines": [
+      [
+       [
+        "อันดับ ",
+        "#ffffff"
+       ],
+       [
+        "55!",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 8.0,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_b2_table_s4242_00001_.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 4.7,
+     "b": 8.0,
+     "y": 260,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "101 ร้าน",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 4.7,
+     "b": 8.0,
+     "y": 430,
+     "size": 84,
+     "lines": [
+      [
+       [
+        "เรียงตามรีวิว Google",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 4.7,
+     "b": 8.0,
+     "y": 1500,
+     "size": 44,
+     "lines": [
+      [
+       [
+        "ร้านที่มีไกด์ 3 เจ้าขึ้นไปเลือก · ตรวจ 12 ต.ค. 2026",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.4,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_c_pastry_s777_00001_.mp4",
+   "from": 1.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 8.0,
+     "b": 9.4,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "1 ",
+        "#ffd21f"
+       ],
+       [
+        "ฝรั่งเศส",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 9.4,
+   "t1": 10.8,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_d_naan_s4242_00001_.mp4",
+   "from": 1.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 9.4,
+     "b": 10.8,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "3 ",
+        "#ffd21f"
+       ],
+       [
+        "อินเดีย",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ],
+   "crop": [
+    1.2,
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 12.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_e2_grill_s4242_00001_.mp4",
+   "from": 1.0,
+   "speed": 1.0,
+   "texts": [
+    {
+     "a": 10.8,
+     "b": 12.3,
+     "y": 280,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "4 และ 5 ",
+        "#ffd21f"
+       ],
+       [
+        "เกาหลี",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 12.3,
+   "t1": 15.3,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_f2_somtam_s777_00001_.mp4",
+   "from": 0.5,
+   "speed": 1.0,
+   "push": true,
+   "texts": [
+    {
+     "a": 12.4,
+     "b": 15.3,
+     "y": 260,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "ส้มตำ",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 12.4,
+     "b": 15.3,
+     "y": 440,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "อันดับ ",
+        "#ffffff"
+       ],
+       [
+        "69",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 15.3,
+   "t1": 19.6,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_dh_g2_shophouse_s4242_00001_.mp4",
+   "from": 0.3,
+   "speed": 1.0,
+   "crop": [
+    1.4,
+    0.5,
+    0.85
+   ],
+   "texts": [
+    {
+     "a": 15.35,
+     "b": 19.6,
+     "y": 260,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "ร้านไทยร้านไหน",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 15.35,
+     "b": 19.6,
+     "y": 420,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "ที่ไกด์ลืม?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 18.1,
+     "b": 19.6,
+     "y": 1520,
+     "size": 60,
+     "lines": [
+      [
+       [
+        "ดูทั้ง 101 ร้าน: dinehub101.com",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  }
+ ],
+ "music_gaps": []
+}

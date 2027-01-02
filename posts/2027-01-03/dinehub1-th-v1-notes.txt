@@ -1,0 +1,9 @@
+DINEHUB No. 1, THAI v1 (#2345). 19.6 s, -14.2 LUFS, peaks -1.9 dB. TikTok @bangkok.101, post Sun 3 Jan 12:00 after QC OK.
+Voice: invented Thai storyteller (same reference as our Thai films), told like to a friend, every line 1.12x; light modern track (100 bpm house, seed 404), 17 dB under. Label: ภาพจำลองจาก AI.
+0.0-4.6   DA flaming wok, cook from behind | กรุงเทพฯ แท้ๆ แต่ร้านไทยร้านแรก อยู่อันดับ 55 | ร้านไทยร้านแรก = / อันดับ 55! (55 red, biggest) whole at 0.0
+4.6-8.0   DB long table from above, hands, steam | เราเอา 101 ร้านที่ไกด์เลือก มาเรียงตามรีวิวคนกิน | 101 ร้าน / เรียงตามรีวิว Google; small: ร้านที่มีไกด์ 3 เจ้าขึ้นไปเลือก · ตรวจ 12 ต.ค. 2026
+8.0-12.3  DC pastry, DD naan (cans cropped out), DE Korean grill, one cut each | ที่หนึ่ง ฝรั่งเศส ที่สาม อินเดีย ที่สี่ ที่ห้า ปิ้งย่างเกาหลี | 1 ฝรั่งเศส, 3 อินเดีย, 4 และ 5 เกาหลี, one at a time
+12.3-15.3 DF pestle, papaya, chilli | แล้วส้มตำล่ะ อันดับ 69 | ส้มตำ / อันดับ 69 (red)
+15.3-19.6 DG friends in a shophouse point at dishes (cropped to the tables, no shop sign) | ร้านไทยร้านไหน ที่ไกด์ลืม คอมเมนต์มาเลย | ร้านไทยร้านไหน / ที่ไกด์ลืม?; last 1.5 s: ดูทั้ง 101 ร้าน: dinehub101.com
+READ-BACK both channels (Whisper, Thai): "กรุงเทพแท้ๆ แต่ร้านไทยร้านแรกอยู่อันดับหาสิบหา / เราเอาหนึ่งร้อยเอ็ดร้านที่ใกล้เลือกมาเรียงตามรีวิวคนกิน / ที่หนึ่ง ฝรังเซส ที่สาม อินเดีย ที่สี่ ที่ห้า ปิงยางเก้าหลี / แล้วส้มต่ำละ อันดับ 69 ร้านไทยร้านไหน / ที่ใกล้ลืมคอมเมนต์มาเลย" (the machine drops Thai tone marks: หาสิบหา = ห้าสิบห้า, ใกล้ = ไกด์, ส้มต่ำ = ส้มตำ; please listen to ไกด์).
+HONEST POINTS: 19.6 s, a little over 15-18: the five lines need it even at 1.12x. DG: the friends are seen from the side, faces at mid distance, not close-up (no take from behind). AGENT 2: #2345/#2296 asks to count whether the list really has 101 places before line 2 says 101.
