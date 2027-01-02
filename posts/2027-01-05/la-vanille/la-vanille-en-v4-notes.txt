@@ -1,0 +1,13 @@
+LA VANILLE ENGLISH v4 (#2506 point 3). 19.8 s, -14.1 LUFS, peaks -1.3 dB. Every cut on a beat of the same track (100 bpm).
+0.0-2.4   AI dome, the skyline now only soft blurred lights | "Stayed at a five-star hotel in Bangkok?" | STAYED AT A 5-STAR / HOTEL IN BANGKOK?
+2.4-4.8   real mango ball, close | NEW "You may have eaten this ice cream." | YOU MAY HAVE EATEN / THIS ICE CREAM
+4.8-7.2   AI plane | "Or on a plane. And nobody told you who made it." | OR ON A PLANE, then on "nobody" (6.3) NOBODY TOLD YOU / WHO MADE IT
+7.2-10.8  REAL chocolate pouring from their machine (cropped so the "lavanille" mark on the machine is out) | NEW "Since 2008, it was made for hotels and chefs." | MADE FOR HOTELS / SINCE 2008
+10.8-12.6 REAL vanilla scoop | "For years, you couldn't buy it." | FOR YEARS, / NOT FOR SALE
+12.6-15.0 pink, white tub falls, lands on the half beat, music stops 12.6-12.9 | "Now you can. La Vanille." | NOW YOU CAN, then LA VANILLE on the name
+15.0-17.4 REAL shop front, the whole sign in the picture, customers from behind, a full bar (slow) | NEW "Bangkok, Phuket, or on Grab." | BANGKOK + PHUKET / OR ORDER ON GRAB
+17.4-19.8 mango with label | "Who ate it at the hotel with you? Send them this." | WHO ATE IT WITH YOU? / SEND THEM THIS, @lavanille.icecream bigger, AI line, both below the word MANGO
+OUT: the four tubs and 13 FLAVOURS. Not used: the brand-film bite (your no).
+WHICH SHOP: their Facebook reel does not say which branch it is, so the picture has no branch name; the words say only what is true for all: Bangkok + Phuket, or Grab.
+WHY 19.8 s, not 19.2: the two longer new lines (line 2, line 4) need about 0.6 s more; bars 4-5 are split on the beat (3.6 s + 1.8 s) so the words land on their pictures.
+READ-BACK both channels: "Stayed at a five-star hotel in Bangkok? / You may have eaten this ice cream. / Or on a plane. / And nobody told you who made it. / Since 2008, it was made for hotels and chefs. / For years, you couldn't buy it. / Now you can. / La Vanille. / Bangkok. / Phuket. / Or on Grab. / Who ate it at the hotel with you? / Send them this."
