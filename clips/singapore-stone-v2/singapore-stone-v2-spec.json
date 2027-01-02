@@ -1,0 +1,598 @@
+{
+ "len": 45.01,
+ "label": "AI picture",
+ "music": "/home/lab/free-tools-test/en_films/singapore2/music/sg_quiet_80s_seed202.wav",
+ "music_end": 45.01,
+ "music_in": 0.0,
+ "music_tail": 0.0,
+ "music_db": -16,
+ "voice": [
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S1.wav",
+   0.05,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S2a.wav",
+   3.06,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S2b.wav",
+   4.45,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S3.wav",
+   9.51,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S4a.wav",
+   12.78,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S4b.wav",
+   14.26,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S4c.wav",
+   15.83,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S4d.wav",
+   17.75,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S5.wav",
+   20.17,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S6a.wav",
+   22.92,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S6b.wav",
+   25.08,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S7.wav",
+   27.48,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S8a.wav",
+   30.98,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S8b.wav",
+   36.04,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S9a.wav",
+   37.47,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S9b.wav",
+   39.51,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/S9c.wav",
+   41.7,
+   1.05
+  ],
+  [
+   "/home/lab/free-tools-test/en_films/singapore3/blast.wav",
+   1.0,
+   1.0
+  ]
+ ],
+ "segs": [
+  {
+   "t0": 0,
+   "t1": 2.96,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_a_boulder_s4242_00001_.mp4",
+   "from": 2.0,
+   "texts": [
+    {
+     "a": 0,
+     "b": 2.96,
+     "y": 280,
+     "size": 118,
+     "lines": [
+      [
+       [
+        "THEY ",
+        "#ffffff"
+       ],
+       [
+        "BLEW UP",
+        "#ff3b3b"
+       ]
+      ],
+      [
+       [
+        "SINGAPORE'S",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "OLDEST WRITING",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 0,
+     "b": 2.96,
+     "y": 1480,
+     "size": 70,
+     "lines": [
+      [
+       [
+        "1843",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 2.96,
+   "t1": 7.61,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_b_jungle_s4242_00001_.mp4",
+   "from": 0.3,
+   "speed": 0.9,
+   "texts": [
+    {
+     "a": 2.96,
+     "b": 7.61,
+     "y": 280,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "THE SINGAPORE STONE",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 2.96,
+     "b": 7.61,
+     "y": 420,
+     "size": 90,
+     "lines": [
+      [
+       [
+        "50 LINES",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7.61,
+   "t1": 9.41,
+   "clip": "/home/lab/free-tools-test/en_films/singapore3/img/map.mp4",
+   "label": "",
+   "texts": [
+    {
+     "a": 7.61,
+     "b": 9.41,
+     "y": 280,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "FULLERTON HOTEL",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 7.61,
+     "b": 9.41,
+     "y": 1480,
+     "size": 56,
+     "lines": [
+      [
+       [
+        "1.29° N, 103.85° E",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 9.41,
+   "t1": 12.68,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_c_badang_s4242_00001_.mp4",
+   "from": 0.0,
+   "speed": 1.4,
+   "texts": [
+    {
+     "a": 9.41,
+     "b": 12.68,
+     "y": 280,
+     "size": 120,
+     "lines": [
+      [
+       [
+        "BADANG'S ROCK?",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 9.41,
+     "b": 12.68,
+     "y": 430,
+     "size": 60,
+     "lines": [
+      [
+       [
+        "legend",
+        "#ffd21f"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 12.68,
+   "t1": 14.16,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_d_three_men_s4242_00001_.mp4",
+   "from": 0.2
+  },
+  {
+   "t0": 14.16,
+   "t1": 15.73,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_d_three_men_s777_00001_.mp4",
+   "from": 1.0,
+   "crop": [
+    1.5,
+    0.2,
+    0.6
+   ],
+   "texts": [
+    {
+     "a": 14.16,
+     "b": 15.73,
+     "y": 280,
+     "size": 140,
+     "lines": [
+      [
+       [
+        "INDIAN?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 15.73,
+   "t1": 17.65,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_d_three_men_s4242_00001_.mp4",
+   "from": 2.2,
+   "crop": [
+    1.5,
+    0.5,
+    0.6
+   ],
+   "texts": [
+    {
+     "a": 15.73,
+     "b": 17.65,
+     "y": 280,
+     "size": 140,
+     "lines": [
+      [
+       [
+        "CHINESE?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 17.65,
+   "t1": 20.07,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_d_three_men_s777_00001_.mp4",
+   "from": 3.0,
+   "crop": [
+    1.5,
+    0.85,
+    0.6
+   ],
+   "texts": [
+    {
+     "a": 17.65,
+     "b": 20.07,
+     "y": 280,
+     "size": 140,
+     "lines": [
+      [
+       [
+        "ARABIC?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 20.07,
+   "t1": 22.82,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_a_boulder_s777_00001_.mp4",
+   "from": 3.2,
+   "speed": 0.8,
+   "texts": [
+    {
+     "a": 20.07,
+     "b": 21.27,
+     "y": 280,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "1843",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 22.82,
+   "t1": 24.98,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_e_verandah_s4242_00001_.mp4",
+   "from": 0.5,
+   "blur": [],
+   "texts": [
+    {
+     "a": 22.82,
+     "b": 24.98,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "A BENCH",
+        "#ffffff"
+       ]
+      ]
+     ]
+    }
+   ],
+   "delogo": [
+    [
+     0.06,
+     0.7,
+     0.82,
+     0.09
+    ]
+   ]
+  },
+  {
+   "t0": 24.98,
+   "t1": 27.38,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_f2_hammers_s4242_00001_.mp4",
+   "from": 0.5,
+   "texts": [
+    {
+     "a": 24.98,
+     "b": 27.38,
+     "y": 280,
+     "size": 130,
+     "lines": [
+      [
+       [
+        "ROAD GRAVEL",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 27.38,
+   "t1": 30.88,
+   "clip": "/home/lab/free-tools-test/en_films/singapore3/img/photo.mp4",
+   "label": "Real photo",
+   "texts": [
+    {
+     "a": 27.38,
+     "b": 30.88,
+     "y": 280,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "NATIONAL MUSEUM",
+        "#ffffff"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 27.38,
+     "b": 30.88,
+     "y": 430,
+     "size": 70,
+     "lines": [
+      [
+       [
+        "ONE PIECE LEFT",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 27.38,
+     "b": 30.88,
+     "y": 1560,
+     "size": 40,
+     "lines": [
+      [
+       [
+        "Photo: Jon Callas, 2009, CC BY 2.0",
+        "#ffffff"
+       ]
+      ]
+     ],
+     "semi": true,
+     "box": "#000000c8"
+    }
+   ]
+  },
+  {
+   "t0": 30.88,
+   "t1": 35.69,
+   "clip": "/home/lab/free-tools-test/en_films/singapore3/img/drawing.mp4",
+   "label": "Real drawing, 1848"
+  },
+  {
+   "t0": 35.69,
+   "t1": 37.37,
+   "clip": "/home/lab/free-tools-test/en_films/singapore3/img/word.mp4",
+   "label": "Real drawing, 1848",
+   "texts": [
+    {
+     "a": 36.59,
+     "b": 37.37,
+     "y": 560,
+     "size": 150,
+     "lines": [
+      [
+       [
+        "bharāla",
+        "#222222"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 36.04,
+     "b": 37.37,
+     "y": 1250,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "HOLY LORD?",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 36.04,
+     "b": 37.37,
+     "y": 1420,
+     "size": 50,
+     "lines": [
+      [
+       [
+        "possible reading, not proven",
+        "#222222"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 37.37,
+   "t1": 45.01,
+   "clip": "/home/lab/free-tools-test/wan14_out/w14_sg_g_calcutta_store_s4242_00001_.mp4",
+   "from": 0.0,
+   "speed": 0.8,
+   "push": true,
+   "texts": [
+    {
+     "a": 37.37,
+     "b": 45.01,
+     "y": 280,
+     "size": 110,
+     "lines": [
+      [
+       [
+        "2 PIECES",
+        "#ffffff"
+       ]
+      ],
+      [
+       [
+        "STILL MISSING",
+        "#ff3b3b"
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 41.7,
+     "b": 45.01,
+     "y": 1380,
+     "size": 100,
+     "lines": [
+      [
+       [
+        "WHERE WOULD",
+        "#ffd21f"
+       ]
+      ],
+      [
+       [
+        "YOU LOOK?",
+        "#ffd21f"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "music_gaps": [
+  [
+   22.32,
+   22.82
+  ]
+ ]
+}

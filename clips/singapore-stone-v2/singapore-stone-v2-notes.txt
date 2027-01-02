@@ -1,0 +1,17 @@
+SINGAPORE STONE, NEW FILM (#2343; TikTok only #2344). 45.0 s, 1080x1920, 30 fps, English, -14.0 LUFS, peaks -1.6 dB, both channels the same.
+Voice: the storyteller of the old film (same reference voice), every line 1.05x; quiet track sg_quiet_80s_seed202 about 17 dB under, to the last frame; ONE blast with falling stones at 1.0 s (made from noise: boom, crack, debris), no other hits; half a second of silence in the music after "room for a fort".
+0.00-2.96  A boulder fills the frame, fuse, BLAST at 1.0 s | "The British blew up Singapore's oldest writing." | THEY BLEW UP (red) / SINGAPORE'S / OLDEST WRITING at 0.0, small 1843
+2.96-7.61  B jungle, creepers pulled off | "The Singapore Stone. Three metres high, fifty lines, right by today's Fullerton Hotel." | THE SINGAPORE STONE / 50 LINES
+7.61-9.41  map, zoom to the pin | FULLERTON HOTEL, small 1.29° N, 103.85° E
+9.41-12.68 C Badang throws the boulder | "Legend says the strongman Badang threw it there." | BADANG'S ROCK? small: legend
+12.68-20.07 D three men at the letters, one cut per guess | "And nobody could read it. Indians ... Indian. Chinese ... Chinese. Malays ... Arabic." | INDIAN? then CHINESE? then ARABIC?
+20.07-22.82 A second take, the moment after: smoke, stones | "Then the British wanted room for a fort." | 1843 (away after 1.2 s), then half a second quiet
+22.82-24.98 E sepoys sit on the slab (the letters the AI wrote on the slab looked like Hindi: covered) | "Guards used one piece as a bench." | A BENCH
+24.98-27.38 F hammers break a carved block | "Another was crushed for the roads." | ROAD GRAVEL (red)
+27.38-30.88 REAL photo 2009, once, light moves slowly over the letters, no museum sign | "One piece is left in Singapore. You can go and see it." | NATIONAL MUSEUM / ONE PIECE LEFT, credit "Photo: Jon Callas, 2009, CC BY 2.0"; label Real photo
+30.88-35.69 REAL drawing 1848, the rows light up one by one | "And on a drawing of a lost piece, one word may say: bharala." | label Real drawing, 1848
+35.69-37.37 the word alone, drawn in from the left | "Holy Lord." | bharāla / HOLY LORD? small: possible reading, not proven
+37.37-45.01 G Calcutta store, lamp, slab half under straw | "Two more pieces went to Calcutta. Nobody knows where they are now. Where would you look?" | 2 PIECES / STILL MISSING, then WHERE WOULD / YOU LOOK? to the last frame, no end card
+Label "AI picture" on all made shots. The old account name is nowhere.
+READ-BACK both channels: "The British blew up Singapore's oldest writing. / The Singapore stone, three meters high, 50 lines, right by today's Fullerton Hotel. / Legend says the strongman Badang threw it there, and nobody could read it. / Indians thought it was Indian. / Chinese thought it was Chinese. / Malays thought it looked like Arabic. / Then the British wanted room for a fort. / Guards used one piece as a bench. / Another was crushed for the roads. / One piece is left in Singapore. / You can go and see it. And on a drawing of a lost piece, one word may say, / Barala, holy lord. Two more pieces went to Calcutta. / Nobody knows where they are now. Where would you look?"
+HONEST POINTS: (1) the letters on the AI boulder (A, B, D) look worn but partly like Latin strokes, not clearly rounded Javanese: please judge at full size. (2) The blast sound is made from noise, not a recording. (3) Caption and hashtags: #2343 TikTok caption unchanged.
