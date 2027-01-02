@@ -1,0 +1,2 @@
+LA VANILLE ENGLISH v6b = v6 with ONE change: the line at 14.15 s is the retake "Ninety-five baht. A scoop." (seed 33), said "bart" so it cannot be heard as "bought". Everything else is byte-for-byte the v6 picture and mix. -14.1 LUFS, peaks -1.2 dB.
+READ-BACK both channels: "... now you can, la vanille / 95 bar, a scoop / send this to whoever you're going to bangkok with" (the machine no longer hears "bought"; "La Vanille" is the same audio as in v6, where it read "la vanille", here it heard "love a nil", a read-back wobble at the chunk edge). Please pick v6 or v6b by ear.
