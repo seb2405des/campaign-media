@@ -1,0 +1,222 @@
+<html><head><style>@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}</style></head><body style="margin:0;background:#000"><svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<svg width="0" height="0"><defs id="df"><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="5" dy="9" stdDeviation="4" flood-color="#000" flood-opacity=".42"/></filter><clipPath id="bb"><path d="M-105 328L-85 72Q0 28 85 72L105 328Z"/></clipPath></defs></svg><script>
+// CATS PREMIER: our own three cats, flat paper pieces. draw(frame) paints one picture at 12 per second. No easing anywhere.
+let D,S;const INK="#1b1420",A="Anton",J=(n,k)=>{let x=Math.sin(n*127.1+k*311.7)*43758.5;return x-Math.floor(x)};
+const g=(t,c)=>`<g transform="${t}">${c}</g>`, sh=c=>`<g filter="url(#sh)">${c}</g>`;
+const P=(d,f,x="")=>`<path d="${d}" fill="${f}" stroke="${INK}" stroke-width="7" stroke-linejoin="round" ${x}/>`;
+const E=(x,y,a,b,f,w=7)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${w?`stroke="${INK}" stroke-width="${w}"`:""}/>`;
+const T=(x,y,s,t,f,o="")=>`<text x="${x}" y="${y}" font-family="${A}" font-size="${s}" fill="${f}" text-anchor="middle" ${o}>${t}</text>`;
+function mouth(m,c){ // flat mouths, swapped
+ if(m==0)return `<path d="M-26 0Q-13 14 0 0Q13 14 26 0" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`;
+ if(m==1)return E(0,10,15,17,"#5a1626");
+ if(m==2)return P("M-40 -4Q0 -14 40 -4Q36 52 0 54Q-36 52 -40 -4Z","#5a1626")+`<path d="M-22 40Q0 22 22 40Q12 52 0 51Q-12 52 -22 40Z" fill="#ff7d8c"/><path d="M-30 -5l8 17 8 -18zM30 -5l-8 17 -8 -18z" fill="#fff"/>`;
+ if(m==3)return P("M-46 0Q0 10 46 0Q34 30 0 30Q-34 30 -46 0Z","#fff")+`<path d="M-22 5v21M0 6v24M22 5v21" stroke="${INK}" stroke-width="4"/>`;
+ if(m==4)return `<path d="M-38 -6Q0 30 42 -12" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>`;
+ return E(0,8,9,10,"#5a1626")}
+function eyes(lid,look,iris,skin,dx=46){let o="";for(const s of[-1,1]){o+=`<g transform="translate(${s*dx} 0)">`+E(0,0,35,38,"#fff")+`<g transform="translate(${look*13} 0)">`+E(0,0,21,25,iris,0)+E(0,0,lid<0?13:6,21,INK,0)+`</g>`;
+  if(lid==2)o+=E(0,0,35,38,skin)+`<path d="M-30 6Q0 20 30 6" stroke="${INK}" stroke-width="7" fill="none"/>`;
+  else if(lid>0)o+=`<path d="M-35 ${lid*6}A35 38 0 0 1 35 ${lid*6}Z" fill="${skin}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>`;o+="</g>"}return o}
+const wh=c=>`<path d="M-92 42l-70 -12M-92 58l-72 8M92 42l70 -12M92 58l72 8" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`;
+function smugsy(p){let b=sh(P("M-118 330L-96 70Q0 20 96 70L118 330Z","#fbf7ef"))+sh(P("M-104 92Q0 150 104 92L112 140Q0 202 -112 140Z","#d8202f")+P("M34 150L92 138L112 270L58 282Z","#d8202f")+`<path d="M62 262l44 -9M66 246" stroke="#fff" stroke-width="9"/>`);
+ if(p.ep==2)for(let i=0;i<9;i++)b+=E(-84+i*21,176+Math.round(34*Math.sin(i/8*3.14)),12,12,"#fffdf6",4);
+ let h=sh(P("M-132 -40L-140 -178L-50 -128ZM132 -40L140 -178L50 -128Z","#fbf7ef")+`<path d="M-116 -78l-6 -62 42 26zM116 -78l6 -62 -42 26z" fill="#f4a9b4"/>`+E(0,0,158,132,"#fbf7ef"))+wh("#8d8593")+g("translate(0 -18)",eyes(p.lid??1,p.look,"#59b3e8","#e9e1d4"))+`<path d="M-86 -52l58 0M86 -52l-58 0" stroke="${INK}" stroke-width="0"/>`+P("M-13 30L13 30L0 44Z","#f08a9a")+g("translate(0 60)",mouth(p.m,0))
+  +`<circle cx="-122" cy="58" r="12" fill="#ffd34d" stroke="${INK}" stroke-width="5"/><circle cx="122" cy="58" r="12" fill="#ffd34d" stroke="${INK}" stroke-width="5"/>`+(p.ep==2?sh(P("M-104 -112Q-56 -126 -10 -112L10 -112Q56 -126 104 -112Q102 -66 58 -64Q18 -66 8 -98L-8 -98Q-18 -66 -58 -64Q-102 -66 -104 -112Z","#1b1420")+`<path d="M-82 -102l22 22M36 -102l22 22" stroke="#8fd3ff" stroke-width="8"/>`):"");
+ return b+g(`translate(${p.hx||0} ${p.hy||0}) rotate(${p.hr||0})`,h)}
+function bins(p){let b=sh(P("M-112 330L-90 70Q0 26 90 70L112 330Z","#8b8a92"))+(p.ep==2?sh(P("M-116 330L-94 90L-30 90L-10 330ZM116 330L94 90L30 90L10 330Z","#ff7a1a")+`<path d="M-108 262L-16 262M108 262L16 262" stroke="#f2f6e0" stroke-width="22"/>`):"")+sh(P("M-108 84Q0 152 108 84L118 148Q0 212 -118 148Z","#ffc928")+`<path d="M-62 116l-8 56M-14 130l0 56M36 128l6 54M84 108l14 50" stroke="${INK}" stroke-width="20"/>`+P("M-92 156L-34 172L-54 330L-118 330Z","#ffc928")+`<path d="M-98 212l54 8M-106 262l54 8M-112 310l54 4" stroke="${INK}" stroke-width="18"/>`);
+ let h=sh(P("M-128 -46L-150 -168L-52 -126Z","#8b8a92")+P("M128 -46L158 -128L96 -152L50 -124Z","#8b8a92")+P("M158 -128L96 -152L112 -92Z","#6e6d76")+P("M-150 0L-176 14L-148 26L-172 48L-140 50Q-96 124 0 124Q96 124 140 50L172 48L148 26L176 14L150 0Q146 -128 0 -130Q-146 -128 -150 0Z","#8b8a92"))
+  +`<path d="M-24 -122l8 44M4 -126l0 50M32 -122l-8 44" stroke="#5d5c66" stroke-width="13" stroke-linecap="round"/>`+wh("#3f3e47")+g("translate(0 -14)",eyes(p.lid??1,p.look,"#c9e04a","#77767f"))+P("M-15 32L15 32L0 48Z","#4b3a44")+g("translate(0 62)",mouth(p.m,0))+`<path d="M92 -66l30 30M118 -72l-22 40" stroke="#5d5c66" stroke-width="6"/>`
+  +(p.lidhat?g(`translate(4 ${-128+p.lidhat}) rotate(-7)`,sh(P("M-26 -34L-26 -66L26 -66L26 -34","none","stroke-width=\"14\"")+P("M-112 8Q-90 -40 0 -42Q90 -40 112 8Z","#a9b4bd")+P("M-136 6L136 6L136 32L-136 32Z","#8796a1")+`<path d="M-56 -28l-14 30M0 -38v38M56 -28l14 30" stroke="#6b7983" stroke-width="7"/>`)):"");
+ return b+g(`translate(${p.hx||0} ${p.hy||0}) rotate(${p.hr||0})`,h)}
+function fluffy(p){let b=sh(P("M-112 400L-92 140Q0 84 92 140L112 400Z",p.ep==2?"#8e2f6b":"#2c3e66")+P("M-30 100L0 250L30 100Z","#fff")+(p.ep==2?P("M-34 104L-66 168L0 300L66 168L34 104L0 262Z","#5e1c48")+P("M56 226l12 -24 12 14 14 -12 4 26z","#ffc928"):""))+sh(P("M0 164L-66 130L-66 198ZM0 164L66 130L66 198Z",p.ep==2?"#ffc928":"#19b5a5")+E(0,164,16,16,p.ep==2?"#c8921a":"#0f8f83"));
+ let h=sh(P("M-84 -60L-196 -196L-30 -126ZM84 -60L196 -196L30 -126Z","#f0b6a4")+`<path d="M-96 -84l-64 -78 92 40zM96 -84l64 -78 -92 40z" fill="#d98877"/>`+P("M-118 -20Q-118 -136 0 -136Q118 -136 118 -20Q112 60 62 104Q0 136 -62 104Q-112 60 -118 -20Z","#f0b6a4"))
+  +`<path d="M-46 -84Q0 -98 46 -84M-34 -66Q0 -78 34 -66" stroke="#d98877" stroke-width="5" fill="none"/>`+g("translate(0 -14)",eyes(p.lid??2.4,p.look,"#b48be0","#dd9f8d",48))+`<path d="M-84 34q20 12 40 2M84 34q-20 12 -40 2" stroke="#d98877" stroke-width="5" fill="none"/>`+`<path d="M-58 50l-62 -8M-58 62l-64 10M58 50l62 -8M58 62l64 10" stroke="#8a4f42" stroke-width="5" stroke-linecap="round"/>`+P("M-14 28L14 28L0 44Z","#a8434a")+g("translate(0 66)",mouth(p.m,0))
+  +(p.wig===null?"":g(`translate(${p.wig[0]} ${-118+p.wig[1]}) rotate(${p.wig[2]})`,wig()));
+ return b+g(`translate(${p.hx||0} ${p.hy||0}) rotate(${p.hr||0})`,h)}
+const wig=()=>sh(P("M-122 46Q-136 -42 -40 -62Q66 -78 118 -14Q134 20 122 50Q98 14 60 6Q-20 2 -52 -20Q-74 24 -122 46Z","#5b3420")+`<path d="M-44 -26Q30 -36 100 20M-30 -44Q40 -54 104 -6" stroke="#8d5a3b" stroke-width="5" fill="none"/>`);
+const mug=()=>sh(P("M58 -66q44 0 44 36t-44 36","none")+P("M-62 -94L62 -94L56 30Q0 42 -56 30Z","#d8202f")+`<ellipse cx="0" cy="-94" rx="62" ry="13" fill="#7c0f1b" stroke="${INK}" stroke-width="6"/>`+T(0,-20,27,"CHAMPIONS","#fff"));
+const bee=()=>sh(E(-14,-34,24,32,"#dff3ff",5)+E(18,-34,24,32,"#dff3ff",5)+E(0,0,48,33,"#ffc928",6)+`<path d="M-14 -30v60M12 -31v62" stroke="${INK}" stroke-width="13"/>`+E(-32,-5,5,6,INK,0)+`<path d="M46 0l20 2" stroke="${INK}" stroke-width="8"/>`);
+const sofa=()=>sh(P("M-200 60L-200 -70Q-160 -96 -130 -70L-122 -130Q0 -152 122 -130L130 -70Q160 -96 200 -70L200 60Z","#4b9b6b")+P("M-130 -20L130 -20L130 40L-130 40Z","#62b583")+`<path d="M-100 -122l20 62 18 -58 22 64 20 -66M30 -126l20 70 18 -66 20 60M-90 -14l16 46 16 -46M20 -14l18 46 18 -46" stroke="#fff7d8" stroke-width="9" fill="none" stroke-linejoin="round"/>`+P("M-180 60l0 34 30 0 0 -34zM180 60l0 34 -30 0 0 -34z","#6b4226")+`<path d="M-62 -44l26 26M-36 -44l-26 26M36 -44l26 26M62 -44l-26 26" stroke="${INK}" stroke-width="9"/>`);
+function desk(){return sh(`<path d="M-700 1190L-40 1172Q540 1262 1120 1172L1780 1190L1780 2400L-700 2400Z" fill="#7a2fd0" stroke="${INK}" stroke-width="8"/>`+`<path d="M-700 1190L-40 1172Q540 1262 1120 1172L1780 1190L1780 1244L1120 1226Q540 1318 -40 1226L-700 1244Z" fill="#a45cf2" stroke="${INK}" stroke-width="6"/>`)}
+const plate=(x,y,n,c,f="#fff")=>sh(`<rect x="${x-120}" y="${y}" width="240" height="66" rx="8" fill="${c}" stroke="${INK}" stroke-width="6"/>`+T(x,y+49,42,n,f));
+function studio(f){let o=`<rect x="-400" y="-400" width="1900" height="2700" fill="#25174a"/>`;for(let i=0;i<9;i++)o+=`<path d="M${-60+i*150} -40L${10+i*150} -40L${-70+i*150} 1300L${-210+i*150} 1300Z" fill="${i%2?"#2f1e5e":"#37246e"}"/>`;
+ o+=sh(`<rect x="110" y="330" width="860" height="370" rx="22" fill="#0f1230" stroke="#ffc928" stroke-width="14"/>`);o+=T(540,500,150,"CATS PREMIER","#fff");o+=T(540,610,66,"ARSENAL v BRENTFORD","#ffc928")+T(540,672,40,"THE PRE-GAME CAT FIGHT","#b9a8ff");
+ for(let i=0;i<14;i++)o+=`<circle cx="${140+i*61.5}" cy="330" r="9" fill="${(i+Math.floor(f/4))%2?"#fff3b0":"#a5761a"}"/>`;return o}
+
+function bargain(p){let st="",w=`stroke="${INK}"`;for(const x of[-78,-26,26,78])st+=`<path d="M${x*.82} 60L${x*1.1} 330" stroke="#1d1a22" stroke-width="27"/>`;
+ let b=sh(P("M-108 330L-88 70Q0 24 88 70L108 330Z","#fbfbfb"))+`<g clip-path="url(#bb)">${st}</g>`+sh(P("M-70 78Q0 128 70 78L46 150L0 128L-46 150Z","#2aa36b"))+sh(P("M-90 74Q-118 190 -136 330L-62 330Q-66 200 -44 92ZM90 74Q118 190 136 330L62 330Q66 200 44 92Z","#b9803f")+P("M-96 66Q-122 110 -112 172L-76 168Q-72 120 -38 86ZM96 66Q122 110 112 172L76 168Q72 120 38 86Z","#f3e6c8"))
+ +`<circle cx="-82" cy="226" r="8" fill="#5d4329"/><circle cx="-88" cy="282" r="8" fill="#5d4329"/>`+g("translate(92 232) rotate(14)",sh(P("M-26 -18L16 -18L34 0L16 18L-26 18Z","#ffc928","stroke-width=\"5\"")+T(-3,11,29,"£1",INK)));
+ let h=sh(P("M-116 -30L-150 -150L-46 -112ZM116 -30L150 -150L46 -112Z","#fbfbfb")+`<path d="M-108 -62l-22 -62 54 26zM108 -62l22 -62 -54 26z" fill="#1d1a22"/>`+P("M-132 0Q-132 -122 0 -124Q132 -122 132 0Q126 104 0 118Q-126 104 -132 0Z","#fbfbfb"))
+ +`<path d="M-128 18Q-96 30 -84 62M-122 50Q-98 58 -92 84M128 18Q96 30 84 62M122 50Q98 58 92 84" stroke="#1d1a22" stroke-width="15" fill="none" stroke-linecap="round"/>`+wh("#77727c")+g("translate(0 -6)",eyes(p.lid??.2,p.look,"#f5a623","#d9d9de",44))+P("M-14 34L14 34L0 49Z","#e77f8f")+g("translate(0 64)",mouth(p.m,0))
+ +sh(P("M-138 -66Q-140 -150 -10 -160Q128 -158 136 -72L176 -58Q182 -36 150 -38Q60 -66 -138 -56Z","#7b5b3a")+`<path d="M-126 -84Q0 -124 130 -84M-60 -150L-44 -70M50 -154L44 -72" stroke="#5d4329" stroke-width="5" fill="none"/>`+P("M-22 -160Q0 -178 22 -160Z","#7b5b3a"))
+ +g("translate(128 -52) rotate(-24)",sh(`<rect x="-58" y="-8" width="92" height="15" rx="4" fill="#ffc928" ${w} stroke-width="5"/><path d="M34 -8l24 8 -24 7z" fill="#f3d9b0" ${w} stroke-width="5"/>`))
+ +(p.nose?g("translate(6 40) rotate(-9)",sold(.52)):"");
+ return b+g(`translate(${p.hx||0} ${p.hy||0}) rotate(${p.hr||0})`,h)}
+const sold=(k=1)=>g(`scale(${k})`,sh(`<rect x="-92" y="-40" width="184" height="80" rx="8" fill="#e5252f" stroke="${INK}" stroke-width="7"/><rect x="-80" y="-29" width="160" height="58" rx="4" fill="none" stroke="#fff" stroke-width="4"/>`+T(0,21,58,"SOLD","#fff")));
+function mothballs(p){const fur="#d98a3d",dk="#a8642a";let b=sh(P("M-136 330L-108 84Q0 22 108 84L136 330Z","#7d1a3f")+`<circle cx="-78" cy="214" r="17" fill="#430a20"/><circle cx="-52" cy="282" r="11" fill="#430a20"/><circle cx="82" cy="188" r="12" fill="#430a20"/><circle cx="66" cy="262" r="20" fill="#430a20"/>`+P("M-34 96L34 96L44 330L-44 330Z",fur)+P("M-98 128L-56 112L112 292L124 330L84 330Z","#c9b06a")+`<rect x="-112" y="238" width="44" height="40" fill="#4f7f8c" stroke="#ece8f5" stroke-width="4" stroke-dasharray="8 6" transform="rotate(-9 -90 258)"/>`+P("M52 176L88 176L82 216L58 216Z","#3c5fa8")+E(70,234,25,25,"#d8b23c",6)+T(70,245,30,"1","#6b4f0c"))
+ +sh(P("M-116 92Q-60 52 0 92Q60 52 116 92Q132 142 84 152Q0 196 -84 152Q-132 142 -116 92Z","#f4efe2")+`<path d="M-88 112l8 16M-46 128l6 18M4 134l0 18M50 126l-6 18M90 108l-8 18" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>`);
+ let h=sh(P("M-96 -42L-126 -152L-34 -108ZM96 -42L126 -152L34 -108Z",fur)+P("M-112 -18Q-112 -126 0 -128Q112 -126 112 -18Q112 62 62 112Q0 142 -62 112Q-112 62 -112 -18Z",fur)+P("M-52 62Q0 28 52 62Q56 112 0 122Q-56 112 -52 62Z","#f0c48d"))
+ +`<path d="M-104 14l30 8M-102 40l28 2M104 14l-30 8M102 40l-28 2" stroke="${dk}" stroke-width="10" stroke-linecap="round"/><path d="M-74 -58q26 -20 54 -4M74 -58q-26 -20 -54 -4" stroke="#f4efe2" stroke-width="15" fill="none" stroke-linecap="round"/>`
+ +`<path d="M-62 66Q-130 76 -150 150M-62 76Q-106 92 -112 158M62 66Q130 76 150 150M62 76Q106 92 112 158" stroke="#f4efe2" stroke-width="6" fill="none" stroke-linecap="round"/>`
+ +g("translate(0 -12)",eyes(p.lid??2.2,p.look,"#8fa36b","#b8702f",44))+`<path d="M-78 34q22 14 44 4M78 34q-22 14 -44 4" stroke="${dk}" stroke-width="5" fill="none"/>`+P("M-14 42L14 42L0 57Z","#7c3b30")+g("translate(0 74) scale(.86)",mouth(p.m,0)+(p.m!=3&&p.m!=1?`<path d="M8 2l12 0 -5 19z" fill="#fff" stroke="${INK}" stroke-width="4"/>`:""))
+ +g(`translate(${p.cx??16} ${p.cy??-112}) rotate(${p.cr??13}) scale(1 ${p.cs??1})`,sh(P("M-86 22L-98 -58L-52 -22L-26 -76L0 -24L30 -78L52 -22L96 -56L86 22Z","#b9b6a2")+P("M-90 14L90 14L88 38L-88 38Z","#98957f")+`<path d="M-58 24l16 6M10 22l22 8M-70 -8l10 12" stroke="#6d6b59" stroke-width="5"/>`))
+ +`<path d="M100 -146L164 -96M100 -146L136 -66M136 -122Q128 -108 120 -106M156 -102Q140 -86 130 -80" stroke="#ece8f5" stroke-width="3" fill="none" opacity=".85"/>`;
+ return b+g(`translate(${p.hx||0} ${p.hy||0}) rotate(${p.hr||0})`,h)}
+const moth=()=>sh(P("M0 0Q-46 -50 -60 -8Q-58 26 0 8Q58 26 60 -8Q46 -50 0 0Z","#cbbf9f")+E(0,2,9,22,"#7d7052",5)+`<path d="M-4 -18q-10 -18 -20 -18M4 -18q10 -18 20 -18" stroke="${INK}" stroke-width="4" fill="none"/>`);
+const cake=()=>{let c="";for(let i=0;i<13;i++)c+=`<rect x="${-172+i*27}" y="${-176-(i%3)*9}" width="11" height="50" fill="${["#59b3e8","#ffd34d","#ff7d8c"][i%3]}" stroke="${INK}" stroke-width="4"/><path d="M${-167+i*27} ${-204-(i%3)*9}q11 15 0 25q-11 -10 0 -25z" fill="#ff9f1a" stroke="${INK}" stroke-width="3"/>`;return c+sh(P("M-206 -132L206 -132L198 42L-198 42Z","#fff3df")+P("M-206 -132L206 -132L206 -92Q172 -52 138 -92Q104 -48 69 -92Q34 -52 0 -92Q-34 -48 -69 -92Q-104 -52 -138 -92Q-172 -48 -206 -92Z","#ff8fa3"))+T(0,18,96,"100","#d8202f")};
+const tag=(x,y,t,r,c="#fff6dc")=>g(`translate(${x} ${y}) rotate(${r})`,`<path d="M0 -44L0 -8" stroke="${INK}" stroke-width="5"/>`+sh(P("M-44 62L-44 10L0 -16L44 10L44 62Z",c,'stroke-width="6"')+E(0,2,6,6,INK,0)+T(0,52,40,t,"#c4161f")));
+function market(f=0){let w=`<rect x="-400" y="-400" width="1900" height="2700" fill="#0d3b47"/>`;for(let i=0;i<9;i++)w+=`<path d="M${-60+i*150} -40L${10+i*150} -40L${-70+i*150} 1300L${-210+i*150} 1300Z" fill="${i%2?"#11495a":"#17596b"}"/>`;
+ let a="";for(let i=-3;i<13;i++)a+=P(`M${i*108} -400L${i*108+108} -400L${i*108+108} 96Q${i*108+54} 156 ${i*108} 96Z`,i%2?"#ffc928":"#fff3df");w+=sh(a);
+ w+=`<path d="M-40 196Q270 292 540 226Q810 292 1120 196" stroke="${INK}" stroke-width="6" fill="none"/>`;for(const[i,[x,y]]of[[60,222],[165,244],[270,252],[375,250],[470,238],[610,238],[705,250],[810,252],[915,244],[1020,222]].entries())w+=E(x,y+18,13,17,(i+Math.floor(f/4))%2?"#fff3b0":"#f0a01e",5);return w}
+const scene=(f)=>{const lit=f.lit;let w=market(f.f);
+ w+=sh(`<rect x="110" y="330" width="860" height="370" rx="22" fill="#0f1230" stroke="#ffc928" stroke-width="14"/>`)+T(540,500,150,"CATS PREMIER","#fff")+T(540,604,66,"MAN UNITED v NEWCASTLE","#ffc928")+T(540,672,46,"THU 7 JAN · 20:00 UK","#fff")+tag(170,744,"£2",-5)+tag(796,744,"50p",5);
+ w+=g("translate(540 905)",fluffy({ep:2,m:0,look:0,lid:.4,wig:[6,4,5]}))+g("translate(575 735) rotate(7) ",sold(.62));
+ w+=g("translate(205 985)",bargain(f.b))+g("translate(872 985)",mothballs(f.m))+desk()+plate(205,1262,"BARGAIN","#1d1a22")+plate(540,1296,"FLUFFY","#8e2f6b")+plate(872,1262,"MOTHBALLS","#7d1a3f");return w+(f.x||"")};
+function sheet(n){const defs=document.getElementById("df").innerHTML;let o=`<defs>${defs}</defs>`;
+ if(n==0){o+=`<rect width="1080" height="1920" fill="#17596b"/>`+T(540,120,92,"EPISODE 2: THE NEW CATS","#fff")+g("translate(300 470) scale(1.25)",bargain({m:2,look:.3,lid:.1}))+g("translate(780 480) scale(1.25)",mothballs({m:0,look:-.3,lid:2.2}))+T(300,1000,70,"BARGAIN","#fff")+T(780,1000,70,"MOTHBALLS","#fff")+T(300,1062,40,"Newcastle. Sells everything.","#ffc928")+T(780,1062,40,"Manchester. Was great once.","#ffc928")
+  +g("translate(300 1340) scale(.95)",bargain({m:3,look:-.4,lid:.9,hr:-7,nose:0}))+g("translate(780 1340) scale(.95)",mothballs({m:2,look:-1,lid:-1,hr:6,cs:.55,cy:-92,cr:4}))+g("translate(930 1200)",moth())+g("translate(540 1790) scale(.72)",cake())}
+ if(n==1)o+=scene({b:{m:2,look:.5,lid:.1,hr:-5},m:{m:0,look:0,lid:2}})+S2("WHO WANTS MANCHESTER?","SLIGHTLY BROKEN. NO RETURNS!","#1d1a22","#fff");
+ if(n==2)o+=g("translate(540 900) scale(1.75) translate(-872 -985)",scene({b:{m:0,look:.5,lid:.4},m:{m:2,look:0,lid:-1,cs:.55,cy:-92,cr:4},x:g("translate(700 800)",moth())}).replace(/CATS PREMIER|MAN UNITED v NEWCASTLE|THU 7 JAN · 20:00 UK/g,""))+S2("CHANGE THE SUBJECT!","YOUR 3 BEST PLAYERS?","#7d1a3f","#fff");
+ if(n==3)o+=`<rect width="1080" height="1920" fill="#17596b"/>`+T(540,120,92,"NEW OUTFITS","#fff")+g("translate(540 430) scale(1.2)",fluffy({ep:2,m:0,look:0,lid:.4,wig:[6,4,5]}))+g("translate(290 1200) scale(1.2)",smugsy({ep:2,m:4,look:.5,lid:1}))+g("translate(790 1200) scale(1.2)",bins({ep:2,m:3,look:-.5,lid:.1}))+T(860,520,70,"FLUFFY","#fff")+T(290,1700,70,"SMUGSY","#fff")+T(790,1700,70,"BINS","#fff");
+ document.getElementById("s").innerHTML=o}
+const S2=(a,b,c,t)=>[a,b].map((x,i)=>{const z=Math.min(100,1900/x.length),wd=Math.min(1020,x.length*z*.47+80);return g(`translate(540 ${1470+i*142}) rotate(${i?1:-1})`,sh(`<rect x="${-wd/2}" y="-72" width="${wd}" height="134" rx="8" fill="${c}" stroke="${INK}" stroke-width="8"/>`+T(0,z*.36,z,x,t)))}).join("");
+function draw_ep1(f){const t=f/12;let cur=null,idx=-1;for(const l of D.tl){if(t>=l.at-.04&&t<l.end)cur=l;if(t>=l.at-.06)idx=l.i}
+ if(idx<0)idx=0;const turn=Math.min(idx,14),tl=D.tl.filter(l=>l.i==turn&&!l.meow)[0],u=t-tl.at,sm=t-D.smash,who=cur?cur.who:null;
+ const a=D.amp[Math.floor(t*24)]||0,a2=D.amp[Math.floor(t*24)+1]||0,am=Math.max(a,a2);const st=Math.floor(f/2);
+ const mk=w=>{const q={m:0,look:0,hx:0,hy:0,hr:0,x:0,y:0,r:0};if(who==w&&!cur.meow){q.m=am<.022?0:am<.07?(J(f,1)>.5?1:5):(J(f,2)>.35?2:3);const e=w=="B"?1:w=="S"?.55:.14;if(am>.03){q.y=-(st%2?30:0)*e-J(st,3)*10*e;q.r=(st%2?1:-1)*5*e*(.5+J(st,4));q.hr=(J(st,5)-.5)*13*e;q.hy=-J(st,6)*13*e}}
+   if((Math.floor(f/1)+({S:0,B:17,F:31})[w])%43<2&&f>20)q.lid=2;return q};
+ const s=mk("S"),b=mk("B"),F=mk("F");
+ s.look=turn==4||turn==9||turn==1?.6:0;if(s.lid===undefined)s.lid=turn==3&&u>.9?1.6:1;b.look=-.5;if(b.lid===undefined)b.lid=.1;if(F.lid===undefined)F.lid=.4;F.look=turn==4||turn==3?-.9:turn==1||turn==6?.9:0;
+ if(cur&&cur.meow){s.lid=-1;s.m=5;s.hy=-26;s.hr=f%2?4:-4}
+ if([5,7].includes(turn)&&!who){(turn==5?s:b).m=4}
+ if(turn==12&&!who)s.m=4;
+ if(turn==14&&!who&&sm<0){s.lid=1;b.m=4}
+ // wig jumps one notch after every good insult
+ const jumps=[3,5,7,10,12].filter(i=>{const l=D.tl.filter(z=>z.i==i&&!z.meow)[0];return t>l.end-.1}).length;const jl=[3,5,7,10,12].some(i=>{const l=D.tl.filter(z=>z.i==i&&!z.meow)[0];return t>l.end-.1&&t<l.end+.1});
+ F.wig=[jumps*9,(jl?-46:0)+jumps*5,jumps*7];
+ if(sm>=.12)F.wig=null;
+ const lt=D.tl.filter(z=>z.i==10)[0];if(t>lt.at+.35&&turn<13)b.lidhat=t<lt.at+.45?-90:1;
+ // mug
+ const bt=[2,7,10,13].map(i=>D.tl.filter(z=>z.i==i)[0]);let n=bt.filter(l=>t>l.at+.25).length;const MX=[372,318,262,196,96];let mx=MX[n],my=1196,mr=0;if(n==4){mr=-16;mx=70}if(sm>-.25){const k=Math.max(0,Math.floor((sm+.25)*12));mx=70-k*26;my=1200+k*k*52;mr=-16-k*30}
+ const push=bt.findIndex(l=>t>l.at+.1&&t<l.at+.62);let arm="";if(push>=0){const l=bt[push],ex=(t<l.at+.25?MX[push]:(push==3?100:MX[push+1]))+72;arm=sh(P(`M900 1120L${ex+18} 1138Q${ex-14} 1160 ${ex+18} 1186L900 1196Z`,"#8b8a92")+`<path d="M${ex+8} 1152l22 0M${ex+6} 1170l22 0" stroke="${INK}" stroke-width="6"/>`)}
+ // camera: hard cuts
+ const C={S:[1.75,205,985],B:[1.75,872,985],F:[1.85,540,905],W:[1,540,960],L:[2.35,205,905],SF:[1.3,330,960],FB:[1.3,745,960]};
+ let cam=["S","F","FB",u<1.0?"S":"L","SF","L","F","B","F","S","B","W","W","W","W"][turn];if(turn==7&&!who)cam="W";if(turn==2&&u>1.1)cam="W";if(turn==5&&u>.62)cam="W";if(turn==13&&u>1.9)cam="B";if(turn==14)cam=u<.05?"F":"W";if(turn==13&&t>D.tl.filter(z=>z.i==13)[0].end+.1)cam="W";
+ const c=C[cam],cy=cam=="W"?960:cam=="L"?880:900;let shake=sm>0&&sm<.3?(f%2?14:-14):0;
+ let w=studio(f);
+ w+=g(`translate(540 ${905+F.y}) rotate(${F.r})`,fluffy(F));
+ w+=g(`translate(${205+s.x} ${985+s.y}) rotate(${s.r})`,smugsy(s));w+=g(`translate(${872+b.x} ${985+b.y}) rotate(${b.r})`,bins(b));
+ const so=D.tl.filter(z=>z.i==13)[0];if(t>so.at+.2&&t<so.at+2.15)w+=g(`translate(560 ${t<so.at+.3?640:545}) rotate(${st%2?3:-3}) scale(1.05)`,sofa());
+ w+=desk();w+=plate(205,1262,"SMUGSY","#d8202f")+plate(540,1296,"FLUFFY","#2c3e66")+plate(872,1262,"BINS","#ffc928",INK);
+ if(turn==3&&u>.95)w+=g("translate(78 1095)",sh(P("M-36 110L-40 10Q-40 -34 0 -34Q40 -34 40 10L36 110Z","#fbf7ef")+P("M-26 -28l6 -44 12 40zM-2 -34l8 -52 10 50z","#fff")));
+ if(turn==8)w+=g(`translate(640 1085) rotate(6)`,sh(`<rect x="-74" y="-104" width="148" height="196" rx="10" fill="#fff" stroke="${INK}" stroke-width="7"/>`+T(0,64,170,"5","#d8202f")));
+ if([4,6,11].includes(turn))w+=g(`translate(648 1120) rotate(${turn*5-20})`,sh(`<rect x="-58" y="-80" width="116" height="156" rx="8" fill="#fff" stroke="${INK}" stroke-width="6"/>`+T(0,40,110,"?","#7a2fd0")));
+ w+=arm;if(my<2400)w+=g(`translate(${mx} ${my}) rotate(${mr})`,mug());
+ if(turn==0){const k=Math.floor(t*6);w+=g(`translate(${-20+k*46} ${830+(k%2?34:-20)}) rotate(${k%2?-12:10}) scale(-1 1)`,bee())}
+ if(sm>=.12&&sm<.9){const k=Math.floor((sm-.12)*12);w+=g(`translate(${610+k*20} ${820+k*k*9}) rotate(${40+k*22})`,wig())}
+ let o=`<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="5" dy="9" stdDeviation="4" flood-color="#000" flood-opacity=".42"/></filter><filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" seed="${st%3}"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.1 -.38"/></filter></defs>`;
+ o+=g(`translate(${540+shake} ${cy}) scale(${c[0]}) translate(${-c[1]} ${-c[2]})`,w);
+ // fact card, top
+ const fa=S[turn][3];if(fa&&(u>.15||turn==0)){const[p1,p2]=fa.split("|");o+=g(`translate(540 190) rotate(${u<.25&&turn?-5:-1.5})`,sh(`<rect x="-400" y="-84" width="800" height="176" rx="12" fill="#fff6dc" stroke="${INK}" stroke-width="8"/>`+T(0,-4,66,p1,INK)+T(0,66,50,p2,"#c4161f")))}
+ // spoken words, on a paper strip
+ const ls=S[turn][2].split("|"),col={S:"#d8202f",B:"#ffc928",F:"#19b5a5"}[S[turn][0]],tc=S[turn][0]=="B"?INK:"#fff";
+ ls.forEach((x,i)=>{const z=Math.min(104,1560/Math.max(x.length,10)*1.28),wd=Math.min(1020,x.length*z*.47+80);o+=g(`translate(540 ${1470+i*142}) rotate(${i?1:-1})`,sh(`<rect x="${-wd/2}" y="-72" width="${wd}" height="134" rx="8" fill="${col}" stroke="${INK}" stroke-width="8"/>`+T(0,z*.36,z,x,tc)))});
+ if(turn==14&&sm>.15)o+=T(540,1700,62,"ARSENAL OR BRENTFORD? TUESDAY, 19:30 UK","#fff",`stroke="${INK}" stroke-width="12" paint-order="stroke"`)+T(540,1772,50,"eventglobe.app","#ffc928",`stroke="${INK}" stroke-width="10" paint-order="stroke"`);
+ o+=`<rect width="1080" height="1920" filter="url(#gr)" opacity=".16"/>`;
+ document.getElementById("s").innerHTML=o;return turn}
+
+// ===== EPISODE 2 SHOW: draw(f) for the timeline of cats2_mix.py (ep2_tl.json) and the captions of script2.json. 2 Jan 2027.
+const COL={G:["#1d1a22","#fff"],M:["#7d1a3f","#fff"],F:["#8e2f6b","#fff"],N:["#ffc928",INK]};
+const lamp=()=>sh(P("M-10 0L10 0L14 110L-14 110Z","#c9b06a")+P("M-60 0L60 0L38 -70L-38 -70Z","#ffd34d")+P("M-44 110L44 110L50 126L-50 126Z","#8d6a2a"));
+const hammer=()=>sh(P("M-14 0L14 0L14 260L-14 260Z","#a0662a")+`<rect x="-90" y="-60" width="180" height="90" rx="14" fill="#7b4a1c" stroke="${INK}" stroke-width="7"/>`+`<rect x="-104" y="-66" width="26" height="102" rx="6" fill="#5d3512" stroke="${INK}" stroke-width="6"/><rect x="78" y="-66" width="26" height="102" rx="6" fill="#5d3512" stroke="${INK}" stroke-width="6"/>`);
+const gavel=()=>sh(P("M-6 0L6 0L6 90L-6 90Z","#a0662a")+`<rect x="-34" y="-22" width="68" height="34" rx="8" fill="#7b4a1c" stroke="${INK}" stroke-width="6"/>`);
+const mic=()=>sh(P("M-5 0L5 0L5 120L-5 120Z","#555")+E(0,-10,22,30,"#2b2b33")+P("M-40 120L40 120L44 132L-44 132Z","#333"));
+const card=()=>sh(`<rect x="-46" y="-60" width="92" height="120" rx="6" fill="#fff" stroke="${INK}" stroke-width="6"/><path d="M-28 -30h56M-28 -10h56M-28 10h40" stroke="#999" stroke-width="6"/>`);
+const paw=(c="#fbf7ef")=>sh(E(0,0,34,30,c,6)+`<path d="M-14 -22v16M4 -26v18M20 -20v14" stroke="${INK}" stroke-width="4"/>`);
+const roll=()=>sh(`<rect x="-150" y="-34" width="300" height="68" rx="34" fill="#7a2fd0" stroke="${INK}" stroke-width="7"/>`+E(150,0,22,34,"#a45cf2",6));
+function binCan(lid,eyes,head=""){let o=sh(P("M-86 0L86 0L74 230L-74 230Z","#8796a1")+`<path d="M-50 30v170M0 30v180M50 30v170" stroke="#6b7983" stroke-width="8"/>`);
+ let l=g(`translate(0 ${-lid})`,sh(P("M-100 -6Q-80 -44 0 -46Q80 -44 100 -6Z","#a9b4bd")+P("M-104 -8L104 -8L104 12L-104 12Z","#8796a1")));
+ let e=eyes&&lid>8?E(-24,-Math.min(lid,40)/2,12,Math.min(12,lid/3),"#c9e04a",4)+E(24,-Math.min(lid,40)/2,12,Math.min(12,lid/3),"#c9e04a",4):"";return head?o+`<g clip-path="url(#bc)">${head}</g>`:o+`<rect x="-86" y="${-lid}" width="172" height="${lid}" fill="#111"/>`+e+l}
+function deskH(half){const d=desk();if(!half)return d;return `<g clip-path="url(#dL)">${d}</g><g clip-path="url(#dR)">${d}</g>`}
+function draw(f){const t=f/12,EV=D.ev;let cur=null,idx=0;for(const l of D.tl){if(t>=l.at-.04&&t<l.end)cur=l;if(t>=l.at-.06)idx=l.i}
+ const tl=D.tl.filter(l=>l.i==idx)[0],u=t-tl.at,who=cur?cur.who:null,sm=t-EV.fall;
+ const a=D.amp[Math.floor(t*24)]||0,a2=D.amp[Math.floor(t*24)+1]||0,am=Math.max(a,a2),st=Math.floor(f/2);
+ const mk=w=>{const q={m:0,look:0,hx:0,hy:0,hr:0};if(who==w){q.m=am<.022?0:am<.07?(J(f,1)>.5?1:5):(J(f,2)>.35?2:3);const e=w=="G"?1.2:w=="M"?.5:.2;if(am>.03){q.hy=-J(st,6)*16*e;q.hr=(J(st,5)-.5)*14*e}}
+  if((f+({G:0,M:17,F:31,N:9})[w])%43<2&&f>20)q.lid=2;return q};
+ const G=mk("G"),M=mk("M"),F=mk("F"),N=mk("N");G.look=.5;M.look=-.4;F.look=0;F.ep=2;
+ // crown: squashed over his eyes from HIT 1, lifted off one eye at line 5
+ const hit=t>=EV.hit1;M.lid=M.lid??(idx<1||(idx==1&&u<.15)?2.4:.4);if(hit){M.cs=.55;M.cy=-74;M.cr=4;M.lid=-1}if(hit&&idx>=4){M.cy=-92;M.cr=-14;M.cx=30}
+ if(idx==1&&u<.5){M.hy=-30;M.lid=-1}                                        // snorts awake
+ if(idx==5&&!who&&t>D.tl.filter(z=>z.i==5)[0].end){M.m=1;M.lid=-1;M.hr=0;M.hy=0}    // frozen face after "Evening."
+ if(idx==6){M.look=-1;M.hr=(f%2?3:-3)}                                       // shaking, points at Bargain
+ if(idx==10){M.hx=-30;M.m=M.m||4}                                            // leans in, one-tooth grin
+ if(idx==9){G.hy=-Math.abs(Math.sin(u*9))*30;G.hx=20}                       // hops, bows
+ if(idx>=12&&t>=EV.cake){G.m=1;G.lid=-1}
+ if(idx>=13){G.look=0;M.look=0;F.look=0;if(t>EV.slide)G.lid=F.lid=M.lid=-1}
+ if(idx==14&&t>tl.end){G.m=M.m=F.m=1}
+ F.lid=F.lid??.4;G.lid=G.lid??.1;
+ // what is sold (gone) by now
+ const L1=D.tl.filter(z=>z.i==0)[0],stL=L1.at+.45,stC=L1.at+1.5,stW=L1.at+2.2;
+ const lampGone=idx>=1,cardsGone=t>=EV.cardpull,signSold=t>=EV.sign,micGone=t>=EV.mic,deskHalf=t>=EV.desk,floorGone=t>=EV.slide-.1;
+ F.wig=[6,4,5];
+ // ---- the world
+ let w=market(f);
+ w+=sh(`<rect x="110" y="330" width="860" height="370" rx="22" fill="#0f1230" stroke="#ffc928" stroke-width="14"/>`)+T(signSold?400:540,500,150,signSold?"CATS":"CATS PREMIER","#fff")+(signSold?g("translate(735 452) rotate(-6)",sold(1.15)):"")+T(540,604,66,"MAN UNITED v NEWCASTLE","#ffc928")+T(540,672,46,"THU 7 JAN · 20:00 UK","#fff")+tag(170,744,"£2",-5)+tag(796,744,"50p",5);
+ let cast="";
+ // Fluffy, with the wig sticker from line 1
+ if(sm>=0)F.wig=null;cast+=g(`translate(540 905)`,fluffy(F));
+ // Bins's bin, behind Mothballs's right shoulder
+ let lid=0,eyes=false;if(t>=EV.tremble&&idx<5)lid=f%2?6:0;if(t>=EV.lidup&&idx<=5)lid=idx==5&&u>-.1?70:46,eyes=true;if(idx>5&&idx<10)lid=0;if(idx==10&&u>.4){lid=18;eyes=true}if(idx>10)lid=0;
+ let bn="";if(idx==5&&t>=EV.lidup+.35&&t<D.tl.filter(z=>z.i==5)[0].end+.2){bn=g(`translate(0 -58) scale(.5)`,bins(Object.assign({ep:2,look:-.6,lid:N.lid??.1,lidhat:1},N)));lid=0}
+ cast+=g(`translate(${872+(M.hx||0)} 985)`,mothballs(Object.assign({},M,{hx:0})));
+ cast+=g("translate(1045 1040)",binCan(lid,eyes&&!bn,bn));
+ cast+=g(`translate(${205+(G.hx||0)} ${985})`,bargain(Object.assign({},G,{hx:0})));
+ // stickers on the crown
+ if(t>=stC)cast+=g(`translate(${872+16+(M.cx||0)} ${985-112+(hit?30:0)}) rotate(-12)`,sold(.42));
+ // the lamp on the desk, until it is sold
+ if(!lampGone){cast+=g("translate(120 1050)",lamp());if(t>=stL)cast+=g("translate(120 1030) rotate(8)",sold(.5))}
+ // the desk (half of it after line 10) and the microphone
+ let dk=deskH(deskHalf);if(!floorGone||t<EV.slide+.2)dk=dk;cast+=dk;
+ if(!micGone)cast+=g("translate(540 1090)",mic());
+ // Fluffy's cards, then the empty paw; his fist after the mic is gone
+ if(idx==3){cast+=g("translate(640 1130)",paw("#f0b6a4"));if(!cardsGone)cast+=g("translate(640 1062) rotate(-6)",card());else if(t<EV.cardpull+.4)cast+=g(`translate(${640+(t-EV.cardpull)*900} ${1062-(t-EV.cardpull)*1500}) rotate(${(t-EV.cardpull)*400})`,card())}
+ if(idx==8)cast+=g("translate(585 1000)",paw("#f0b6a4"));
+ // the gavel in Bargain's paw at line 8
+ if(idx==7){const gv=(EV.gavel||[]).some(q=>t>=q-.08&&t<q+.05);cast+=g(`translate(330 ${gv?1130:1060}) rotate(${gv?0:-40})`,gavel())}
+ // plates: only the one who speaks (#2482 4b)
+ if(who=="G")cast+=plate(205,1262,"BARGAIN","#1d1a22");if(who=="M")cast+=plate(872,1262,"MOTHBALLS","#7d1a3f");if(who=="F")cast+=plate(540,1296,"FLUFFY","#8e2f6b");if(who=="N")cast+=plate(1000,1262,"BINS","#ffc928",INK);
+ // HIT 1: the giant auction hammer on the crown
+ if(t>=EV.hit1-.2&&t<EV.hit1+.35){const k=Math.min(1,(t-EV.hit1+.2)/.2);cast+=g(`translate(900 ${560+k*270}) rotate(${-30+k*30})`,hammer())}
+ // the moth out of the crown at line 2 (flies right, never over the sign)
+ if(t>=EV.moth&&t<EV.moth+1.4){const k=(t-EV.moth)/1.4;cast+=g(`translate(${900+k*260} ${850-k*120+Math.sin(k*20)*20}) rotate(${Math.sin(k*30)*25}) scale(.8)`,moth())}
+ // HIT 2: the cake lands on Bargain; at line 14 it slides into the hole
+ if(t>=EV.cake-.25){let cy=t<EV.cake?1245-(EV.cake-t)*3000:1245,cx=205,cr=0,cs=1;if(t>=EV.slide){const k=t-EV.slide;cx=205+Math.min(1,k/.5)*335;cy=1245+Math.max(0,k-.5)*900*(k-.3);cs=Math.max(.15,1-Math.max(0,k-.5)*.8);cr=k*40}if(cy<2300)cast+=g(`translate(${cx} ${cy}) rotate(${cr}) scale(${cs})`,cake())}
+ // the hole where the floor was
+ let hole="";if(floorGone)hole=`<ellipse cx="540" cy="1560" rx="${Math.min(300,(t-EV.slide+.1)*900)}" ry="${Math.min(120,(t-EV.slide+.1)*360)}" fill="#050308" stroke="${INK}" stroke-width="8"/>`;
+ // HIT 3: all fall, the wig stays in the air
+ let world=w+hole;if(sm>=0){const dy=Math.min(2600,2400*sm*sm);world+=g(`translate(0 ${dy})`,cast)}else world+=cast;
+ if(sm>=0){let wx=540+6,wy=905-118+4;if(t>=EV.wig){const k=t-EV.wig;wx-=Math.min(900,k*1100)}world+=g(`translate(${wx} ${wy}) rotate(5)`,wig()+g("translate(0 -30) rotate(-8)",sold(.5)));if(t>=EV.wig-.3)world+=g(`translate(${wx-150+Math.min(150,(t-EV.wig+.3)*600)} ${wy+10})`,paw())}
+ else world+=g(`translate(${540+6} ${905-118+4})`,g("translate(0 -30) rotate(-8)",t>=stW?sold(.5):""));
+ // Smugsy walks through: with the lamp (line 8), with the floor rolled up (line 14)
+ const walk=(t0,dur,prop,dir=1)=>{if(t<t0||t>t0+dur)return "";const k=(t-t0)/dur,x=dir>0?-250+k*1580:1330-k*1580;return g(`translate(${x} ${1060+(Math.floor(f/2)%2?-10:0)}) scale(.8)`,smugsy({ep:2,m:4,look:dir>0?.6:-.6,lid:1})+prop)};
+ world+=walk(EV.lampwalk,1.3,g("translate(120 40)",lamp()));world+=walk(EV.slide-.2,1.2,g("translate(0 120)",roll()),-1);
+ // ---- camera (hard cuts)
+ const C={G:[1.75,205,1100],M:[1.75,872,1100],F:[1.85,540,1040],N:[1.75,1030,1100],W:[1,540,960]};
+ let cam=["G","M","G","F","M","N","M","G","F","G","M","G","M","F","W"][idx];
+ if(idx==0&&u>1.25)cam="W";if(idx==2&&t>=EV.hit1-.3)cam="M";if(idx==5&&t>tl.end+.1)cam="M";if(idx==7&&t>tl.end)cam="W";if(idx==12&&t>=EV.cake-.3)cam="G";if(idx==13&&t>tl.end)cam="W";if(sm>=0)cam="W";
+ const c=C[cam];let o=`<defs>${document.getElementById("df").innerHTML}<clipPath id="bc"><rect x="-200" y="-400" width="400" height="404"/></clipPath><clipPath id="dL"><rect x="-800" y="0" width="1180" height="2600"/></clipPath><clipPath id="dR"><rect x="700" y="0" width="1200" height="2600"/></clipPath></defs>`;
+ const shake=t>=EV.hit1&&t<EV.hit1+.25||t>=EV.cake&&t<EV.cake+.25||t>=EV.sticker&&t<EV.sticker+.2?(f%2?12:-12):0;
+ o+=g(`translate(${540+shake} 960) scale(${c[0]}) translate(${-c[1]} ${-c[2]})`,world);
+ // ---- cards at the top
+ const S0=S[idx]||["","","",""];
+ if(idx==0&&t<L1.end){const[q1,q2,q3]="CATS PREMIER|MAN UNITED v NEWCASTLE|THU 7 JANUARY · 20:00 UK TIME".split("|");o+=g(`translate(540 215) rotate(-1.5)`,sh(`<rect x="-490" y="-140" width="980" height="300" rx="14" fill="#fff6dc" stroke="${INK}" stroke-width="9"/>`+T(0,-62,54,q1,"#7a2fd0")+T(0,36,80,q2,INK)+T(0,118,52,q3,"#c4161f")))}
+ let fa=S0[3];if(idx==12&&u<1.15)fa="";if(idx==5&&t<EV.lidup)fa="";
+ if(fa&&idx>0&&sm<0){const[p1,p2]=fa.split("|");o+=g(`translate(540 190) rotate(-1.5)`,sh(`<rect x="-440" y="-84" width="880" height="176" rx="12" fill="#fff6dc" stroke="${INK}" stroke-width="8"/>`+T(0,-4,Math.min(66,1500/p1.length),p1,INK)+T(0,66,Math.min(46,1400/p2.length),p2,"#c4161f")))}
+ // BREAKING, once, at line 2 for two seconds
+ if(idx==1&&u>=0&&u<2)o+=g("translate(540 440)",sh(`<rect x="-540" y="-40" width="1080" height="72" fill="#ffc928" stroke="${INK}" stroke-width="6"/><rect x="-540" y="-40" width="230" height="72" fill="#d8202f" stroke="${INK}" stroke-width="6"/>`)+T(-425,16,42,"BREAKING","#fff")+T(80,16,40,"NEWCASTLE SELL END OF SENT",INK)+g("translate(330 0) rotate(-8)",sold(.55)));
+ // the spoken words on a strip
+ if(cur&&sm<0){const ls=S0[2].split("|"),[bg,tc]=COL[cur.who];ls.forEach((x,i)=>{const z=Math.min(100,1900/Math.max(x.length,10)),wd=Math.min(1020,x.length*z*.47+80);o+=g(`translate(540 ${1470+i*142}) rotate(${i?1:-1})`,sh(`<rect x="${-wd/2}" y="-72" width="${wd}" height="134" rx="8" fill="${bg}" stroke="${INK}" stroke-width="8"/>`+T(0,z*.36,z,x,tc)))})}
+ // the end: one giant SOLD sticker on our screen, it is the end card
+ if(t>=EV.sticker){const k=Math.min(1,(t-EV.sticker)/.12);o+=g(`translate(540 ${1700-k*740}) rotate(-7) scale(${.6+.4*k})`,sh(`<rect x="-470" y="-330" width="940" height="660" rx="26" fill="#e5252f" stroke="${INK}" stroke-width="12"/><rect x="-440" y="-300" width="880" height="600" rx="16" fill="none" stroke="#fff" stroke-width="8"/>`)+T(0,-110,230,"SOLD","#fff")+T(0,20,72,"MANCHESTER","#fff")+T(0,96,52,"OR","#ffc928")+T(0,170,72,"NEWCASTLE?","#fff")+T(0,250,46,"THU 7 JANUARY · 20:00 UK TIME","#ffc928"));
+  if(t>=EV.sticker+.8)o+=T(540,1500,64,"eventglobe.app","#fff",`stroke="${INK}" stroke-width="12" paint-order="stroke"`)+T(540,1580,34,"MADE BY CATFIGHT","#fff",`stroke="${INK}" stroke-width="7" paint-order="stroke"`)}
+ document.getElementById("s").innerHTML=o;return idx}
+</script></body></html>
