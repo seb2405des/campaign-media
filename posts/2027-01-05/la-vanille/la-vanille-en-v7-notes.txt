@@ -1,0 +1,10 @@
+LA VANILLE ENGLISH v7 (#2543 point 5, proof and a place). 19.2 s, 1080x1920, 30 fps, -14.2 LUFS, peaks -1.3 dB. Sound runs to the last frame (silencedetect -45 dB: no silence at the end).
+(a) 1.5-3.6: the five lists appear one after the other as plain text in white boxes, each crossed in red: TRUEID 2026, CLEVER THAI 2024, RABBITCARE 2024, THE STANDARD 2021, BK 2016.
+(b) the sinking biscuit scoop is out: AI dome 1.2 s, then the REAL vanilla scoop (their own clip).
+(c) HOTELS HAVE BOUGHT IT / SINCE 2008 and CHEFS AND / AIRLINES TOO.
+(d) under NOW YOU CAN: THONG LO · SALA DAENG / PHRA KHANONG + PHUKET.
+(e) "AI picture" only 3.9-4.8, over the AI dome only. The shop front ends at 13.6, the board starts earlier (the white patch at 13.7 is gone).
+(f) end: the REAL mango ball, WHICH LIST / ADDS IT FIRST?, new take "Which list should add it first?" (seed 44, read back word for word), @lavanille.icecream, credit line.
+(g) price: the v6b voice "Ninety-five baht. A scoop."
+READ-BACK: "Five lists of Bangkok's best ice cream. / All five missed this one. / But five-star hotels have bought it since 2008. / Chefs, too. / Even airlines. / For years, you couldn't buy it. / Now you can. / La Vanille. / 95 baht. / A scoop. / Which list should add it first?"
+HONEST POINT: the voice still says "five-star hotels"; the caption says HOTELS, as you asked.
