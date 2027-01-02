@@ -1,0 +1,11 @@
+LA VANILLE ENGLISH v6 (#2523). 19.2 s, -14.2 LUFS, peaks -1.2 dB. Same voice, same track, cuts on the beat.
+0.0-3.6   REAL mango, tight: the ball fills the picture, no blur, no rim line | NEW "Five lists of Bangkok's best ice cream. All five missed this one." | 5 BANGKOK / ICE CREAM LISTS / ALL MISSED THIS, whole at 0.0
+3.6-6.6   AI dome lifts (window cropped away), cut on the beat to a REAL round scoop (scooping-gloves, before their own words come in), no white frame | "But five-star hotels have bought it since 2008." | 5-STAR HOTELS / BUY IT SINCE 2008
+6.6-9.6   REAL red sorbet churning 8.0-11.4, then the chocolate ribbon once; no plane | "Chefs too. Even airlines." | CHEFS. / AIRLINES. TOO.
+9.6-11.4  REAL vanilla scoop (only here) | "For years, you couldn't buy it." | FOR YEARS, / YOU COULDN'T BUY IT
+11.4-13.8 REAL shop front, the sign says the name; no pink card | "Now you can. La Vanille." | NOW YOU CAN
+13.8-16.2 their board 0.6 s (1 SCOOP 95 readable), then the lower half of shop-front 44-47: the cup with the name, a hand takes it | NEW "Ninety-five baht a scoop." | 95 BAHT A SCOOP
+16.2-19.2 REAL mango with its label (your fallback: eating-and-sharing lowest third is mostly hair and too soft at 3x) | "Send this to whoever you're going to Bangkok with." | GOING TO BANGKOK? / SEND THIS, handle in its box, AI line bigger, nothing over NAMDOKMAI
+WHY NOT FULL LIFT: under the AI dome the model put a pale cake, not ice cream; the cut comes while the dome rises, before it is seen.
+WHY 19.2 s, not 17.5: the new line 1 takes 3.8 s even at 1.2x.
+READ-BACK both channels: "five lists of bangkok's best ice cream all five missed this one / but five star hotels have bought it since 2008 / chefs too even airlines / for years you couldn't buy it / now you can la vanille / 95 bought a scoop / send this to whoever you're going to bangkok with". The machine hears "baht" as "bought" (it did so on all four takes too); please listen. A retake is queued; I swap it in if it reads better.
